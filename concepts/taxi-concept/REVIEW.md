@@ -38,3 +38,7 @@ Fonts: Inter and Fraunces from Google Fonts, self-hosted Latin subsets in WOFF, 
 ## Limits
 
 No physical iPhone/Safari hardware test; viewport checks do not prove mobile keyboard/safe-area behavior. Inputs are at least 16px, zoom stays enabled and safe-area insets are respected. Real bookings, contact routing, final branding, service area, vehicle capacity and tariffs await client details. No data leaves the browser or persists on reload. `review.html` is a noindex viewport inspection utility, not part of customer navigation.
+
+## Owner-approved direction refinement
+
+The owner approved the complete website and requested replacing the floating hero car. Removed that layer and its preload from the active page. Added a compact three-choice ride panel with a grounded thumbnail from the existing photographic asset. Hero choices and service-section choices synchronize selected state and the booking type. The airport CTA suggests Schiphol only when the destination is empty. City background motion retains pause/reduced-motion support; no new generation or external dependency.

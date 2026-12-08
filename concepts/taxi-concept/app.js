@@ -52,16 +52,20 @@
   document.querySelectorAll('[data-service]').forEach(button => button.addEventListener('click', () => {
     selected = button.dataset.service;
     const data = services[selected];
-    document.querySelectorAll('[data-service]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+    document.querySelectorAll('[data-service]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.service === selected)));
     $('#service-kicker').textContent = data.kicker;
     $('#service-title').textContent = data.title;
     $('#service-description').textContent = data.description;
     $('#service-cta').textContent = data.cta;
     $('#service').value = data.value;
+    const previews = {region: ['Even de stad in.', 'Een afspraak, het station of een avond uit. Van deur tot deur.'], airport: ['Ontspannen vertrekken.', 'Stem uw vertrek, bagage en ophaalpunt vooraf af.'], business: ['Ruimte voor uw dag.', 'Naar een afspraak of met een gast. Uw planning staat centraal.']};
+    $('#choice-name').textContent = previews[selected][0];
+    $('#choice-description').textContent = previews[selected][1];
+    $('.choice-preview img').style.objectPosition = data.position;
     const photo = $('.service-image img'); photo.style.objectPosition = data.position; photo.style.transform = `scale(${data.scale})`;
     const copy = $('.service-copy'); copy.classList.remove('changing'); requestAnimationFrame(() => copy.classList.add('changing'));
   }));
-  $('#service-cta').addEventListener('click', () => { if (selected === 'airport' && !$('#destination').value.trim()) $('#destination').value = 'Schiphol'; });
+  document.querySelectorAll('#service-cta,#choice-cta').forEach(link => link.addEventListener('click', () => { if (selected === 'airport' && !$('#destination').value.trim()) $('#destination').value = 'Schiphol'; }));
   const pickup = $('#pickup'), destination = $('#destination'), dialog = $('#booking-dialog'), details = $('#details-form'), result = $('#ride-result');
   $('.swap').addEventListener('click', () => { const origin = pickup.value; pickup.value = destination.value; destination.value = origin; pickup.setCustomValidity(''); destination.setCustomValidity(''); });
   [pickup, destination].forEach(input => input.addEventListener('input', () => input.setCustomValidity('')));
