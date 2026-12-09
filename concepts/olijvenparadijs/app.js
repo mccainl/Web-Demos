@@ -26,7 +26,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 if(!motion.matches && 'IntersectionObserver' in window){
  const observer=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}}},{threshold:0.08});
- for(const el of document.querySelectorAll('.intro-grid,.section-heading,.product-card,.retail-heading,.story-copy')){el.classList.add('reveal');observer.observe(el);}
+ for(const el of document.querySelectorAll('.intro-grid,.taste-copy,.taste-gallery,.section-heading,.product-card,.retail-heading,.story-copy')){el.classList.add('reveal');observer.observe(el);}
  motion.addEventListener('change',()=>{if(motion.matches){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));observer.disconnect();}});
 }
 

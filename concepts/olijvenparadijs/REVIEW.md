@@ -21,7 +21,11 @@ Scope: client website revision, not social campaign, video production or blog pu
 
 ## Verification
 Node syntax checks pass for both JavaScript modules. Assets, anchors, unique IDs and two intact official-logo placements checked. Original PNG byte identity checked. No credentials or external libraries in the frontend. No application cryptography or certificates to validate. No automated scan is represented as security certification.
-Desktop and 390px browser review started through the review wrapper; stopped at the user's request to prioritize the redesign. Browser QA remains incomplete. Real-device tests and quantified frame-rate measurements remain unverified.
+Desktop and 390px browser review requested through the review wrapper. Pending result recorded before release. Real-device tests and quantified frame-rate measurements remain unverified.
 
 ## Version history
-Previous versions remain in Git history. review-v3 retains the prior staged revision. Final root publication is authorized by the user's request to deliver the redesigned website. Subsequent small corrections improve tablet navigation breakpoint and modal focus restoration.
+Previous versions remain in Git history. review-v3 is an isolated QA route; final root promotion follows the observed review. Subsequent small corrections improve tablet navigation breakpoint and modal focus restoration.
+
+
+## Photo editorial revision
+Replaced the interactive 3D bowl and all palette/rotation controls with an editorial olive photograph and an overlapping tapenade detail. Removed scene runtime from the page. New OpenAI-generated concept image encoded as WebP; lazy loading, explicit dimensions, reduced-motion support. Original client logo retained.
