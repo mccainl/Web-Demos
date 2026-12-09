@@ -66,31 +66,5 @@
     const copy = $('.service-copy'); copy.classList.remove('changing'); requestAnimationFrame(() => copy.classList.add('changing'));
   }));
   document.querySelectorAll('#service-cta,#choice-cta').forEach(link => link.addEventListener('click', () => { if (selected === 'airport' && !$('#destination').value.trim()) $('#destination').value = 'Schiphol'; }));
-  const pickup = $('#pickup'), destination = $('#destination'), dialog = $('#booking-dialog'), details = $('#details-form'), result = $('#ride-result');
-  $('.swap').addEventListener('click', () => { const origin = pickup.value; pickup.value = destination.value; destination.value = origin; pickup.setCustomValidity(''); destination.setCustomValidity(''); });
-  [pickup, destination].forEach(input => input.addEventListener('input', () => input.setCustomValidity('')));
-  function setDateMinimum() { const now = new Date(); $('#date').min = [now.getFullYear(), String(now.getMonth()+1).padStart(2,'0'), String(now.getDate()).padStart(2,'0')].join('-'); }
-  setDateMinimum();
-  $('#route-form').addEventListener('submit', e => {
-    e.preventDefault();
-    for (const input of [pickup, destination]) { if (!input.value.trim()) { input.setCustomValidity('Vul een adres of plaats in.'); input.reportValidity(); return; } }
-    if (pickup.value.trim().toLowerCase() === destination.value.trim().toLowerCase()) { destination.setCustomValidity('Kies een andere bestemming dan uw vertrekpunt.'); destination.reportValidity(); return; }
-    $('#summary-from').textContent = pickup.value.trim(); $('#summary-to').textContent = destination.value.trim();
-    setDateMinimum(); result.hidden = true; details.hidden = false;
-    dialog.showModal(); document.body.style.overflow = 'hidden';
-  });
-  $('.close-dialog').addEventListener('click', () => dialog.close());
-  dialog.addEventListener('close', () => { document.body.style.overflow = ''; });
-  dialog.addEventListener('click', e => { if (e.target !== dialog) return; const b = dialog.getBoundingClientRect(); if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom) dialog.close(); });
-  details.addEventListener('input', () => { $('#date').setCustomValidity(''); $('#time').setCustomValidity(''); });
-  details.addEventListener('submit', e => {
-    e.preventDefault(); const time = $('#time'), date = $('#date'); const start = new Date(`${date.value}T${time.value}`);
-    if (Number.isNaN(start.getTime()) || start <= new Date()) { time.setCustomValidity('Kies een datum en tijd in de toekomst.'); time.reportValidity(); return; }
-    const values = [['Vertrek', pickup.value.trim()], ['Bestemming', destination.value.trim()], ['Datum', new Intl.DateTimeFormat('nl-NL', { day:'numeric', month:'long', year:'numeric' }).format(start)], ['Tijd', time.value], ['Reizigers', $('#passengers').value], ['Type rit', $('#service').value]];
-    if ($('#notes').value.trim()) values.push(['Wensen', $('#notes').value.trim()]);
-    const list = $('#ride-summary'); list.replaceChildren();
-    values.forEach(([key,value]) => { const row = document.createElement('div'), term = document.createElement('dt'), description = document.createElement('dd'); term.textContent = key; description.textContent = value; row.append(term, description); list.append(row); });
-    details.hidden = true; result.hidden = false; dialog.scrollTop = 0; $('#edit-ride').focus({ preventScroll:true });
-  });
-  $('#edit-ride').addEventListener('click', () => { result.hidden = true; details.hidden = false; $('#date').focus(); });
+
 })();
