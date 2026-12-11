@@ -10,12 +10,31 @@ for(const dialog of document.querySelectorAll('dialog')){
  dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeDialog(dialog);}});
  dialog.addEventListener('close',()=>{if(!document.querySelector('dialog[open]')){document.body.classList.remove('modal-open');focusTargets.get(dialog)?.focus();}});
 }
-function openEnquiry(category,opener){openDialog(enquiry,opener);}
-for(const button of document.querySelectorAll('[data-enquiry]'))button.addEventListener('click',()=>openEnquiry());
-const categories={gemengde:{title:'Gemengde olijven',category:'Olijven',copy:'Bekijk de aangeleverde productfoto van deze olijvenmix. Neem contact op voor de exacte samenstelling en beschikbare verpakkingen.'},groene:{title:'Groene olijven',category:'Olijven',copy:'Bekijk de aangeleverde productfoto van deze groene olijven. Neem contact op voor de productinformatie en beschikbare verpakkingen.'},olijven:{title:'Olijven',copy:'Een vertrouwde favoriet in het delicatessenassortiment. Ontdek samen met Olijvenparadijs welke olijven bij uw onderneming passen.'},tapenades:{title:'Tapenades',copy:'Voor op brood, bij de borrel en om mee te variëren. Bespreek de mogelijkheden voor tapenades in uw onderneming.'}};
-let selectedCategory='Olijven';
-for(const button of document.querySelectorAll('[data-product]'))button.addEventListener('click',()=>{const item=categories[button.dataset.product];selectedCategory=item.category||item.title;document.querySelector('#product-title').textContent=item.title;document.querySelector('#product-copy').textContent=item.copy;openDialog(product);});
-document.querySelector('#product-enquiry').addEventListener('click',()=>{const opener=focusTargets.get(product);product.close();openEnquiry(selectedCategory,opener);});
+for(const button of document.querySelectorAll('[data-enquiry]'))button.addEventListener('click',()=>openDialog(enquiry,button));
+const products=JSON.parse(document.querySelector('#product-data').textContent);
+const byId=new Map(products.map(item=>[item.id,item]));
+for(const button of document.querySelectorAll('[data-item]'))button.addEventListener('click',()=>{
+ const item=byId.get(button.dataset.item);if(!item)return;
+ document.querySelector('#product-title').textContent=item.name;
+ document.querySelector('#product-category').textContent=item.category;
+ const photo=document.querySelector('#product-photo');photo.src=item.image;photo.alt=item.name+' van Olijvenparadijs';
+ document.querySelector('#product-whatsapp').href='https://wa.me/31616270559?text='+encodeURIComponent('Hallo Olijvenparadijs, ik ontvang graag meer informatie over '+item.name+'.');
+ openDialog(product,button);
+});
+const cards=[...document.querySelectorAll('.catalogue-card')];
+const filters=[...document.querySelectorAll('[data-filter]')];
+const search=document.querySelector('#product-search');const more=document.querySelector('#load-products');
+let activeFilter='all',visibleLimit=12;
+function updateCatalogue(){
+ const query=search.value.trim().toLocaleLowerCase('nl');let matched=0;
+ for(const card of cards){const matches=(activeFilter==='all'||card.dataset.category===activeFilter)&&card.dataset.name.toLocaleLowerCase('nl').includes(query);if(matches)matched++;card.hidden=!matches||matched>visibleLimit;}
+ document.querySelector('#catalogue-count').textContent=Math.min(matched,visibleLimit)+' van '+matched+' producten';
+ document.querySelector('#catalogue-empty').hidden=matched!==0;more.hidden=matched<=visibleLimit;
+}
+for(const button of filters)button.addEventListener('click',()=>{activeFilter=button.dataset.filter;visibleLimit=12;for(const f of filters)f.setAttribute('aria-pressed',String(f===button));updateCatalogue();});
+search.addEventListener('input',()=>{visibleLimit=12;updateCatalogue();});
+more.addEventListener('click',()=>{const firstNew=cards.filter(c=>c.hidden&&(activeFilter==='all'||c.dataset.category===activeFilter)&&c.dataset.name.toLocaleLowerCase('nl').includes(search.value.trim().toLocaleLowerCase('nl')))[0];visibleLimit+=12;updateCatalogue();firstNew?.querySelector('button').focus({preventScroll:true});});
+updateCatalogue();
 const menuToggle=document.querySelector('.menu-toggle');const menu=document.querySelector('#mobile-menu');
 function closeMenu(){menu.hidden=true;menuToggle.setAttribute('aria-expanded','false');menuToggle.setAttribute('aria-label','Menu openen');}
 menuToggle.addEventListener('click',()=>{const isOpen=menuToggle.getAttribute('aria-expanded')==='true';menu.hidden=isOpen;menuToggle.setAttribute('aria-expanded',String(!isOpen));menuToggle.setAttribute('aria-label',isOpen?'Menu openen':'Menu sluiten');});

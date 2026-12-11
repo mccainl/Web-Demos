@@ -36,5 +36,11 @@ Applied the client's supplied Dutch homepage text to the canonical GitHub Pages 
 Preserved the approved original logo, existing client product photographs, editorial design, product dialogs and enquiry-demo disclosures. Updated navigation and form wording for the broader business audience. No domain, hosting provider, form backend or photo compositing changes in this revision. The original product ZIP and requested round-board compositing remain separate work.
 
 
-## Company contact — 11 December 2026
-Added the client-supplied address, telephone, email, KvK and VAT number. Persistent WhatsApp button uses +31616270559. Replaced the non-sending demo form with direct WhatsApp, phone and email links. Product catalogue is prepared separately pending explicit photo-publication approval.
+## Client catalogue and company details — 11 December 2026
+- Source: client email “fotos website”, 45 JPEGs inside producten website.zip. Archive paths, extensions, expansion size and JPEG decoding checked; no executable entries. This is not a malware-scan certification.
+- Original bowls and food composited onto the existing client round-board photo. No generative food edits, colour replacement or new ingredients. Source photographs remain in the client email. Website derivatives are WebP, 865 × 433; source bowls are scaled uniformly.
+- 27 olives, 9 creams/tapenades, 9 delicatessen; category filters, search and progressive display. Product names derive from filenames; no prices, ingredients or allergy claims invented.
+- Added email-signature company address, telephone, email, KvK and VAT ID. These are client-supplied particulars, not certification of registration or VAT validity.
+- Added persistent WhatsApp link and product-specific prefilled messages to +31 6 16 27 05 59. Links open WhatsApp; nothing sends automatically.
+- Removed the non-sending demo form; contact actions now open WhatsApp, phone or email directly.
+- Static syntax, 45 unique product IDs, local assets and anchors passed. Local browser runner unavailable; verify deployed preview visually before release.
