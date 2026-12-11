@@ -11,13 +11,14 @@ for(const dialog of document.querySelectorAll('dialog')){
  dialog.addEventListener('close',()=>{if(!document.querySelector('dialog[open]')){document.body.classList.remove('modal-open');focusTargets.get(dialog)?.focus();}});
 }
 for(const button of document.querySelectorAll('[data-enquiry]'))button.addEventListener('click',()=>openDialog(enquiry,button));
+if(document.querySelector('#product-data')){
 const products=JSON.parse(document.querySelector('#product-data').textContent);
 const byId=new Map(products.map(item=>[item.id,item]));
 for(const button of document.querySelectorAll('[data-item]'))button.addEventListener('click',()=>{
  const item=byId.get(button.dataset.item);if(!item)return;
  document.querySelector('#product-title').textContent=item.name;
  document.querySelector('#product-category').textContent=item.category;
- const photo=document.querySelector('#product-photo');photo.src=item.image;photo.alt=item.name+' van Olijvenparadijs';
+ const photo=document.querySelector('#product-photo');photo.src=item.fullImage||item.image;photo.alt=item.name+' van Olijvenparadijs';
  document.querySelector('#product-whatsapp').href='https://wa.me/31616270559?text='+encodeURIComponent('Hallo Olijvenparadijs, ik ontvang graag meer informatie over '+item.name+'.');
  document.querySelector('#product-email').href='mailto:olijvenparadijs@outlook.com?subject='+encodeURIComponent('Productinformatie: '+item.name)+'&body='+encodeURIComponent('Hallo Olijvenparadijs, ik ontvang graag meer informatie over '+item.name+'.');
  openDialog(product,button);
@@ -36,12 +37,13 @@ for(const button of filters)button.addEventListener('click',()=>{activeFilter=bu
 search.addEventListener('input',()=>{visibleLimit=12;updateCatalogue();});
 more.addEventListener('click',()=>{const firstNew=cards.filter(c=>c.hidden&&(activeFilter==='all'||c.dataset.category===activeFilter)&&c.dataset.name.toLocaleLowerCase('nl').includes(search.value.trim().toLocaleLowerCase('nl')))[0];visibleLimit+=12;updateCatalogue();firstNew?.querySelector('button').focus({preventScroll:true});});
 updateCatalogue();
+}
 const menuToggle=document.querySelector('.menu-toggle');const menu=document.querySelector('#mobile-menu');
 function closeMenu(){menu.hidden=true;menuToggle.setAttribute('aria-expanded','false');menuToggle.setAttribute('aria-label','Menu openen');}
 menuToggle.addEventListener('click',()=>{const isOpen=menuToggle.getAttribute('aria-expanded')==='true';menu.hidden=isOpen;menuToggle.setAttribute('aria-expanded',String(!isOpen));menuToggle.setAttribute('aria-label',isOpen?'Menu openen':'Menu sluiten');});
 for(const link of menu.querySelectorAll('a,button'))link.addEventListener('click',closeMenu);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
-document.querySelector('#b2b-form').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);location.href='mailto:olijvenparadijs@outlook.com?subject='+encodeURIComponent('B2B aanvraag: '+d.get('company'))+'&body='+encodeURIComponent('Bedrijf: '+d.get('company')+'\nContactpersoon: '+d.get('name')+'\nE-mail: '+d.get('email')+'\n\n'+d.get('message'));});
+document.querySelector('#b2b-form')?.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);location.href='mailto:olijvenparadijs@outlook.com?subject='+encodeURIComponent('B2B aanvraag: '+d.get('company'))+'&body='+encodeURIComponent('Bedrijf: '+d.get('company')+'\nContactpersoon: '+d.get('name')+'\nE-mail: '+d.get('email')+'\n\n'+d.get('message'));});
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 if(!motion.matches && 'IntersectionObserver' in window){
  const observer=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}}},{threshold:0.08});

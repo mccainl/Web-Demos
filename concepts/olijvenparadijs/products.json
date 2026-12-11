@@ -4,314 +4,359 @@
     "name": "Amandel olijven (kruidenmix)",
     "category": "Olijven",
     "image": "assets/products/amandel-olijven-kruidenmix.webp",
-    "source": "Olijven/Amandel olijven (kruidenmix).jpg"
+    "source": "Olijven/Amandel olijven (kruidenmix).jpg",
+    "fullImage": "assets/products-full/amandel-olijven-kruidenmix.webp"
   },
   {
     "id": "bella-olijven-met-kruiden",
     "name": "Bella olijven met kruiden",
     "category": "Olijven",
     "image": "assets/products/bella-olijven-met-kruiden.webp",
-    "source": "Olijven/bella-olijven-met-kruiden.jpg"
+    "source": "Olijven/bella-olijven-met-kruiden.jpg",
+    "fullImage": "assets/products-full/bella-olijven-met-kruiden.webp"
   },
   {
     "id": "bella-olijven-met-kruiden-pikant",
     "name": "Bella olijven met kruiden (pikant)",
     "category": "Olijven",
     "image": "assets/products/bella-olijven-met-kruiden-pikant.webp",
-    "source": "Olijven/bella-olijven-met-kruiden-(pikant).jpg"
+    "source": "Olijven/bella-olijven-met-kruiden-(pikant).jpg",
+    "fullImage": "assets/products-full/bella-olijven-met-kruiden-pikant.webp"
   },
   {
     "id": "bella-olijven-naturel",
     "name": "Bella olijven naturel",
     "category": "Olijven",
     "image": "assets/products/bella-olijven-naturel.webp",
-    "source": "Olijven/bella-olijven-naturel.jpg"
+    "source": "Olijven/bella-olijven-naturel.jpg",
+    "fullImage": "assets/products-full/bella-olijven-naturel.webp"
   },
   {
     "id": "calamata-kruidenmix",
     "name": "Calamata kruidenmix",
     "category": "Olijven",
     "image": "assets/products/calamata-kruidenmix.webp",
-    "source": "Olijven/calamata kruidenmix.jpg"
+    "source": "Olijven/calamata kruidenmix.jpg",
+    "fullImage": "assets/products-full/calamata-kruidenmix.webp"
   },
   {
     "id": "calamata-olijven-naturel",
     "name": "Calamata olijven naturel",
     "category": "Olijven",
     "image": "assets/products/calamata-olijven-naturel.webp",
-    "source": "Olijven/Calamata olijven naturel.jpg"
+    "source": "Olijven/Calamata olijven naturel.jpg",
+    "fullImage": "assets/products-full/calamata-olijven-naturel.webp"
   },
   {
     "id": "calamata-pikant",
     "name": "Calamata pikant",
     "category": "Olijven",
     "image": "assets/products/calamata-pikant.webp",
-    "source": "Olijven/calamata pikant.jpg"
+    "source": "Olijven/calamata pikant.jpg",
+    "fullImage": "assets/products-full/calamata-pikant.webp"
   },
   {
     "id": "feta-dille-olijven",
     "name": "Feta Dille olijven",
     "category": "Olijven",
     "image": "assets/products/feta-dille-olijven.webp",
-    "source": "Olijven/Feta Dille olijven.jpg"
+    "source": "Olijven/Feta Dille olijven.jpg",
+    "fullImage": "assets/products-full/feta-dille-olijven.webp"
   },
   {
     "id": "feta-roomkaas-olijven-groen",
     "name": "Feta roomkaas olijven groen",
     "category": "Olijven",
     "image": "assets/products/feta-roomkaas-olijven-groen.webp",
-    "source": "Olijven/Feta roomkaas olijven groen.jpg"
+    "source": "Olijven/Feta roomkaas olijven groen.jpg",
+    "fullImage": "assets/products-full/feta-roomkaas-olijven-groen.webp"
   },
   {
     "id": "feta-roomkaas-olijven-zwart",
     "name": "Feta roomkaas olijven zwart",
     "category": "Olijven",
     "image": "assets/products/feta-roomkaas-olijven-zwart.webp",
-    "source": "Olijven/Feta roomkaas olijven zwart.jpg"
+    "source": "Olijven/Feta roomkaas olijven zwart.jpg",
+    "fullImage": "assets/products-full/feta-roomkaas-olijven-zwart.webp"
   },
   {
     "id": "groen-pesto-olijven",
     "name": "Groen pesto olijven",
     "category": "Olijven",
     "image": "assets/products/groen-pesto-olijven.webp",
-    "source": "Olijven/Groen pesto olijven.jpg"
+    "source": "Olijven/Groen pesto olijven.jpg",
+    "fullImage": "assets/products-full/groen-pesto-olijven.webp"
   },
   {
     "id": "hete-olijven-special",
     "name": "Hete Olijven Special",
     "category": "Olijven",
     "image": "assets/products/hete-olijven-special.webp",
-    "source": "Olijven/Hete Olijven Special.jpg"
+    "source": "Olijven/Hete Olijven Special.jpg",
+    "fullImage": "assets/products-full/hete-olijven-special.webp"
   },
   {
     "id": "italiaans-bella-red",
     "name": "Italiaans Bella (red)",
     "category": "Olijven",
     "image": "assets/products/italiaans-bella-red.webp",
-    "source": "Olijven/Italiaans Bella (red).JPG"
+    "source": "Olijven/Italiaans Bella (red).JPG",
+    "fullImage": "assets/products-full/italiaans-bella-red.webp"
   },
   {
     "id": "italiaans-bella-red-kruidenmix",
     "name": "Italiaans Bella Red (kruidenmix)",
     "category": "Olijven",
     "image": "assets/products/italiaans-bella-red-kruidenmix.webp",
-    "source": "Olijven/Italiaans Bella Red (kruidenmix).JPG"
+    "source": "Olijven/Italiaans Bella Red (kruidenmix).JPG",
+    "fullImage": "assets/products-full/italiaans-bella-red-kruidenmix.webp"
   },
   {
     "id": "knoflookolijven",
     "name": "Knoflookolijven",
     "category": "Olijven",
     "image": "assets/products/knoflookolijven.webp",
-    "source": "Olijven/Knoflookolijven.jpg"
+    "source": "Olijven/Knoflookolijven.jpg",
+    "fullImage": "assets/products-full/knoflookolijven.webp"
   },
   {
     "id": "naturel-olijven-kruidenmix",
     "name": "Naturel olijven kruidenmix",
     "category": "Olijven",
     "image": "assets/products/naturel-olijven-kruidenmix.webp",
-    "source": "Olijven/Naturel olijven kruidenmix.jpg"
+    "source": "Olijven/Naturel olijven kruidenmix.jpg",
+    "fullImage": "assets/products-full/naturel-olijven-kruidenmix.webp"
   },
   {
     "id": "naturel-olijven-kruidenmix-pikant",
     "name": "Naturel olijven kruidenmix pikant",
     "category": "Olijven",
     "image": "assets/products/naturel-olijven-kruidenmix-pikant.webp",
-    "source": "Olijven/Naturel olijven kruidenmix pikant.jpg"
+    "source": "Olijven/Naturel olijven kruidenmix pikant.jpg",
+    "fullImage": "assets/products-full/naturel-olijven-kruidenmix-pikant.webp"
   },
   {
     "id": "olijvenmix-deluxe",
     "name": "Olijvenmix deluxe",
     "category": "Olijven",
     "image": "assets/products/olijvenmix-deluxe.webp",
-    "source": "Olijven/Olijvenmix deluxe.jpg"
+    "source": "Olijven/Olijvenmix deluxe.jpg",
+    "fullImage": "assets/products-full/olijvenmix-deluxe.webp"
   },
   {
     "id": "olijvenmix-kruidenmix",
     "name": "Olijvenmix kruidenmix",
     "category": "Olijven",
     "image": "assets/products/olijvenmix-kruidenmix.webp",
-    "source": "Olijven/Olijvenmix kruidenmix.jpg"
+    "source": "Olijven/Olijvenmix kruidenmix.jpg",
+    "fullImage": "assets/products-full/olijvenmix-kruidenmix.webp"
   },
   {
     "id": "olijvenmix-pepperoni",
     "name": "Olijvenmix pepperoni",
     "category": "Olijven",
     "image": "assets/products/olijvenmix-pepperoni.webp",
-    "source": "Olijven/Olijvenmix pepperoni.jpg"
+    "source": "Olijven/Olijvenmix pepperoni.jpg",
+    "fullImage": "assets/products-full/olijvenmix-pepperoni.webp"
   },
   {
     "id": "olijvenmix-tomato",
     "name": "Olijvenmix tomato",
     "category": "Olijven",
     "image": "assets/products/olijvenmix-tomato.webp",
-    "source": "Olijven/Olijvenmix tomato.jpg"
+    "source": "Olijven/Olijvenmix tomato.jpg",
+    "fullImage": "assets/products-full/olijvenmix-tomato.webp"
   },
   {
     "id": "paprika-olijven-kruidenmix",
     "name": "Paprika olijven kruidenmix",
     "category": "Olijven",
     "image": "assets/products/paprika-olijven-kruidenmix.webp",
-    "source": "Olijven/Paprika olijven kruidenmix.jpg"
+    "source": "Olijven/Paprika olijven kruidenmix.jpg",
+    "fullImage": "assets/products-full/paprika-olijven-kruidenmix.webp"
   },
   {
     "id": "paprika-olijven-naturel",
     "name": "Paprika olijven naturel",
     "category": "Olijven",
     "image": "assets/products/paprika-olijven-naturel.webp",
-    "source": "Olijven/Paprika olijven naturel.jpg"
+    "source": "Olijven/Paprika olijven naturel.jpg",
+    "fullImage": "assets/products-full/paprika-olijven-naturel.webp"
   },
   {
     "id": "sambal-olijven-met-pit",
     "name": "Sambal olijven met pit",
     "category": "Olijven",
     "image": "assets/products/sambal-olijven-met-pit.webp",
-    "source": "Olijven/Sambal olijven met pit.jpg"
+    "source": "Olijven/Sambal olijven met pit.jpg",
+    "fullImage": "assets/products-full/sambal-olijven-met-pit.webp"
   },
   {
     "id": "sambal-olijven-zonder-pit",
     "name": "Sambal olijven zonder pit",
     "category": "Olijven",
     "image": "assets/products/sambal-olijven-zonder-pit.webp",
-    "source": "Olijven/Sambal olijven zonder pit.jpg"
+    "source": "Olijven/Sambal olijven zonder pit.jpg",
+    "fullImage": "assets/products-full/sambal-olijven-zonder-pit.webp"
   },
   {
     "id": "zwarte-olijven-met-pit",
     "name": "Zwarte olijven met pit",
     "category": "Olijven",
     "image": "assets/products/zwarte-olijven-met-pit.webp",
-    "source": "Olijven/Zwarte olijven met pit.jpg"
+    "source": "Olijven/Zwarte olijven met pit.jpg",
+    "fullImage": "assets/products-full/zwarte-olijven-met-pit.webp"
   },
   {
     "id": "zwarte-olijven-zonder-pit",
     "name": "Zwarte olijven zonder pit",
     "category": "Olijven",
     "image": "assets/products/zwarte-olijven-zonder-pit.webp",
-    "source": "Olijven/Zwarte olijven zonder pit.jpg"
+    "source": "Olijven/Zwarte olijven zonder pit.jpg",
+    "fullImage": "assets/products-full/zwarte-olijven-zonder-pit.webp"
   },
   {
     "id": "auberginecreme",
     "name": "Auberginecreme",
     "category": "Crèmes & tapenades",
     "image": "assets/products/auberginecreme.webp",
-    "source": "Cremes & Tapenades/Auberginecreme.jpg"
+    "source": "Cremes & Tapenades/Auberginecreme.jpg",
+    "fullImage": "assets/products-full/auberginecreme.webp"
   },
   {
     "id": "avocadocreme",
     "name": "Avocadocreme",
     "category": "Crèmes & tapenades",
     "image": "assets/products/avocadocreme.webp",
-    "source": "Cremes & Tapenades/avocadocreme.jpg"
+    "source": "Cremes & Tapenades/avocadocreme.jpg",
+    "fullImage": "assets/products-full/avocadocreme.webp"
   },
   {
     "id": "baba-ganooush",
     "name": "Baba ganoush",
     "category": "Crèmes & tapenades",
     "image": "assets/products/baba-ganooush.webp",
-    "source": "Cremes & Tapenades/baba ganooush.jpg"
+    "source": "Cremes & Tapenades/baba ganooush.jpg",
+    "fullImage": "assets/products-full/baba-ganooush.webp"
   },
   {
     "id": "groene-pesto-tapenade",
     "name": "Groene pesto tapenade",
     "category": "Crèmes & tapenades",
     "image": "assets/products/groene-pesto-tapenade.webp",
-    "source": "Cremes & Tapenades/Groene pesto tapenade.jpg"
+    "source": "Cremes & Tapenades/Groene pesto tapenade.jpg",
+    "fullImage": "assets/products-full/groene-pesto-tapenade.webp"
   },
   {
     "id": "hete-pepers-pesto-creme",
     "name": "Hete pepers pesto creme",
     "category": "Crèmes & tapenades",
     "image": "assets/products/hete-pepers-pesto-creme.webp",
-    "source": "Cremes & Tapenades/Hete pepers pesto creme.jpg"
+    "source": "Cremes & Tapenades/Hete pepers pesto creme.jpg",
+    "fullImage": "assets/products-full/hete-pepers-pesto-creme.webp"
   },
   {
     "id": "paprikacreme",
     "name": "Paprikacreme",
     "category": "Crèmes & tapenades",
     "image": "assets/products/paprikacreme.webp",
-    "source": "Cremes & Tapenades/Paprikacreme.jpg"
+    "source": "Cremes & Tapenades/Paprikacreme.jpg",
+    "fullImage": "assets/products-full/paprikacreme.webp"
   },
   {
     "id": "sweetcreme",
     "name": "Sweetcreme",
     "category": "Crèmes & tapenades",
     "image": "assets/products/sweetcreme.webp",
-    "source": "Cremes & Tapenades/Sweetcreme.jpg"
+    "source": "Cremes & Tapenades/Sweetcreme.jpg",
+    "fullImage": "assets/products-full/sweetcreme.webp"
   },
   {
     "id": "tomaat-feta-tapenade",
     "name": "Tomaat Feta tapenade",
     "category": "Crèmes & tapenades",
     "image": "assets/products/tomaat-feta-tapenade.webp",
-    "source": "Cremes & Tapenades/Tomaat Feta tapenade.jpg"
+    "source": "Cremes & Tapenades/Tomaat Feta tapenade.jpg",
+    "fullImage": "assets/products-full/tomaat-feta-tapenade.webp"
   },
   {
     "id": "tzaziki",
     "name": "Tzatziki",
     "category": "Crèmes & tapenades",
     "image": "assets/products/tzaziki.webp",
-    "source": "Cremes & Tapenades/Tzaziki.jpg"
+    "source": "Cremes & Tapenades/Tzaziki.jpg",
+    "fullImage": "assets/products-full/tzaziki.webp"
   },
   {
     "id": "ansjovisfilet-naturel",
     "name": "Ansjovisfilet (naturel)",
     "category": "Delicatessen",
     "image": "assets/products/ansjovisfilet-naturel.webp",
-    "source": "Delicatessen/ansjovisfilet-(naturel).jpg"
+    "source": "Delicatessen/ansjovisfilet-(naturel).jpg",
+    "fullImage": "assets/products-full/ansjovisfilet-naturel.webp"
   },
   {
     "id": "ansjovisfilet-pikant",
     "name": "Ansjovisfilet (pikant)",
     "category": "Delicatessen",
     "image": "assets/products/ansjovisfilet-pikant.webp",
-    "source": "Delicatessen/ansjovisfilet-(pikant)..jpg"
+    "source": "Delicatessen/ansjovisfilet-(pikant)..jpg",
+    "fullImage": "assets/products-full/ansjovisfilet-pikant.webp"
   },
   {
     "id": "dolmaki",
     "name": "Dolmaki",
     "category": "Delicatessen",
     "image": "assets/products/dolmaki.webp",
-    "source": "Delicatessen/Dolmaki.jpg"
+    "source": "Delicatessen/Dolmaki.jpg",
+    "fullImage": "assets/products-full/dolmaki.webp"
   },
   {
     "id": "fetakaas-pepers",
     "name": "Fetakaas pepers",
     "category": "Delicatessen",
     "image": "assets/products/fetakaas-pepers.webp",
-    "source": "Delicatessen/Fetakaas pepers.jpg"
+    "source": "Delicatessen/Fetakaas pepers.jpg",
+    "fullImage": "assets/products-full/fetakaas-pepers.webp"
   },
   {
     "id": "semi-zon-gedroogde-tomaten",
     "name": "Semi-zongedroogde tomaten",
     "category": "Delicatessen",
     "image": "assets/products/semi-zon-gedroogde-tomaten.webp",
-    "source": "Delicatessen/Semi zon gedroogde tomaten.jpg"
+    "source": "Delicatessen/Semi zon gedroogde tomaten.jpg",
+    "fullImage": "assets/products-full/semi-zon-gedroogde-tomaten.webp"
   },
   {
     "id": "surimis",
     "name": "Surimis",
     "category": "Delicatessen",
     "image": "assets/products/surimis.webp",
-    "source": "Delicatessen/Surimis.jpg"
+    "source": "Delicatessen/Surimis.jpg",
+    "fullImage": "assets/products-full/surimis.webp"
   },
   {
     "id": "sweetpeppers",
     "name": "Sweetpeppers",
     "category": "Delicatessen",
     "image": "assets/products/sweetpeppers.webp",
-    "source": "Delicatessen/Sweetpeppers.jpg"
+    "source": "Delicatessen/Sweetpeppers.jpg",
+    "fullImage": "assets/products-full/sweetpeppers.webp"
   },
   {
     "id": "zoet-zure-griekse-pepers",
     "name": "Zoet zure griekse pepers",
     "category": "Delicatessen",
     "image": "assets/products/zoet-zure-griekse-pepers.webp",
-    "source": "Delicatessen/zoet zure griekse pepers.jpg"
+    "source": "Delicatessen/zoet zure griekse pepers.jpg",
+    "fullImage": "assets/products-full/zoet-zure-griekse-pepers.webp"
   },
   {
     "id": "zon-gedroogde-tomaten",
     "name": "Zongedroogde tomaten",
     "category": "Delicatessen",
     "image": "assets/products/zon-gedroogde-tomaten.webp",
-    "source": "Delicatessen/Zon gedroogde tomaten.jpg"
+    "source": "Delicatessen/Zon gedroogde tomaten.jpg",
+    "fullImage": "assets/products-full/zon-gedroogde-tomaten.webp"
   }
 ]
