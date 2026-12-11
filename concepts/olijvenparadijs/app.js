@@ -18,7 +18,7 @@ for(const button of document.querySelectorAll('[data-item]'))button.addEventList
  document.querySelector('#product-title').textContent=item.name;
  document.querySelector('#product-category').textContent=item.category;
  const photo=document.querySelector('#product-photo');photo.src=item.image;photo.alt=item.name+' van Olijvenparadijs';
- document.querySelector('#product-whatsapp').href='https://wa.me/31616270559?text='+encodeURIComponent('Hallo Olijvenparadijs, ik ontvang graag meer informatie over '+item.name+'.');
+ document.querySelector('#product-whatsapp').href='https://wa.me/31618992484?text='+encodeURIComponent('Hallo Olijvenparadijs, ik ontvang graag meer informatie over '+item.name+'.');
  openDialog(product,button);
 });
 const cards=[...document.querySelectorAll('.catalogue-card')];
