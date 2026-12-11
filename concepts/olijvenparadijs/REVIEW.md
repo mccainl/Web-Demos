@@ -29,3 +29,8 @@ Previous versions remain in Git history. review-v3 is an isolated QA route; fina
 
 ## Photo editorial revision
 Replaced the interactive 3D bowl and all palette/rotation controls with an editorial olive photograph and an overlapping tapenade detail. Removed scene runtime from the page. New OpenAI-generated concept image encoded as WebP; lazy loading, explicit dimensions, reduced-motion support. Original client logo retained.
+
+## Homepage copy — 11 December 2026
+Applied the client's supplied Dutch homepage text to the canonical GitHub Pages root. Includes the headline and tagline, Greek/mediterranean wholesale introduction, quality and garlic-olive speciality, international partnership, business audience and closing invitation. Origin, quality and supply claims are client-provided marketing copy, not independent certification.
+
+Preserved the approved original logo, existing client product photographs, editorial design, product dialogs and enquiry-demo disclosures. Updated navigation and form wording for the broader business audience. No domain, hosting provider, form backend or photo compositing changes in this revision. The original product ZIP and requested round-board compositing remain separate work.
