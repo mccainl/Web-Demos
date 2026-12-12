@@ -43,7 +43,7 @@ function closeMenu(){menu.hidden=true;menuToggle.setAttribute('aria-expanded','f
 menuToggle.addEventListener('click',()=>{const isOpen=menuToggle.getAttribute('aria-expanded')==='true';menu.hidden=isOpen;menuToggle.setAttribute('aria-expanded',String(!isOpen));menuToggle.setAttribute('aria-label',isOpen?'Menu openen':'Menu sluiten');});
 for(const link of menu.querySelectorAll('a,button'))link.addEventListener('click',closeMenu);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();});
-document.querySelector('#b2b-form')?.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);location.href='mailto:olijvenparadijs@outlook.com?subject='+encodeURIComponent('B2B aanvraag: '+d.get('company'))+'&body='+encodeURIComponent('Bedrijf: '+d.get('company')+'\nContactpersoon: '+d.get('name')+'\nE-mail: '+d.get('email')+'\n\n'+d.get('message'));});
+document.querySelector('#b2b-form')?.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);location.href='mailto:olijvenparadijs@outlook.com?subject='+encodeURIComponent('Contactaanvraag: '+(d.get('company')||d.get('name')))+'&body='+encodeURIComponent('Bedrijf: '+d.get('company')+'\nContactpersoon: '+d.get('name')+'\nE-mail: '+d.get('email')+'\n\n'+d.get('message'));});
 const motion=matchMedia('(prefers-reduced-motion: reduce)');
 if(!motion.matches && 'IntersectionObserver' in window){
  const observer=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}}},{threshold:0.08});
