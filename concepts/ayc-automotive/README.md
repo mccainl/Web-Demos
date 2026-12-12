@@ -1,6 +1,6 @@
 # AYC Automotive — MCC concept
 
-New client-facing website concept requested by MCC's owner on 12 December 2026. Target: https://mccainl.github.io/Web-Demos/ayc-automotive/ . This URL is a target until the Pages deployment and browser inspection succeed.
+New client-facing website concept requested by MCC's owner on 12 December 2026. Published concept: https://mccainl.github.io/Web-Demos/ayc-automotive/ .
 
 ## Accepted scope
 
@@ -40,7 +40,7 @@ Fonts: self-hosted Inter variable and Instrument Serif italic from Google Fonts;
 
 Run JavaScript syntax checks, local asset/anchor integrity checks, and the responsive browser workflow before declaring verified. Chromium widths: 360, 390, 768 and 1440. WebKit: 390 CSS pixels with mobile/touch emulation. These are emulated checks, not a physical iPhone test. The browser workflow covers filtered stock, favorites persistence, gallery, finance limits, non-transmitting enquiry, local price/status management and reset, sort/search, mobile navigation, disclosures, reduced motion, images, fonts, overflow and errors.
 
-Live visual QA and final result are recorded after deployment. No blog, advertising campaign or social publication is requested by this private client-concept task.
+Live Chrome visual inspection completed on 12 December 2026 for the desktop hero, finance section and 390 CSS-pixel collection/hero preview. This is not a physical device test. Automated results and screenshot artifacts are available under the [AYC verification workflow](https://github.com/mccainl/Web-Demos/actions/workflows/verify-ayc.yml). Artifacts are retained for 14 days. Narrow layouts retain the sorting control; light-background eyebrow text and demo labels use a darker copper for contrast. No blog, advertising campaign or social publication is requested by this client-concept task.
 
 ## Production handover
 
