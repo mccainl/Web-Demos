@@ -1,0 +1,31 @@
+name: Verify AYC Automotive concept
+on:
+  push:
+    branches: [main]
+    paths: ['concepts/ayc-automotive/**', 'qa/verify-ayc.cjs', '.github/workflows/verify-ayc.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Syntax checks
+        run: |
+          node --check concepts/ayc-automotive/app.js
+          node --check concepts/ayc-automotive/cars.js
+      - run: npm install --no-save --ignore-scripts playwright@1.62.1
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Verify responsive customer and stock-management journeys
+        run: node qa/verify-ayc.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ayc-concept-qa
+          path: qa-results/ayc/
+          retention-days: 14
