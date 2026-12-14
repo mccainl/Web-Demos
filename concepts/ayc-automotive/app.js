@@ -162,7 +162,7 @@
   }
   motion.addEventListener('click',()=>{paused=!paused;updateMotion();});
   sound.addEventListener('click',()=>{
-    film.muted=!film.muted;film.volume=.5;
+    film.muted=!film.muted;film.volume=1;
     sound.setAttribute('aria-pressed',String(!film.muted));
     sound.setAttribute('aria-label',film.muted?'Schakel achtergrondgeluid in':'Schakel achtergrondgeluid uit');
     sound.innerHTML=film.muted?'Geluid aan <span aria-hidden="true">⌁</span>':'Geluid uit <span aria-hidden="true">⌁</span>';
