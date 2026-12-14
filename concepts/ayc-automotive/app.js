@@ -149,9 +149,9 @@
   const media=matchMedia('(prefers-reduced-motion: reduce)');let paused=media.matches;let heroVisible=true;
   const hero=$('.hero'),motion=$('#motion-toggle');
   const film=$('#showroom-film'), sound=$('#sound-toggle');
-  // Calm, continuous showroom playback; preserve soundtrack pitch.
+  // Repeat the film at its original native speed.
   film.loop=true;
-  film.defaultPlaybackRate=.5;
+  film.defaultPlaybackRate=1;
   film.preservesPitch=true;
   let loaded=false;
   function updateMotion(){
@@ -162,7 +162,7 @@
     motion.innerHTML=stopped?'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m5 3 7 5-7 5Z"/></svg>':'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3v10M11 3v10"/></svg>';
     if(stopped||!heroVisible||document.hidden){film.pause();return;}
     if(!loaded){const source=film.querySelector('source');source.src=source.dataset.src;film.load();loaded=true;}
-    film.playbackRate=.5;
+    film.playbackRate=1;
     film.play().catch(()=>{ /* Poster remains available if autoplay is blocked. */ });
   }
   motion.addEventListener('click',()=>{paused=!paused;updateMotion();});
