@@ -13,7 +13,13 @@ async function checkLayout(page,label){const dim=await page.evaluate(()=>({w:inn
 async function journey(browser,options,label){
  const context=await browser.newContext(options);const page=await context.newPage();const errors=[],failed=[],writes=[];
  page.on('pageerror',e=>errors.push(String(e)));page.on('response',r=>{if(r.status()>=400)failed.push(r.url()+' '+r.status());});page.on('request',r=>{if(!['GET','HEAD'].includes(r.method()))writes.push(r.method()+' '+r.url());});
- await page.goto('http://127.0.0.1:4189/',{waitUntil:'networkidle'});await page.locator('.car-card').first().waitFor();await page.screenshot({path:output+'/'+label+'-hero.png'});await checkLayout(page,label);
+ await page.goto('http://127.0.0.1:4189/',{waitUntil:'networkidle'});await page.locator('.car-card').first().waitFor();
+ await page.waitForFunction(()=>{const v=document.querySelector('#showroom-film');return v&&v.readyState>=2&&v.videoWidth===1280;},null,{timeout:20000});
+ const film=await page.locator('#showroom-film').evaluate(v=>({width:v.videoWidth,height:v.videoHeight,rate:v.playbackRate,loop:v.loop,box:v.getBoundingClientRect().height,source:v.currentSrc}));
+ assert.equal(film.rate,1);assert.equal(film.loop,true);assert.ok(film.box>200,label+' visible video box');assert.match(film.source,/showroom-compatible.mp4/);
+ await page.locator('#sound-toggle').click();await page.waitForFunction(()=>{const v=document.querySelector('#showroom-film');return !v.paused&&!v.muted&&v.currentTime>0;},null,{timeout:10000});
+ await page.locator('#sound-toggle').click();
+await page.screenshot({path:output+'/'+label+'-hero.png'});await checkLayout(page,label);
  assert.equal(await page.locator('.car-card').count(),6);await page.locator('[data-brand="BMW"]').click();assert.equal(await page.locator('.car-card').count(),1);assert.match(await page.locator('.car-card').innerText(),/1-serie/);
  await page.locator('[data-save]').click();await page.getByRole('button',{name:/Bekijk favorieten/}).click();assert.equal(await page.locator('.car-card').count(),1);await page.reload();await page.getByRole('button',{name:/Bekijk favorieten/}).click();assert.equal(await page.locator('.car-card').count(),1);
  await page.locator('[data-open-car]').first().click();await page.locator('#vehicle-dialog').waitFor({state:'visible'});const oldPhoto=await page.locator('#vehicle-photo').getAttribute('src');await page.locator('#gallery-next').click();assert.notEqual(await page.locator('#vehicle-photo').getAttribute('src'),oldPhoto);await page.locator('[data-photo="4"]').click();assert.equal(await page.locator('#gallery-position').innerText(),'5 / 5');
