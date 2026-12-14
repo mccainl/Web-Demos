@@ -153,7 +153,8 @@
   film.loop=true;
   film.defaultPlaybackRate=1;
   film.preservesPitch=true;
-  let loaded=false;
+  film.muted=true;
+  film.defaultMuted=true;
   function updateMotion(){
     const stopped=paused;
     hero.classList.toggle('motion-paused',stopped);
@@ -161,9 +162,15 @@
     motion.setAttribute('aria-label',stopped?'Speel showroomfilm af':'Pauzeer showroomfilm');
     motion.innerHTML=stopped?'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m5 3 7 5-7 5Z"/></svg>':'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3v10M11 3v10"/></svg>';
     if(stopped||!heroVisible||document.hidden){film.pause();return;}
-    if(!loaded){const source=film.querySelector('source');source.src=source.dataset.src;film.load();loaded=true;}
     film.playbackRate=1;
-    film.play().catch(()=>{ /* Poster remains available if autoplay is blocked. */ });
+    film.play().catch(()=>{
+      if(!film.paused)return;
+      paused=true;
+      hero.classList.add('motion-paused');
+      motion.setAttribute('aria-pressed','true');
+      motion.setAttribute('aria-label','Speel showroomfilm af');
+      motion.innerHTML='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m5 3 7 5-7 5Z"/></svg>';
+    });
   }
   motion.addEventListener('click',()=>{paused=!paused;updateMotion();});
   sound.addEventListener('click',()=>{
