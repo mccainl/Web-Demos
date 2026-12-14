@@ -18,7 +18,7 @@ async function journey(browser,options,label){
  await page.goto('http://127.0.0.1:4189/',{waitUntil:'networkidle'});await page.locator('.car-card').first().waitFor();
  await page.waitForFunction(()=>{const v=document.querySelector('#showroom-film');return v&&v.readyState>=2&&v.videoWidth===1280;},null,{timeout:20000});
  const film=await page.locator('#showroom-film').evaluate(v=>({width:v.videoWidth,height:v.videoHeight,rate:v.playbackRate,loop:v.loop,box:v.getBoundingClientRect().height,source:v.currentSrc}));
- assert.equal(film.rate,1);assert.equal(film.loop,true);assert.ok(film.box>200,label+' visible video box');assert.match(film.source,/showroom-compatible.mp4/);
+ assert.equal(film.rate,1);assert.equal(film.loop,true);assert.ok(film.box>200,label+' visible video box');assert.match(film.source,/showroom-engine.mp4/);
  await page.locator('#sound-toggle').click();await page.waitForFunction(()=>{const v=document.querySelector('#showroom-film');return !v.paused&&!v.muted&&v.currentTime>0;},null,{timeout:10000});
  await page.locator('#sound-toggle').click();
 await page.screenshot({path:output+'/'+label+'-hero.png'});await checkLayout(page,label);
