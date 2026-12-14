@@ -9,13 +9,14 @@
   <meta name="description" content="Een nieuwe online showroom voor AYC Automotive. Ontdek het interactieve websiteconcept van MCC: collectie, voertuigdetails en een financieringsdemonstratie.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/hero-coupe.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/showroom-poster.webp" as="image" fetchpriority="high">
   <link rel="stylesheet" href="tokens.css?v=20261212.2">
   <link rel="stylesheet" href="base.css?v=20261212.2">
   <link rel="stylesheet" href="components.css?v=20261212.2">
   <link rel="stylesheet" href="pages.css?v=20261212.2">
   <script defer src="cars.js"></script>
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="cinema.css?v=20261214.1">
+  <script defer src="app.js?v=20261214.1"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Naar de inhoud</a>
@@ -28,11 +29,12 @@
   </header>
   <main id="main">
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <div class="hero-architecture" aria-hidden="true"><div class="light-panel light-panel-one"></div><div class="light-panel light-panel-two"></div><div class="stage-floor"></div><span class="hero-ghost">AYC</span><div class="hero-orb"></div></div>
+      <div class="hero-film" aria-hidden="true"><video id="showroom-film" muted loop playsinline preload="none" poster="assets/showroom-poster.webp"><source data-src="assets/showroom-film.mp4" type="video/mp4"></video></div>
       <div class="hero-content"><p class="eyebrow hero-eyebrow"><span class="tiny-rule"></span>Karakter op vier wielen</p><h1 id="hero-title">Meer dan<br>een auto.<br><em>Een gevoel.</em></h1><p class="hero-description">Voor de rit waar je naar uitkijkt.<br>En de auto die echt bij je past.</p><div class="hero-buttons"><a href="#collectie" class="button button-gold">Ontdek de collectie <span class="button-dot" aria-hidden="true"></span></a><a href="#contact" class="hero-secondary">Maak kennis met AYC</a></div></div>
-      <div class="hero-car-wrap" id="hero-car-wrap"><img class="hero-car" src="assets/hero-coupe.webp" width="1536" height="1024" alt="Illustratief zilverkleurig sportcoupé in een virtuele showroom" fetchpriority="high" id="hero-car"><div class="car-ground" aria-hidden="true"></div></div>
-      <div class="hero-bottom"><span>Cuijk, Noord-Brabant <span class="hero-coordinate">51°43′ N · 5°53′ E</span></span><div class="hero-controls"><span>Illustratief sfeerbeeld</span><button id="motion-toggle" class="motion-button" aria-label="Pauzeer showroomanimatie" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3v10M11 3v10"/></svg></button></div></div>
+      <div class="film-caption">Een digitale showroom. Een eerste indruk die blijft.</div>
+      <div class="hero-bottom"><span>Cuijk, Noord-Brabant <span class="hero-coordinate">51°43′ N · 5°53′ E</span></span><div class="hero-controls"><span>AYC · The showroom film</span><button id="sound-toggle" class="sound-button" aria-pressed="false" aria-label="Schakel achtergrondgeluid in">Geluid aan <span aria-hidden="true">⌁</span></button><button id="motion-toggle" class="motion-button" aria-label="Pauzeer showroomanimatie" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3v10M11 3v10"/></svg></button></div></div>
     </section>
+    <div class="experience-strip" aria-label="De AYC ervaring"><span>01 <strong>Ontdek jouw auto</strong></span><i></i><span>02 <strong>Voel het verschil</strong></span><i></i><span>03 <strong>Maak kennis in Cuijk</strong></span></div>
     <div class="search-shell container">
       <form class="stock-search" id="stock-search"><div class="search-heading"><span class="eyebrow">Jouw volgende auto</span><strong>Waar begint jouw rit?</strong></div><label>Merk<select name="brand" id="search-brand"><option value="">Alle merken</option><option>Audi</option><option>BMW</option><option>Mercedes-Benz</option><option>Volkswagen</option></select></label><label>Budget<select name="budget" id="search-budget"><option value="">Elk budget</option><option value="20000">Tot € 20.000</option><option value="30000">Tot € 30.000</option><option value="50000">Tot € 50.000</option><option value="100000">Tot € 100.000</option></select></label><button class="button button-dark" type="submit">Bekijk aanbod <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button></form>
     </div>
