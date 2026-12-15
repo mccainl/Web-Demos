@@ -55,6 +55,14 @@ function assert(value, message) { if (!value) throw Error(message); }
         await page.locator(`[data-stage="${step}"]`).click();
         assert(await page.locator('.connection-studio').getAttribute('data-active')===step,'3D stage selection failed');
         assert(await page.locator('[data-stage][aria-pressed="true"]').count()===1,'Ambiguous stage selection');
+        const frontVisible=await page.evaluate(step=>{
+          const names=['slab-client','slab-dkg','slab-partner'];
+          const slab=document.querySelector('.'+names[Number(step)]);
+          const box=slab.querySelector('.slab-face').getBoundingClientRect();
+          const hit=document.elementFromPoint(box.x+box.width/2,box.y+box.height/2);
+          return hit?.closest('.spatial-slab')===slab;
+        },step);
+        assert(frontVisible,`${engineName} ${width}: selected 3D plane is obscured at stage ${step}`);
       }
       for (const journey of ['opdrachtgever','uitvoerder']) {
         const trigger = page.locator(`[data-journey="${journey}"]`).first();
@@ -89,7 +97,15 @@ function assert(value, message) { if (!value) throw Error(message); }
       const contactDraft=await contact.locator('.contact-status a').getAttribute('href');
       assert(contactDraft.startsWith('mailto:Dkg_bv@outlook.com?'), 'Wrong contact-form recipient');
       assert(decodeURIComponent(contactDraft).includes('Contactformulier test'), 'Contact message missing from draft');
+      const contrast=await contact.locator('.contact-status').evaluate(el=>{
+        const st=getComputedStyle(el);
+        const lum=rgb=>rgb.match(/[\d.]+/g).slice(0,3).map(Number).map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4}).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);
+        const a=lum(st.color),b=lum(st.backgroundColor);return(Math.max(a,b)+.05)/(Math.min(a,b)+.05);
+      });
+      assert(contrast>=4.5,`Confirmation text contrast ${contrast} below 4.5`);
       assert(writes.length===0,'Unexpected data transmission');
+      await page.getByRole('link',{name:'DKG B.V. — start',exact:true}).click();
+      await page.locator('h1').scrollIntoViewIfNeeded();
       // Screenshots with static motion preference include every content section.
       await page.screenshot({path:path.join(out,`dkg-${engineName}-${width}.png`),fullPage:true});
       if (width===1440) {

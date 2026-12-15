@@ -123,7 +123,7 @@ function addTilt(surface, target, type) {
       const x = (point.x - rect.left) / rect.width - 0.5;
       const y = (point.y - rect.top) / rect.height - 0.5;
       target.style.transform = type === 'studio'
-        ? `rotateX(${48 - y * 8}deg) rotateY(${x * 5}deg) rotateZ(${-28 + x * 5}deg)`
+        ? `scale(var(--rig-scale,1)) rotateX(${48 - y * 8}deg) rotateY(${x * 5}deg) rotateZ(${-28 + x * 5}deg)`
         : `rotateX(${-y * 3}deg) rotateY(${-3 + x * 4}deg)`;
     });
   }, { passive: true });
