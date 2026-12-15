@@ -31,6 +31,7 @@ function assert(value, message) { if (!value) throw Error(message); }
       page.on('pageerror', error => errors.push(`${engineName} ${width}: ${error.message}`));
       page.on('request', req => { if (!['GET','HEAD'].includes(req.method())) writes.push(req.url()); });
       await page.goto('http://127.0.0.1:8765/dkg/', { waitUntil:'networkidle' });
+      await page.screenshot({path:path.join(out,`dkg-${engineName}-${width}.png`),fullPage:true});
       const layout = await page.evaluate(() => ({
         width:innerWidth, scroll:document.documentElement.scrollWidth,
         images:[...document.images].every(image=>image.complete && image.naturalWidth>0),
@@ -65,6 +66,8 @@ function assert(value, message) { if (!value) throw Error(message); }
         await page.locator('.form-status').waitFor({state:'visible'});
         assert(writes.length===0,'Unexpected data transmission');
         await page.keyboard.press('Escape');
+        await page.locator('#enquiry-dialog').waitFor({state:'hidden'});
+        await page.waitForFunction(()=>document.querySelector('[name="name"]').value==='');
         assert(await page.locator('[name="name"]').inputValue()==='', 'Form data was not cleared');
         assert(await trigger.evaluate(e=>document.activeElement===e), 'Focus was not returned to trigger');
       }
