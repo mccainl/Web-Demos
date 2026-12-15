@@ -37,11 +37,33 @@ document.querySelectorAll('[data-journey]').forEach(button => {
     enquiry.showModal();
   });
 });
+function prepareEmail(sourceForm, feedback, topic) {
+  const fields = new FormData(sourceForm);
+  const subject = 'DKG B.V. - ' + (topic || fields.get('topic') || 'Contact');
+  const body = [
+    'Hallo DKG,', '',
+    String(fields.get('message') || ''), '',
+    'Naam: ' + String(fields.get('name') || ''),
+    'Bedrijf: ' + String(fields.get('company') || ''),
+    'E-mailadres: ' + String(fields.get('email') || '')
+  ].join('\r\n');
+  const href = 'mailto:Dkg_bv@outlook.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  feedback.textContent = 'Uw bericht staat klaar. Verstuur het vanuit uw eigen e-mailapp. ';
+  const draftLink = document.createElement('a');
+  draftLink.href = href;
+  draftLink.textContent = 'E-mail opnieuw openen';
+  feedback.append(draftLink);
+  draftLink.click();
+  feedback.focus({ preventScroll: true });
+}
 form.addEventListener('submit', event => {
   event.preventDefault();
-  status.textContent = 'Dit is de voorbeeldbevestiging. Op de definitieve website ontvangt DKG hier uw aanvraag. In deze preview is niets verstuurd of opgeslagen.';
-  submit.disabled = true;
-  status.focus();
+  prepareEmail(form, status, document.querySelector('#dialog-title').textContent);
+});
+const contactForm = document.querySelector('#contact-form');
+contactForm.addEventListener('submit', event => {
+  event.preventDefault();
+  prepareEmail(contactForm, contactForm.querySelector('.contact-status'));
 });
 document.querySelectorAll('dialog').forEach(dialog => {
   dialog.querySelector('[data-close]').addEventListener('click', () => dialog.close());

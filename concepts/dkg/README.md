@@ -40,3 +40,11 @@ Removed every font-based icon, including the hidden mobile arrow that was expose
 Added a CSS 3D assembly with layered metallic planes for the assignment, DKG's brokerage and execution. All three stages are selectable by keyboard, mouse or touch; explanatory text remains accessible. Pointer movement uses one requested animation frame per event batch. Motion stops for reduced-motion preference, and there is no continuously running render loop or 3D library.
 
 The responsive QA now covers Chromium at 320, 360, 390, 768, 1024 and 1440 pixels plus WebKit at 390 and 1440 pixels. It checks emoji regressions, heading overflow, navigation, accordions, 3D controls, both form previews, focus restoration, data clearing, reduced/normal motion, JavaScript errors and unexpected data transmission. Browser-emulated mobile coverage is not physical iPhone testing.
+
+## Contact channels - client supplied
+
+The owner explicitly supplied WhatsApp/telephone +31 6 57129850 and the interim email address Dkg_bv@outlook.com for the website. These appear in a direct-contact section with `wa.me`, `tel:` and `mailto:` links; a persistent labelled WhatsApp button uses inline SVG.
+
+The embedded contact form and both enquiry dialogs prepare a properly encoded email addressed to Dkg_bv@outlook.com, including the visitor's message and contact details. The visitor must send it in their own mail app; no claim of automatic delivery or server-side receipt is made. The page has no form backend and does not persist entered data. Contact-form tests verify recipient, message encoding, links, focus restoration and that no outbound write request occurs.
+
+The initial logo explorations were rejected by the owner and are not published as the client's identity. The page uses a typographic DKG B.V. wordmark while new logo directions are reviewed.

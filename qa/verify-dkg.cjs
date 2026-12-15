@@ -58,22 +58,37 @@ function assert(value, message) { if (!value) throw Error(message); }
       for (const journey of ['opdrachtgever','uitvoerder']) {
         const trigger = page.locator(`[data-journey="${journey}"]`).first();
         await trigger.click();
-        await page.locator('[name="name"]').fill('Demo');
-        await page.locator('[name="company"]').fill('Voorbeeldbedrijf');
-        await page.locator('[name="email"]').fill('voorbeeld@example.com');
-        await page.locator('[name="message"]').fill('Test van de conceptaanvraag.');
-        await page.getByRole('button',{name:'Bekijk de voorbeeldbevestiging'}).click();
+        await page.locator('#enquiry-form [name="name"]').fill('Demo');
+        await page.locator('#enquiry-form [name="company"]').fill('Voorbeeldbedrijf');
+        await page.locator('#enquiry-form [name="email"]').fill('voorbeeld@example.com');
+        await page.locator('#enquiry-form [name="message"]').fill('Test van de conceptaanvraag.');
+        await page.locator('#enquiry-form [type="submit"]').click();
         await page.locator('.form-status').waitFor({state:'visible'});
+        const draft=await page.locator('.form-status a').getAttribute('href');
+        assert(draft.startsWith('mailto:Dkg_bv@outlook.com?'), 'Wrong draft recipient');
+        assert(decodeURIComponent(draft).includes('Voorbeeldbedrijf'), 'Contact details missing from draft');
         assert(writes.length===0,'Unexpected data transmission');
         await page.keyboard.press('Escape');
         await page.locator('#enquiry-dialog').waitFor({state:'hidden'});
-        await page.waitForFunction(()=>document.querySelector('[name="name"]').value==='');
-        assert(await page.locator('[name="name"]').inputValue()==='', 'Form data was not cleared');
+        await page.waitForFunction(()=>document.querySelector('#enquiry-form [name="name"]').value==='');
+        assert(await page.locator('#enquiry-form [name="name"]').inputValue()==='', 'Form data was not cleared');
         assert(await trigger.evaluate(e=>document.activeElement===e), 'Focus was not returned to trigger');
       }
       await page.getByRole('button',{name:'Over deze preview',exact:true}).click();
       await page.locator('#privacy-dialog').waitFor({state:'visible'});
       await page.keyboard.press('Escape');
+      assert(await page.locator('.whatsapp-float').getAttribute('href') === 'https://wa.me/31657129850?text=Hallo%20DKG%2C%20ik%20heb%20een%20vraag.', 'Wrong WhatsApp number');
+      assert(await page.locator('a[href="mailto:Dkg_bv@outlook.com"]').count() >= 1, 'Direct email link missing');
+      const contact=page.locator('#contact-form');
+      await contact.locator('[name="name"]').fill('Demo');
+      await contact.locator('[name="company"]').fill('Voorbeeldbedrijf');
+      await contact.locator('[name="email"]').fill('voorbeeld@example.com');
+      await contact.locator('[name="message"]').fill('Contactformulier test');
+      await contact.locator('[type="submit"]').click();
+      const contactDraft=await contact.locator('.contact-status a').getAttribute('href');
+      assert(contactDraft.startsWith('mailto:Dkg_bv@outlook.com?'), 'Wrong contact-form recipient');
+      assert(decodeURIComponent(contactDraft).includes('Contactformulier test'), 'Contact message missing from draft');
+      assert(writes.length===0,'Unexpected data transmission');
       // Screenshots with static motion preference include every content section.
       await page.screenshot({path:path.join(out,`dkg-${engineName}-${width}.png`),fullPage:true});
       if (width===1440) {
