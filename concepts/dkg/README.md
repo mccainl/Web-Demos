@@ -48,3 +48,9 @@ The owner explicitly supplied WhatsApp/telephone +31 6 57129850 and the interim 
 The embedded contact form and both enquiry dialogs prepare a properly encoded email addressed to Dkg_bv@outlook.com, including the visitor's message and contact details. The visitor must send it in their own mail app; no claim of automatic delivery or server-side receipt is made. The page has no form backend and does not persist entered data. Contact-form tests verify recipient, message encoding, links, focus restoration and that no outbound write request occurs.
 
 The initial logo explorations were rejected by the owner and are not published as the client's identity. The page uses a typographic DKG B.V. wordmark while new logo directions are reviewed.
+
+## Approved DKG identity
+
+The owner confirmed that the client selected option 03 from the first three-option board: angular charcoal DKG lettering with a brushed bronze diagonal detail. OpenAI image editing isolated this chosen design from the supplied board without intentionally redesigning the geometry. The standalone original is `logo-dkg.png`; the approximately 26 KB `logo-dkg.webp` is used in the header, footer and interactive 3D assembly. The site palette now follows the approved charcoal/bronze identity. The browser icon uses the same PNG.
+
+The QA runner is pinned to Ubuntu 24.04 after an unrelated Microsoft apt repository on an `ubuntu-latest` runner returned HTTP 403 during browser dependency installation. No package signature verification or security check is disabled.

@@ -2,7 +2,7 @@ const { chromium, webkit } = require('playwright');
 const http = require('node:http'), fs = require('node:fs'), path = require('node:path');
 const root = path.resolve('concepts'), out = path.resolve('qa-results/dkg');
 fs.mkdirSync(out, { recursive: true });
-const mime = { '.html':'text/html; charset=utf-8', '.webp':'image/webp', '.css':'text/css', '.js':'text/javascript' };
+const mime = { '.html':'text/html; charset=utf-8', '.webp':'image/webp', '.png':'image/png', '.css':'text/css', '.js':'text/javascript' };
 const server = http.createServer((req, res) => {
   const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
   const file = path.resolve(root, '.' + pathname + (pathname.endsWith('/') ? 'index.html' : ''));
@@ -41,6 +41,7 @@ function assert(value, message) { if (!value) throw Error(message); }
       }));
       assert(layout.scroll<=width, `${engineName} horizontal overflow ${width}: ${layout.scroll}`);
       assert(layout.images, `${engineName} broken image`);
+      assert(await page.locator('.brand .approved-logo').count()===2,'Approved logo missing from header or footer');
       assert(layout.headingOverflow.length===0, `${engineName} clipped heading: ${layout.headingOverflow}`);
       assert(layout.closeIcons, 'Close icons must use inline SVG');
       if (await page.getByRole('button',{name:'Menu openen',exact:true}).isVisible()) {
