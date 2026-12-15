@@ -1,0 +1,29 @@
+name: Verify DKG client concept
+on:
+  push:
+    branches: [main]
+    paths: ['concepts/dkg/**', 'qa/verify-dkg.cjs', '.github/workflows/verify-dkg.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check test syntax
+        run: node --check qa/verify-dkg.cjs
+      - run: npm install --no-save --ignore-scripts playwright@1.62.1
+      - run: npx playwright install --with-deps chromium
+      - name: Check layouts and both enquiry previews
+        run: node qa/verify-dkg.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dkg-concept-qa
+          path: qa-results/dkg/
+          retention-days: 14
