@@ -30,3 +30,13 @@ Generation prompt: “Use case: photorealistic-natural. Asset type: hero photogr
 ## Before production
 
 Obtain approval for the complete activity description, intended sectors, design, copy, domain and contact details. Connect enquiries to the approved business mailbox and agree the handling of personal data. Add the approved privacy information before accepting real enquiries. This concept does not provision domain, email or paid hosting.
+
+## Visual refinement - 15 December 2026
+
+Rebuilt the visual system with a forest-green editorial hero, deliberate typography, consistently aligned enquiry routes, fewer decorative surfaces and no decorative arrows. Styles and behavior now live in `styles.css` and `app.js`, both versioned in the HTML for cache refresh.
+
+Removed every font-based icon, including the hidden mobile arrow that was exposed by a media-query font-size override. Navigation, accordion and close controls use CSS lines or inline SVG paths; the removed floating arrow badge cannot reappear at any breakpoint.
+
+Added a CSS 3D assembly with layered metallic planes for the assignment, DKG's brokerage and execution. All three stages are selectable by keyboard, mouse or touch; explanatory text remains accessible. Pointer movement uses one requested animation frame per event batch. Motion stops for reduced-motion preference, and there is no continuously running render loop or 3D library.
+
+The responsive QA now covers Chromium at 320, 360, 390, 768, 1024 and 1440 pixels plus WebKit at 390 and 1440 pixels. It checks emoji regressions, heading overflow, navigation, accordions, 3D controls, both form previews, focus restoration, data clearing, reduced/normal motion, JavaScript errors and unexpected data transmission. Browser-emulated mobile coverage is not physical iPhone testing.

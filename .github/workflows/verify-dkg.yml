@@ -16,10 +16,12 @@ jobs:
         with:
           node-version: '24'
       - name: Check test syntax
-        run: node --check qa/verify-dkg.cjs
+        run: |
+          node --check qa/verify-dkg.cjs
+          node --check concepts/dkg/app.js
       - run: npm install --no-save --ignore-scripts playwright@1.62.1
-      - run: npx playwright install --with-deps chromium
-      - name: Check layouts and both enquiry previews
+      - run: npx playwright install --with-deps chromium webkit
+      - name: Check Chromium and Safari layouts, icon regression, 3D controls and enquiry previews
         run: node qa/verify-dkg.cjs
       - uses: actions/upload-artifact@v4
         if: always()
