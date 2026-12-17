@@ -23,9 +23,9 @@ The website therefore describes assignment brokerage, accepting assignments and 
 
 ## Illustration
 
-`hero.webp` is an OpenAI-generated illustrative photograph, not DKG employees or a documented DKG project. The on-page preview information discloses this. 1200×800 pixels, WebP quality 84, approximately 124 KB.
+`hero-business.webp` is an OpenAI-generated illustrative photograph of professionals discussing an assignment in a general office setting, not DKG employees or a documented DKG project. The on-page preview information discloses this. It replaces the construction-specific hero at the client's request.
 
-Generation prompt: “Use case: photorealistic-natural. Asset type: hero photograph for a premium Dutch staffing and project intermediary website DKG B.V. Primary request: authentic editorial photograph of two adult construction professionals, a Black male foreman and a female colleague, both wearing neutral beige work jackets, white safety helmets and appropriate high visibility vests, reviewing plans on a clipboard at an orderly contemporary Dutch building project. Waist up, natural genuine conversation, not looking at camera. Modern warm brick architecture and structural framing softly out of focus behind them, early morning warm light, crisp tactile workwear, cinematic yet credible documentary photography. Landscape 3:2 composition, subjects centered toward the right with surrounding environment, clear visual focus. No text, lettering, branding, logos, watermarks or UI. Representational concept photo, no identifiable real people.”
+Generation prompt: "Premium Dutch business brokerage website hero; three business professionals in smart casual clothing having a natural productive discussion around a laptop and documents in a contemporary neutral office meeting room; broad business collaboration applicable to many sectors; warm natural daylight, charcoal and warm bronze accents; no construction sites, hard hats, high visibility clothing, sector-specific equipment, text or logos."
 
 ## Before production
 
@@ -43,8 +43,7 @@ The responsive QA now covers Chromium at 320, 360, 390, 768, 1024 and 1440 pixel
 
 ## Contact channels - client supplied
 
-The owner explicitly supplied WhatsApp/telephone +31 6 57129850 and the interim email address Dkg_bv@outlook.com for the website. These appear in a direct-contact section with `wa.me`, `tel:` and `mailto:` links; a persistent labelled WhatsApp button uses inline SVG.
-
+The interim email address Dkg_bv@outlook.com remains available as a direct `mailto:` link. On 17 December 2026 the client requested removal of WhatsApp and telephone contact. All telephone links, numbers, WhatsApp links, floating buttons and related preview text were removed from the website.
 The embedded contact form and both enquiry dialogs prepare a properly encoded email addressed to Dkg_bv@outlook.com, including the visitor's message and contact details. The visitor must send it in their own mail app; no claim of automatic delivery or server-side receipt is made. The page has no form backend and does not persist entered data. Contact-form tests verify recipient, message encoding, links, focus restoration and that no outbound write request occurs.
 
 The initial logo explorations were rejected by the owner and are not published as the client's identity. The page uses a typographic DKG B.V. wordmark while new logo directions are reviewed.
@@ -54,3 +53,7 @@ The initial logo explorations were rejected by the owner and are not published a
 The owner confirmed that the client selected option 03 from the first three-option board: angular charcoal DKG lettering with a brushed bronze diagonal detail. OpenAI image editing isolated this chosen design from the supplied board without intentionally redesigning the geometry. The standalone original is `logo-dkg.png`; the approximately 26 KB `logo-dkg.webp` is used in the header, footer and interactive 3D assembly. The site palette now follows the approved charcoal/bronze identity. The browser icon uses the same PNG.
 
 The QA runner is pinned to Ubuntu 24.04 after an unrelated Microsoft apt repository on an `ubuntu-latest` runner returned HTTP 403 during browser dependency installation. No package signature verification or security check is disabled.
+
+## Client refinements - 17 December 2026
+
+Replaced construction imagery with a general business collaboration photo so the website does not imply DKG only handles building work. Removed telephone and WhatsApp channels, preserving email and the email-composition forms. Regression checks now require the removed contact channels to be absent.

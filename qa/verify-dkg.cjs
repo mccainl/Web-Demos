@@ -86,7 +86,9 @@ function assert(value, message) { if (!value) throw Error(message); }
       await page.getByRole('button',{name:'Over deze preview',exact:true}).click();
       await page.locator('#privacy-dialog').waitFor({state:'visible'});
       await page.keyboard.press('Escape');
-      assert(await page.locator('.whatsapp-float').getAttribute('href') === 'https://wa.me/31657129850?text=Hallo%20DKG%2C%20ik%20heb%20een%20vraag.', 'Wrong WhatsApp number');
+      assert(await page.locator('a[href^="tel:"],a[href*="wa.me"],.whatsapp-float').count() === 0, 'Removed phone or WhatsApp contact remains');
+      assert(!/57129850|whatsapp/i.test(await page.locator('body').innerText()), 'Removed contact details remain visible');
+      assert(await page.locator('#hero-photo img').getAttribute('src') === 'hero-business.webp', 'General business photo missing');
       assert(await page.locator('a[href="mailto:Dkg_bv@outlook.com"]').count() >= 1, 'Direct email link missing');
       const contact=page.locator('#contact-form');
       await contact.locator('[name="name"]').fill('Demo');
