@@ -1,6 +1,7 @@
 const { chromium, webkit } = require('playwright');
 const http = require('node:http'), fs = require('node:fs'), path = require('node:path');
-const root = path.resolve('concepts'), out = path.resolve('qa-results/dkg');
+const root = path.resolve(process.env.DKG_QA_ROOT || 'concepts');
+const out = path.resolve(process.env.DKG_QA_OUTPUT || 'qa-results/dkg');
 fs.mkdirSync(out, { recursive: true });
 const mime = { '.html':'text/html; charset=utf-8', '.webp':'image/webp', '.png':'image/png', '.css':'text/css', '.js':'text/javascript' };
 const server = http.createServer((req, res) => {
@@ -83,7 +84,7 @@ function assert(value, message) { if (!value) throw Error(message); }
         assert(await page.locator('#enquiry-form [name="name"]').inputValue()==='', 'Form data was not cleared');
         assert(await trigger.evaluate(e=>document.activeElement===e), 'Focus was not returned to trigger');
       }
-      await page.getByRole('button',{name:'Over deze preview',exact:true}).click();
+      await page.getByRole('button',{name:/^(Over deze preview|Privacy en contact)$/}).click();
       await page.locator('#privacy-dialog').waitFor({state:'visible'});
       await page.keyboard.press('Escape');
       assert(await page.locator('a[href^="tel:"],a[href*="wa.me"],.whatsapp-float').count() === 0, 'Removed phone or WhatsApp contact remains');

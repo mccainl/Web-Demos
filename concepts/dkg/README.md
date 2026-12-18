@@ -57,3 +57,15 @@ The QA runner is pinned to Ubuntu 24.04 after an unrelated Microsoft apt reposit
 ## Client refinements - 17 December 2026
 
 Replaced construction imagery with a general business collaboration photo so the website does not imply DKG only handles building work. Removed telephone and WhatsApp channels, preserving email and the email-composition forms. Regression checks now require the removed contact channels to be absent.
+
+## Production deployment - 18 December 2026
+
+The owner requested publication on Vercel using the purchased domain `bkgjoubv.nl` (the spelling was reconfirmed by the owner). Vercel project `dkg-bv`, project ID `prj_ZV7U5QyYFSq1wYYLbrpQn5Q5cRj8`, belongs to MCC team `team_20wPErU0KyKetRib6pI5Bkeb`.
+
+Run `node build-production.mjs` in this directory. The dependency-free exporter writes an explicit asset allowlist to `public/`; it replaces concept notices with production wording, adds canonical/social metadata, robots.txt, sitemap.xml and a 404 page. The source concept remains unchanged for GitHub Pages. `vercel.json` sets the output directory and basic browser security headers. Exported files contain no credentials or form backend. The existing Outlook recipient remains until the owner configures the separately purchased Hostingbaas Mail Solo mailbox.
+
+Initial production deployment: `dpl_CDwF5ErnSKHuJrYKWdPhmJ19WQYn`, https://dkg-bv.vercel.app/ (READY). Both apex and www are assigned; www redirects to the apex with HTTP 308. Domain ownership verified, but external DNS was still misconfigured at verification time. Registrar DNS changes and successful HTTPS verification are still required before claiming that the custom domain is live.
+
+Vercel's Git linking failed with `repo_no_access`; this release uses a source-file API upload from the verified GitHub snapshot plus the production exporter/configuration. GitHub pushes do **not** automatically deploy this project until Vercel's GitHub access is connected. For subsequent releases, review and test the source, upload the same explicit deployment file allowlist, and inspect deployment status. Do not copy secrets into public source or deployment metadata.
+
+Required DNS returned by Vercel for this project: apex A records `216.150.1.1` and `216.150.16.1`; www CNAME `0b3c0e1ac96514f6.vercel-dns-016.com.`. Replace conflicting apex website A/AAAA and explicit www website records only. Leave nameservers, MX, SPF, DKIM, DMARC and unrelated subdomains unchanged. Recheck Vercel domain configuration and HTTPS after saving; assigned/verified ownership does not prove DNS readiness.

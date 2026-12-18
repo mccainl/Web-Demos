@@ -1,4 +1,4 @@
-name: Verify DKG client concept
+name: Verify DKG website
 on:
   push:
     branches: [main]
@@ -15,17 +15,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Check test syntax
+      - name: Check test syntax and export production site
         run: |
           node --check qa/verify-dkg.cjs
           node --check concepts/dkg/app.js
+          node concepts/dkg/build-production.mjs
+          mkdir -p qa-site
+          ln -s ../concepts/dkg/public qa-site/dkg
       - run: npm install --no-save --ignore-scripts playwright@1.62.1
       - run: npx playwright install --with-deps chromium webkit
-      - name: Check Chromium and Safari layouts, icon regression, 3D controls and enquiry previews
+      - name: Check production Chromium and Safari layouts, icons, 3D controls and contact forms
         run: node qa/verify-dkg.cjs
+        env:
+          DKG_QA_ROOT: qa-site
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: dkg-concept-qa
+          name: dkg-production-qa
           path: qa-results/dkg/
           retention-days: 14
