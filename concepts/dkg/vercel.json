@@ -4,6 +4,20 @@
   "buildCommand": "node build-production.mjs",
   "installCommand": "",
   "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "bkgjoubv.nl" }],
+      "destination": "https://dkgjoubv.nl/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.bkgjoubv.nl" }],
+      "destination": "https://dkgjoubv.nl/:path*",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
