@@ -75,7 +75,7 @@ function assert(value, message) { if (!value) throw Error(message); }
         await page.locator('#enquiry-form [type="submit"]').click();
         await page.locator('.form-status').waitFor({state:'visible'});
         const draft=await page.locator('.form-status a').getAttribute('href');
-        assert(draft.startsWith('mailto:Dkg_bv@outlook.com?'), 'Wrong draft recipient');
+        assert(draft.startsWith('mailto:info@dkgjoubv.nl?'), 'Wrong draft recipient');
         assert(decodeURIComponent(draft).includes('Voorbeeldbedrijf'), 'Contact details missing from draft');
         assert(writes.length===0,'Unexpected data transmission');
         await page.keyboard.press('Escape');
@@ -90,7 +90,7 @@ function assert(value, message) { if (!value) throw Error(message); }
       assert(await page.locator('a[href^="tel:"],a[href*="wa.me"],.whatsapp-float').count() === 0, 'Removed phone or WhatsApp contact remains');
       assert(!/57129850|whatsapp/i.test(await page.locator('body').innerText()), 'Removed contact details remain visible');
       assert(await page.locator('#hero-photo img').getAttribute('src') === 'hero-business.webp', 'General business photo missing');
-      assert(await page.locator('a[href="mailto:Dkg_bv@outlook.com"]').count() >= 1, 'Direct email link missing');
+      assert(await page.locator('a[href="mailto:info@dkgjoubv.nl"]').count() >= 1, 'Direct email link missing');
       const contact=page.locator('#contact-form');
       await contact.locator('[name="name"]').fill('Demo');
       await contact.locator('[name="company"]').fill('Voorbeeldbedrijf');
@@ -98,7 +98,7 @@ function assert(value, message) { if (!value) throw Error(message); }
       await contact.locator('[name="message"]').fill('Contactformulier test');
       await contact.locator('[type="submit"]').click();
       const contactDraft=await contact.locator('.contact-status a').getAttribute('href');
-      assert(contactDraft.startsWith('mailto:Dkg_bv@outlook.com?'), 'Wrong contact-form recipient');
+      assert(contactDraft.startsWith('mailto:info@dkgjoubv.nl?'), 'Wrong contact-form recipient');
       assert(decodeURIComponent(contactDraft).includes('Contactformulier test'), 'Contact message missing from draft');
       const contrast=await contact.locator('.contact-status').evaluate(el=>{
         const st=getComputedStyle(el);

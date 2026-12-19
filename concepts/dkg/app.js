@@ -47,7 +47,7 @@ function prepareEmail(sourceForm, feedback, topic) {
     'Bedrijf: ' + String(fields.get('company') || ''),
     'E-mailadres: ' + String(fields.get('email') || '')
   ].join('\r\n');
-  const href = 'mailto:Dkg_bv@outlook.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  const href = 'mailto:info@dkgjoubv.nl?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   feedback.textContent = 'Uw bericht staat klaar. Verstuur het vanuit uw eigen e-mailapp. ';
   const draftLink = document.createElement('a');
   draftLink.href = href;
