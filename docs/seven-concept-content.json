@@ -1,0 +1,268 @@
+[
+  {
+    "slug": "taxihelden",
+    "brand": "Taxi Helden",
+    "short": "Helden.",
+    "region": "HELDEN · PEEL EN MAAS",
+    "theme": "helden",
+    "eyebrow": "DICHTBIJ BEGINT HET GOED",
+    "title": "Van hier.<br>Naar <em>jouw plannen.</em>",
+    "lead": "Van een afspraak in de buurt tot een vertrek buiten de regio. Vertel ons waar je naartoe wilt. Wij stemmen de rit persoonlijk met je af.",
+    "scene": "Helden",
+    "sceneEnd": "Jouw bestemming",
+    "tag": "PERSOONLIJK VERVOER",
+    "intro": "Een vertrouwd begin.<br><em>Waar je ook heen gaat.</em>",
+    "introBody": "Een goede rit begint met duidelijke afspraken. Je geeft je vertrekpunt, bestemming en wensen door; wij bevestigen de mogelijkheden en de prijs.",
+    "section": "Elke dag brengt<br><em>iets anders.</em>",
+    "closing": "Jouw plannen.<br><em>Onze volgende rit.</em>",
+    "design": "Warm, licht en lokaal",
+    "services": [
+      [
+        "region",
+        "In de buurt",
+        "Een rit voor jouw dag.",
+        "Naar een afspraak, familiebezoek of een andere bestemming in en rond Helden."
+      ],
+      [
+        "airport",
+        "Naar de luchthaven",
+        "Ontspannen aan je reis beginnen.",
+        "Geef de luchthaven, je vertrekadres en je gewenste ophaaltijd door. We stemmen de reis met je af."
+      ],
+      [
+        "business",
+        "Zakelijk onderweg",
+        "Ruimte voor jouw werkdag.",
+        "Een bezoek, vergadering of zakelijke afspraak? Vraag een rit aan die bij je planning past."
+      ]
+    ]
+  },
+  {
+    "slug": "taxisevenum",
+    "brand": "Taxi Sevenum",
+    "short": "Sevenum.",
+    "region": "SEVENUM · NOORD-LIMBURG",
+    "theme": "sevenum",
+    "eyebrow": "EEN RUSTIG BEGIN VAN JE REIS",
+    "title": "Even niets.<br>Alleen <em>onderweg.</em>",
+    "lead": "Een bezoek, een afspraak of een dag op pad. Maak je plannen; wij denken mee over het vervoer vanuit Sevenum.",
+    "scene": "Sevenum",
+    "sceneEnd": "Waar jij wilt zijn",
+    "tag": "JOUW DAG, JOUW RIT",
+    "intro": "Van kleine plannen.<br><em>Naar fijne momenten.</em>",
+    "introBody": "Soms is vervoer het laatste wat je wilt regelen. Geef je rit eenvoudig door en ontvang een persoonlijk antwoord over prijs en beschikbaarheid.",
+    "section": "Voor de ritten<br><em>die ertoe doen.</em>",
+    "closing": "Maak je plannen.<br><em>Wij denken mee.</em>",
+    "design": "Diepgroen, rustig en ruimtelijk",
+    "services": [
+      [
+        "region",
+        "Dagelijks vervoer",
+        "Gewoon goed op weg.",
+        "Voor een bezoek, het station of een afspraak in de omgeving van Sevenum."
+      ],
+      [
+        "leisure",
+        "Een dag eropuit",
+        "Meer tijd voor je plannen.",
+        "Van een uitje tot een familiebezoek: bespreek je vertrek- en terugreis vooraf."
+      ],
+      [
+        "airport",
+        "Verder op reis",
+        "Jouw reis begint bij de voordeur.",
+        "Vraag je vervoer naar de luchthaven aan. Je ontvangt eerst de mogelijkheden en ritprijs."
+      ]
+    ]
+  },
+  {
+    "slug": "taxiarcen24",
+    "brand": "Taxi Arcen 24",
+    "short": "Arcen24.",
+    "region": "ARCEN · NOORD-LIMBURG",
+    "theme": "arcen",
+    "eyebrow": "TIJD VOOR DE REIS",
+    "title": "Rustig vertrekken.<br><em>Fijn aankomen.</em>",
+    "lead": "Voor een bezoek, een avond uit of een reis verder weg. Vraag jouw vervoer vanuit Arcen aan, met persoonlijke afstemming vooraf.",
+    "scene": "Arcen",
+    "sceneEnd": "Jouw volgende moment",
+    "tag": "MET AANDACHT ONDERWEG",
+    "intro": "De bestemming is van jou.<br><em>De aandacht is van ons.</em>",
+    "introBody": "Of je nu alleen reist of vervoer voor een bezoek wilt afspreken: met je ritgegevens kunnen we gericht meedenken. We bevestigen de afspraken persoonlijk.",
+    "section": "Een rit voor<br><em>ieder moment.</em>",
+    "closing": "Waar gaat jouw<br><em>volgende rit naartoe?</em>",
+    "design": "Bordeaux, zand en een rustig panoramabeeld",
+    "services": [
+      [
+        "region",
+        "Arcen & omgeving",
+        "Van adres naar afspraak.",
+        "Geef aan waar je opgehaald wilt worden en waar je naartoe gaat."
+      ],
+      [
+        "leisure",
+        "Bezoek & vrije tijd",
+        "Geniet van je plannen.",
+        "Een bezoek, diner of vrije dag? Bespreek de heenreis en eventuele terugrit."
+      ],
+      [
+        "airport",
+        "Luchthavenvervoer",
+        "Van voordeur naar vertrek.",
+        "Vertrekadres, luchthaven en ophaaltijd vormen het begin van jouw aanvraag."
+      ]
+    ]
+  },
+  {
+    "slug": "venraysetaxi",
+    "brand": "Venrayse Taxi",
+    "short": "Venrayse Taxi.",
+    "region": "VENRAY · NOORD-LIMBURG",
+    "theme": "venray",
+    "eyebrow": "JOUW DAG IN BEWEGING",
+    "title": "Een goede dag.<br>Begint met een<br><em>goede rit.</em>",
+    "lead": "Naar het station, je werkafspraak of een bestemming verder weg. Geef je planning door en vraag je rit vanuit Venray aan.",
+    "scene": "Venray",
+    "sceneEnd": "Jouw volgende afspraak",
+    "tag": "VAN PLANNING NAAR VERTREK",
+    "intro": "Je agenda zit al vol.<br><em>Je rit regelen mag eenvoudig zijn.</em>",
+    "introBody": "Een overzichtelijke aanvraag, een persoonlijk antwoord en duidelijke afspraken over je vertrek. Zo weet je waar je aan toe bent voordat je op pad gaat.",
+    "section": "Jouw agenda.<br><em>Jouw vervoer.</em>",
+    "closing": "Klaar voor<br><em>de volgende afspraak?</em>",
+    "design": "Helder ivoor, nachtblauw en een reisplanner",
+    "services": [
+      [
+        "station",
+        "Naar het station",
+        "Een fijn begin van je vervolgroute.",
+        "Vermeld het station en het tijdstip waarop je wilt worden opgehaald."
+      ],
+      [
+        "business",
+        "Zakelijk vervoer",
+        "Van afspraak naar afspraak.",
+        "Vervoer voor een vergadering, klantbezoek of werkdag stem je vooraf met ons af."
+      ],
+      [
+        "airport",
+        "Naar de luchthaven",
+        "Tijd om verder te reizen.",
+        "Vraag je vervoer naar de luchthaven aan met je vertrekadres en gewenste ophaaltijd."
+      ]
+    ]
+  },
+  {
+    "slug": "venlosetaxi",
+    "brand": "Venlose Taxi",
+    "short": "Venlose Taxi.",
+    "region": "VENLO · NOORD-LIMBURG",
+    "theme": "venlo",
+    "eyebrow": "DE STAD BEWEEGT. JIJ OOK.",
+    "title": "Jouw stad.<br>Jouw <em>tempo.</em>",
+    "lead": "Van de eerste afspraak tot je laatste bestemming. Vraag je taxi in Venlo aan en stem je reis rechtstreeks met ons af.",
+    "scene": "Venlo",
+    "sceneEnd": "Jouw bestemming",
+    "tag": "STAD · WERK · VERTREK",
+    "intro": "De stad heeft plannen.<br><em>Jij hebt de jouwe.</em>",
+    "introBody": "Een rit door de stad, zakelijk op pad of verder op reis: je begint hier met één duidelijke aanvraag. Wij bevestigen de prijs en beschikbaarheid persoonlijk.",
+    "section": "Van de stad<br><em>naar jouw volgende stop.</em>",
+    "closing": "Venlo is je vertrekpunt.<br><em>Wat is je bestemming?</em>",
+    "design": "Stedelijk, grafisch en uitgesproken",
+    "services": [
+      [
+        "region",
+        "In de stad",
+        "Van hier naar daar.",
+        "Voor je afspraak, bezoek of bestemming in en rond Venlo."
+      ],
+      [
+        "business",
+        "Zakelijk",
+        "Verder met je werkdag.",
+        "Vertel ons over je reisplanning voor een bezoek, vergadering of zakelijke afspraak."
+      ],
+      [
+        "airport",
+        "Luchthaven",
+        "Van de stad naar vertrek.",
+        "Geef je luchthaven, vertrekadres en gewenste ophaaltijd door."
+      ]
+    ]
+  },
+  {
+    "slug": "groepsvervoer24",
+    "brand": "Groepsvervoer24",
+    "short": "Groepsvervoer24.",
+    "region": "SAMEN OP WEG",
+    "theme": "groep",
+    "eyebrow": "GOEDE PLANNEN MAAK JE SAMEN",
+    "title": "Samen heen.<br><em>Samen terug.</em>",
+    "lead": "Een familie-uitje, een teamdag of vervoer voor jullie gezelschap. Vertel ons met hoeveel personen je reist en wat jullie plannen zijn.",
+    "scene": "Jullie vertrekpunt",
+    "sceneEnd": "Eén gezamenlijke bestemming",
+    "tag": "ÉÉN AANVRAAG VOOR JULLIE GROEP",
+    "intro": "Iedereen heeft plannen.<br><em>Nu nog het vervoer.</em>",
+    "introBody": "Een gezelschap vraagt om afstemming. We bespreken de groepsgrootte, bagage, ophaalpunten en beschikbare vervoersmogelijkheden voordat we iets bevestigen.",
+    "section": "Wie neem<br><em>jij mee?</em>",
+    "closing": "De plannen zijn er.<br><em>Nu de rit nog.</em>",
+    "design": "Groepsgericht, gelaagde routekaarten en saliegroen",
+    "services": [
+      [
+        "family",
+        "Familie & vrienden",
+        "Samen naar een fijne dag.",
+        "Een bezoek, feest of dag op pad. Vertel ons hoeveel personen er meegaan."
+      ],
+      [
+        "team",
+        "Teams & bedrijven",
+        "Eén plan voor het hele gezelschap.",
+        "Vraag vervoer aan voor jullie teamdag, bijeenkomst of zakelijke gelegenheid."
+      ],
+      [
+        "airport",
+        "Samen op reis",
+        "Een gezamenlijk vertrek.",
+        "Vermeld naast het aantal reizigers ook of er bagage meegaat. Mogelijkheden worden persoonlijk afgestemd."
+      ]
+    ]
+  },
+  {
+    "slug": "uitgaansbusje",
+    "brand": "Uitgaansbusje",
+    "short": "Uitgaansbusje.",
+    "region": "JULLIE AVOND BEGINT HIER",
+    "theme": "nacht",
+    "eyebrow": "MAAK ER EEN MOOIE AVOND VAN",
+    "title": "De avond van jullie.<br><em>De rit geregeld.</em>",
+    "lead": "Een concert, een feest of een avond op pad. Spreek samen af waar je heen wilt en vraag de heenreis en eventuele terugrit in één keer aan.",
+    "scene": "Jullie ontmoetingspunt",
+    "sceneEnd": "Een mooie avond",
+    "tag": "HEENREIS · AVOND · TERUGRIT",
+    "intro": "Alle aandacht voor de avond.<br><em>Het vervoer spreken we vooraf af.</em>",
+    "introBody": "Hoe laat wil je vertrekken, met hoeveel personen en is er een terugrit nodig? Met één aanvraag brengen we jullie wensen in kaart. Prijs en beschikbaarheid bevestigen we persoonlijk.",
+    "section": "Wat staat er<br><em>op jullie programma?</em>",
+    "closing": "De groepsapp is vol.<br><em>Het plan is gemaakt.</em>",
+    "design": "Nachtelijk, warm en op de groep gericht",
+    "services": [
+      [
+        "concert",
+        "Concert & evenement",
+        "Van voorpret naar vertrek.",
+        "Vraag jullie vervoer aan met locatie, groepsgrootte en gewenste vertrektijd."
+      ],
+      [
+        "night",
+        "Een avond uit",
+        "Alle ruimte voor jullie plannen.",
+        "Een diner, feest of avond op pad. Stem de heenreis en eventuele terugrit samen af."
+      ],
+      [
+        "party",
+        "Bijzondere gelegenheid",
+        "Samen iets te vieren.",
+        "Een verjaardag, teamfeest of andere gelegenheid? Geef jullie vervoerwensen door."
+      ]
+    ]
+  }
+]
