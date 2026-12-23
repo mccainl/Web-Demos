@@ -44,27 +44,55 @@
   }
   syncMotion();
   const services = {
-    region: { value: 'Regiorit', kicker: 'DICHTBIJ. GOED GEREGELD.', title: 'Uw dagelijkse plannen. Een prettige rit.', description: 'Naar het station, een afspraak of een avond uit. Bespreek uw vertrekpunt en het gewenste tijdstip, dan stemt de chauffeur de rit met u af.', cta: 'Plan een regiorit', position: '50% 65%', scale: 1 },
-    airport: { value: 'Luchthavenrit', kicker: 'UW VAKANTIE BEGINT BIJ DE VOORDEUR.', title: 'Alle aandacht voor uw vertrek.', description: 'Een vroege vlucht of juist laat weer thuis? Stem de vertrektijd, uw bagage en het ophaalpunt vooraf af. Zo begint uw reis met een duidelijk plan.', cta: 'Plan een luchthavenrit', position: '35% 52%', scale: 1.12 },
-    business: { value: 'Zakelijke rit', kicker: 'UW AGENDA. UW RITME.', title: 'Onderweg naar uw volgende afspraak.', description: 'Een klantbezoek, een zakelijke afspraak of vervoer voor uw gast. Bespreek uw planning en wensen rechtstreeks met de chauffeur.', cta: 'Plan een zakelijke rit', position: '72% 45%', scale: 1.16 }
-  };
-  let selected = 'region';
+  "region": {
+    "kicker": "DICHTBIJ. GOED GEREGELD.",
+    "title": "Regulier taxivervoer.",
+    "description": "Snel en veilig van A naar B binnen Roermond en alle omliggende dorpen en steden.",
+    "preview": "Van A naar B.",
+    "position": "50% 65%",
+    "scale": 1
+  },
+  "airport": {
+    "kicker": "EEN ONTSPANNEN BEGIN VAN JE REIS.",
+    "title": "Luchthavenvervoer (Airport Service).",
+    "description": "Begin je vakantie of zakenreis ontspannen. Wij brengen je stipt op tijd naar onder andere Eindhoven Airport, Maastricht Aachen Airport, Düsseldorf, Weeze, Schiphol en Brussel.",
+    "preview": "Ontspannen vertrekken.",
+    "previewDescription": "Naar Eindhoven, Maastricht Aachen, Düsseldorf, Weeze, Schiphol of Brussel.",
+    "position": "35% 52%",
+    "scale": 1.12
+  },
+  "business": {
+    "kicker": "RUIMTE VOOR JOUW WERKDAG.",
+    "title": "Zakelijk vervoer.",
+    "description": "Representatief en comfortabel vervoer voor jou en je zakelijke relaties, zodat je onderweg rustig kunt doorwerken.",
+    "preview": "Zakelijk op weg.",
+    "position": "72% 45%",
+    "scale": 1.16
+  },
+  "care": {
+    "kicker": "MET GEDULD EN AANDACHT.",
+    "title": "Zorgvervoer.",
+    "description": "Betrouwbaar, geduldig en veilig vervoer van en naar het ziekenhuis, de huisarts of andere zorginstellingen.",
+    "preview": "Zorgzaam onderweg.",
+    "position": "48% 58%",
+    "scale": 1.06
+  }
+};
   document.querySelectorAll('[data-service]').forEach(button => button.addEventListener('click', () => {
-    selected = button.dataset.service;
-    const data = services[selected];
-    document.querySelectorAll('[data-service]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.service === selected)));
+    const data = services[button.dataset.service];
+    if (!data) return;
+    document.querySelectorAll('[data-service]').forEach(other => other.setAttribute('aria-pressed', String(other.dataset.service === button.dataset.service)));
     $('#service-kicker').textContent = data.kicker;
     $('#service-title').textContent = data.title;
     $('#service-description').textContent = data.description;
-    $('#service-cta').textContent = data.cta;
-    $('#service').value = data.value;
-    const previews = {region: ['Even de stad in.', 'Een afspraak, het station of een avond uit. Van deur tot deur.'], airport: ['Ontspannen vertrekken.', 'Stem uw vertrek, bagage en ophaalpunt vooraf af.'], business: ['Ruimte voor uw dag.', 'Naar een afspraak of met een gast. Uw planning staat centraal.']};
-    $('#choice-name').textContent = previews[selected][0];
-    $('#choice-description').textContent = previews[selected][1];
+    $('#choice-name').textContent = data.preview;
+    $('#choice-description').textContent = data.previewDescription || data.description;
     $('.choice-preview img').style.objectPosition = data.position;
-    const photo = $('.service-image img'); photo.style.objectPosition = data.position; photo.style.transform = `scale(${data.scale})`;
-    const copy = $('.service-copy'); copy.classList.remove('changing'); requestAnimationFrame(() => copy.classList.add('changing'));
+    const photo = $('.service-image img');
+    photo.style.objectPosition = data.position;
+    photo.style.transform = 'scale(' + data.scale + ')';
+    const copy = $('.service-copy');
+    copy.classList.remove('changing');
+    requestAnimationFrame(() => copy.classList.add('changing'));
   }));
-  document.querySelectorAll('#service-cta,#choice-cta').forEach(link => link.addEventListener('click', () => { if (selected === 'airport' && !$('#destination').value.trim()) $('#destination').value = 'Schiphol'; }));
-
 })();

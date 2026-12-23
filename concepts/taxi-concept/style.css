@@ -16,3 +16,42 @@
 .invoice-paper header span{text-align:left}
 @media(max-width:700px){.brand{font-size:18px;letter-spacing:-.6px}.brand span{font-size:21px}.header-inner{gap:12px}.header-actions{gap:10px}.header-actions>.button{padding-inline:17px}.footer-main .brand{min-width:0}}
 @media(max-width:375px){.header-actions>.button{padding-inline:13px;font-size:10px}.header-actions{gap:7px}.brand{font-size:16px}.brand span{font-size:19px}}
+
+/* Client-supplied homepage copy and external partner booking, 23 December 2026. */
+.hero-lead{max-width:570px}
+.external-caption{font-size:11px;line-height:1.7;color:var(--stone);margin:13px 0 0}
+.choice-options{grid-template-columns:repeat(4,minmax(0,1fr))}
+.choice-options button{min-height:44px;font-size:9px}
+.choice-preview{align-items:start}
+.choice-preview p{font-size:11px}
+.partner-planner{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:38px;align-items:center}
+.partner-copy>p:not(.eyebrow){font-size:13px;line-height:1.8;color:#46535b;max-width:650px}
+.partner-copy>p:last-child{margin-bottom:0}
+.partner-copy h2{line-height:1.25}
+.partner-booking{padding:27px;border:1px solid #14273726;border-radius:var(--radius);background:#ffffff80;text-align:left;min-width:0}
+.partner-label{font-size:8px;letter-spacing:1.3px;line-height:1.8;color:#59656a;margin:0 0 15px}
+.partner-wordmark{display:inline-flex;flex-wrap:wrap;font-size:clamp(20px,2.1vw,30px);letter-spacing:-1px;font-weight:600;line-height:1.3;min-height:44px;align-items:center;color:var(--midnight)}
+.partner-wordmark span{color:#8f511e}
+.partner-booking>p:not(.partner-label){font-size:12px;line-height:1.75;color:#46535b}
+.partner-booking>.button{width:100%;margin-top:5px;padding-inline:16px;font-size:12px}
+.partner-booking>p.partner-disclosure{font-size:10px;margin-bottom:0}
+.intro-statement{font-size:clamp(25px,3vw,42px);line-height:1.4;letter-spacing:-1px}
+.intro-body{font-size:14px;max-width:680px;margin:0 auto 34px;color:var(--muted)}
+.service-option{padding-block:26px}
+.service-overview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px;margin-top:45px;padding-top:30px;border-top:1px solid var(--line)}
+.service-overview p{font-size:12px;line-height:1.9;color:var(--muted);margin:0}
+.service-overview strong{display:block;color:var(--ivory);font-size:14px;font-weight:600;margin-bottom:7px}
+.benefits{padding-bottom:0}
+.benefits-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.benefits-grid article{padding-top:23px;border-top:1px solid var(--line)}
+.benefits-grid article>span{display:block;font-size:10px;color:var(--gold);margin-bottom:22px}
+.benefits-grid h3{font-size:22px;line-height:1.35;min-height:60px}
+.benefits-grid p{font-size:13px;color:var(--muted);line-height:1.8}
+.footer-main>span a{display:inline-flex;align-items:center;min-height:44px}
+@media(min-width:701px) and (max-width:1100px){.hero-lead{max-width:610px}.partner-planner{gap:25px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.partner-booking{padding:21px}.benefits-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.hero{height:880px}.hero-copy h1{font-size:clamp(48px,12.5vw,75px)}.hero-lead{max-width:470px;font-size:12px;line-height:1.8}.hero-button{font-size:11px;padding-inline:22px}.external-caption{font-size:10px;max-width:290px}.hero-choice-wrap{bottom:85px}.choice-preview p{font-size:10px}.partner-planner{grid-template-columns:1fr;gap:24px}.partner-copy>p:not(.eyebrow){font-size:12px}.partner-booking{padding:23px}.partner-wordmark{font-size:27px}.partner-booking>.button{min-height:50px}.intro-statement{font-size:27px}.intro-body{font-size:13px}.service-overview{grid-template-columns:1fr;gap:22px}.benefits-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}.benefits-grid h3{font-size:19px;min-height:0}.benefits-grid p{font-size:12px}.closing .external-caption{margin-inline:auto}.care-heading .button{font-size:11px;padding-inline:20px}}
+@media(max-width:375px){.hero{height:890px}.choice-options button{font-size:8px}.hero-copy .eyebrow{font-size:7px;letter-spacing:1.4px}.benefits-grid{grid-template-columns:1fr}.benefits-grid article>span{margin-bottom:14px}}
+
+@media(min-width:701px) and (max-width:1100px){.hero{height:870px}.hero-choice-wrap{inset:555px 0 auto}.hero-choice{width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 30px}.choice-heading{grid-column:1;margin-bottom:0}.choice-options{grid-column:1;margin-bottom:0;align-self:start}.choice-preview{grid-column:2;grid-row:1/3}.choice-preview>img{height:125px}}
+@media(max-width:700px){.hero{height:940px}}
+@media(max-width:375px){.hero{height:960px}}
