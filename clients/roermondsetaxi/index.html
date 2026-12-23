@@ -11,9 +11,13 @@
   <meta property="og:description" content="Dag en nacht vervoer in Roermond en omstreken. Bereken je ritprijs en boek via ons partnerplatform Goedkopetaxi24.nl.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="nl_NL">
-  <link rel="preload" as="image" href="assets/city.webp">
-  <link rel="stylesheet" href="style.css?v=11">
-  <script src="app.js?v=10" defer></script>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image:alt" content="Illustratief sfeerbeeld van een taxi">
+  <link rel="preload" as="image" href="assets/city.webp" fetchpriority="high">
+  <link rel="preload" as="font" href="/assets/inter-400.woff" type="font/woff" crossorigin>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css?v=12">
+  <script src="/app.js?v=12" defer></script>
   <link rel="canonical" href="https://roermondsetaxi.nl/">
   <meta property="og:url" content="https://roermondsetaxi.nl/">
   <meta property="og:image" content="https://roermondsetaxi.nl/taxi-hero.webp">
@@ -41,7 +45,7 @@
 <main id="main">
   <section class="hero" aria-labelledby="hero-title">
     <div class="scene" aria-hidden="true">
-      <img class="city-layer" src="assets/city.webp" width="1536" height="1024" alt="">
+      <img class="city-layer" fetchpriority="high" decoding="async" src="assets/city.webp" width="1536" height="1024" alt="">
       <div class="scene-shade"></div>
     </div>
     <div class="container hero-copy">

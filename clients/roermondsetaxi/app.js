@@ -1,9 +1,10 @@
 (() => {
   'use strict';
   const $ = (s) => document.querySelector(s);
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const reduced = typeof window.matchMedia === 'function' ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: true };
   const menuButton = $('.menu-toggle');
   const menu = $('#mobile-menu');
+  if (!menuButton || !menu) return;
   function closeMenu() { menu.hidden = true; menuButton.setAttribute('aria-expanded', 'false'); menuButton.setAttribute('aria-label', 'Menu openen'); }
   menuButton.addEventListener('click', () => { const open = menu.hidden; menu.hidden = !open; menuButton.setAttribute('aria-expanded', String(open)); menuButton.setAttribute('aria-label', open ? 'Menu sluiten' : 'Menu openen'); });
   menu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
@@ -11,7 +12,8 @@
   const scene = $('.scene');
   const hero = $('.hero');
   const pause = $('.motion-control');
-  let paused = false, inView = true, frame = 0, last = 0, pointerX = 0, pointerY = 0;
+  if (!scene || !hero || !pause) return;
+  let paused = false, inView = true, frame = 0, last = 0, pointerX = 0, pointerY = 0, travel = 0;
   function resetMotion() { scene.style.setProperty('--scene-x', '0px'); scene.style.setProperty('--scene-y', '0px'); scene.style.setProperty('--travel', '0px'); }
   function canMove() { return !paused && !reduced.matches && inView && !document.hidden; }
   function tick(now) {
@@ -22,7 +24,6 @@
       const drift = Math.sin(now / 4500) * (touch ? 1 : 3);
       scene.style.setProperty('--scene-x', `${(pointerX + drift).toFixed(2)}px`);
       scene.style.setProperty('--scene-y', `${(pointerY + Math.cos(now / 5500) * 1.3).toFixed(2)}px`);
-      const travel = Math.min(300, Math.max(0, -hero.getBoundingClientRect().top));
       scene.style.setProperty('--travel', `${travel.toFixed(1)}px`);
       last = now;
     }
@@ -32,8 +33,13 @@
   hero.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse' || !canMove()) return; const b = hero.getBoundingClientRect(); pointerX = (e.clientX / b.width - .5) * 12; pointerY = ((e.clientY - b.top) / b.height - .5) * 6; });
   hero.addEventListener('pointerleave', () => { pointerX = 0; pointerY = 0; });
   pause.addEventListener('click', () => { paused = !paused; pause.setAttribute('aria-pressed', String(paused)); pause.textContent = paused ? 'Beweging hervatten' : 'Beweging pauzeren'; if (paused) resetMotion(); syncMotion(); });
+  function updateTravel() { travel = Math.min(300, Math.max(0, -hero.getBoundingClientRect().top)); }
+  document.addEventListener('scroll', () => { if (inView) updateTravel(); }, { passive: true });
   document.addEventListener('visibilitychange', syncMotion);
-  reduced.addEventListener('change', () => { resetMotion(); syncMotion(); });
+  function onReducedChange() { resetMotion(); syncMotion(); }
+  if (typeof reduced.addEventListener === 'function') reduced.addEventListener('change', onReducedChange);
+  else if (typeof reduced.addListener === 'function') reduced.addListener(onReducedChange);
+  updateTravel();
   if ('IntersectionObserver' in window) {
     const sceneObserver = new IntersectionObserver(entries => { inView = entries[0].isIntersecting; syncMotion(); });
     sceneObserver.observe(hero);
