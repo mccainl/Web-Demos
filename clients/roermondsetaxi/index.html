@@ -8,7 +8,7 @@
   <meta name="description" content="Roermondsetaxi.nl: comfortabel, veilig en stipt taxivervoer in Roermond en omstreken. Regulier taxivervoer, luchthavenvervoer, zakelijk vervoer en zorgvervoer.">
   <title>Roermondse Taxi | Taxi in Roermond en omstreken</title>
   <meta property="og:title" content="Roermondse Taxi | Jouw betrouwbare vervoer">
-  <meta property="og:description" content="Dag en nacht vervoer in Roermond en omstreken. Bereken je ritprijs en boek via ons partnerplatform Goedkopetaxi24.nl.">
+  <meta property="og:description" content="Dag en nacht vervoer in Roermond en omstreken. Vul je ritgegevens in en vraag je rit aan via WhatsApp.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="nl_NL">
   <meta name="twitter:card" content="summary_large_image">
@@ -16,8 +16,8 @@
   <link rel="preload" as="image" href="assets/city.webp" fetchpriority="high">
   <link rel="preload" as="font" href="/assets/inter-400.woff" type="font/woff" crossorigin>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/style.css?v=14">
-  <script src="/app.js?v=12" defer></script>
+  <link rel="stylesheet" href="/style.css?v=15">
+  <script src="/app.js?v=15" defer></script>
   <link rel="canonical" href="https://roermondsetaxi.nl/">
   <meta property="og:url" content="https://roermondsetaxi.nl/">
   <meta property="og:image" content="https://roermondsetaxi.nl/taxi-hero.webp">
@@ -34,7 +34,7 @@
     </nav>
     <div class="header-actions">
       <span class="concept-label">24/7 TAXIVERVOER</span>
-      <a class="button button-small" href="https://goedkopetaxi24.nl/" target="_blank" rel="noopener noreferrer" aria-label="Boek je rit via Goedkopetaxi24.nl (opent een nieuw tabblad)">Boek je rit</a>
+      <a class="button button-small" href="#ritplanner" aria-label="Vraag je rit aan op deze website">Vraag je rit aan</a>
       <button class="menu-toggle" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
     </div>
   </div>
@@ -52,8 +52,8 @@
       <p class="eyebrow"><span class="signal"></span> ROERMOND EN OMSTREKEN · 24/7</p>
       <h1 id="hero-title">Jouw taxi in<br><em>Roermond.</em></h1>
       <p class="hero-lead">Op zoek naar een comfortabele, veilige en stipte taxi in de regio Roermond? Bij Roermondsetaxi.nl staan we 24 uur per dag, 7 dagen per week voor je klaar.</p>
-      <a class="button hero-button" href="https://goedkopetaxi24.nl/" target="_blank" rel="noopener noreferrer" aria-label="Bereken je prijs en boek direct via Goedkopetaxi24.nl (opent een nieuw tabblad)">Bereken je prijs &amp; boek direct</a>
-      <p class="external-caption">Via ons partnerplatform Goedkopetaxi24.nl</p>
+      <a class="button hero-button" href="#ritplanner" aria-label="Vraag je rit aan op deze website">Vraag je rit aan</a>
+      <p class="external-caption">Vul je rit in. Ontvang persoonlijk een bevestiging.</p>
     </div>
     <div class="container hero-choice-wrap">
       <section class="hero-choice" aria-labelledby="choice-title">
@@ -69,7 +69,7 @@
           <div aria-live="polite">
             <h3 id="choice-name">Van A naar B.</h3>
             <p id="choice-description">Snel en veilig binnen Roermond en alle omliggende dorpen en steden.</p>
-            <a class="text-link" id="choice-cta" href="https://goedkopetaxi24.nl/" target="_blank" rel="noopener noreferrer" aria-label="Boek deze rit via Goedkopetaxi24.nl (opent een nieuw tabblad)">Boek deze rit</a>
+            <a class="text-link" id="choice-cta" href="#ritplanner" aria-label="Vraag je rit aan op deze website">Vraag deze rit aan</a>
           </div>
         </div>
       </section>
@@ -77,19 +77,42 @@
     <div class="container hero-bottom"><span>JOUW RIT. GOED GEREGELD.</span><button class="motion-control" type="button" aria-pressed="false">Beweging pauzeren</button></div>
   </section>
   <section class="container planner-wrap" id="ritplanner" aria-labelledby="planner-title">
-    <div class="planner partner-planner">
-      <div class="partner-copy">
-        <p class="eyebrow">DIRECT EN EENVOUDIG ONLINE BOEKEN</p>
-        <h2 id="planner-title">Je ritprijs. Direct geregeld.</h2>
-        <p>Een rit reserveren was nog nooit zo makkelijk. Wij werken nauw samen met het boekingsplatform <strong>Goedkopetaxi24.nl</strong>. Via dit platform bereken je direct je ritprijs en boek je binnen enkele klikken jouw taxi.</p>
-        <p>Zodra je boeking is afgerond, komt de ritaanvraag automatisch bij onze centrale binnen en zorgen wij dat er op het afgesproken tijdstip een chauffeur voor je deur staat.</p>
+    <div class="planner booking-planner">
+      <div class="booking-intro">
+        <p class="eyebrow">JOUW RIT BEGINT HIER</p>
+        <h2 id="planner-title">Waar mogen we<br>je <em>naartoe brengen?</em></h2>
+        <p>Vul je ritgegevens hieronder in. Controleer je aanvraag en stuur deze vervolgens via WhatsApp naar onze centrale.</p>
+        <ol class="booking-steps"><li>Vul je rit in</li><li>Controleer je gegevens</li><li>Verstuur via WhatsApp</li></ol>
+        <p class="booking-notice">Dit is een ritaanvraag. Je rit staat pas vast nadat wij de beschikbaarheid, ritprijs en reservering persoonlijk hebben bevestigd. Je betaalt hier nog niets.</p>
+        <a class="text-link" href="tel:+31687511403">Liever bellen? +31 6 87511403</a>
       </div>
-      <div class="partner-booking">
-        <p class="partner-label">ONS SAMENWERKENDE BOEKINGSPLATFORM</p>
-        <a class="partner-wordmark" href="https://goedkopetaxi24.nl/" target="_blank" rel="noopener noreferrer" aria-label="Open partnerplatform Goedkopetaxi24.nl (opent een nieuw tabblad)">Goedkopetaxi<span>24.nl</span></a>
-        <p>Boek je taxi voordelig via onze samenwerkingspartner.</p>
-        <a class="button" href="https://goedkopetaxi24.nl/" target="_blank" rel="noopener noreferrer" aria-label="Bereken je prijs en boek via Goedkopetaxi24.nl (opent een nieuw tabblad)">Bereken je prijs &amp; boek direct</a>
-        <p class="partner-disclosure">Je opent Goedkopetaxi24.nl in een nieuw tabblad. De prijsberekening en reservering vinden daar plaats.</p>
+      <div class="booking-panel">
+        <form id="booking-form" aria-describedby="booking-privacy" autocomplete="on">
+          <fieldset id="booking-fields" disabled>
+            <legend>Jouw ritgegevens</legend>
+            <div class="booking-grid">
+              <div class="booking-field booking-wide"><label for="booking-pickup">Ophaaladres</label><input id="booking-pickup" name="pickup" type="text" autocomplete="street-address" maxlength="160" placeholder="Straat, huisnummer en plaats" required></div>
+              <div class="booking-field booking-wide"><label for="booking-destination">Bestemming</label><input id="booking-destination" name="destination" type="text" autocomplete="off" maxlength="160" placeholder="Adres, station of luchthaven" required></div>
+              <div class="booking-field"><label for="booking-date">Ophaaldatum</label><input id="booking-date" name="date" type="date" required aria-describedby="booking-time-hint"></div>
+              <div class="booking-field"><label for="booking-time">Ophaaltijd</label><input id="booking-time" name="time" type="time" required aria-describedby="booking-time-hint"></div>
+              <p class="booking-hint booking-wide" id="booking-time-hint">Datum en tijd in Nederland.</p>
+              <div class="booking-field"><label for="booking-passengers">Personen</label><select id="booking-passengers" name="passengers" required><option value="1">1 persoon</option><option value="2">2 personen</option><option value="3">3 personen</option><option value="4">4 personen</option><option value="5">5 personen</option><option value="6">6 personen</option><option value="7">7 personen</option><option value="8">8 personen</option></select></div>
+              <div class="booking-field"><label for="booking-type">Soort vervoer</label><select id="booking-type" name="service" required><option value="region">Regulier taxivervoer</option><option value="airport">Luchthavenvervoer</option><option value="business">Zakelijk vervoer</option><option value="care">Zorgvervoer</option></select></div>
+              <div class="booking-field booking-wide"><label for="booking-name">Jouw naam</label><input id="booking-name" name="name" type="text" autocomplete="name" maxlength="80" required></div>
+            </div>
+            <p class="booking-privacy" id="booking-privacy">Je gegevens worden op deze pagina niet opgeslagen of verzonden. Pas als je hieronder WhatsApp opent, deel je de ingevulde ritgegevens met WhatsApp. Verstuur daar zelf je bericht om de aanvraag bij ons in te dienen. Vermeld geen medische gegevens.</p>
+            <p id="booking-error" class="booking-error" role="alert" hidden></p>
+            <button class="button booking-submit" type="submit">Controleer je ritaanvraag</button>
+          </fieldset>
+        </form>
+        <noscript><p>Voor het formulier is JavaScript nodig. <a class="text-link" href="https://wa.me/31687511403" target="_blank" rel="noopener noreferrer">Vraag je rit aan via WhatsApp</a> of bel <a href="tel:+31687511403">+31 6 87511403</a>.</p></noscript>
+        <section id="booking-review" class="booking-review" aria-labelledby="booking-review-title" hidden>
+          <p class="eyebrow">CONTROLEER EN VERSTUUR</p>
+          <h3 id="booking-review-title" tabindex="-1">Klopt jouw rit?</h3>
+          <dl id="booking-summary"></dl>
+          <p>Je aanvraag is nog niet verstuurd. Open WhatsApp en verstuur daar je bericht. Wij bevestigen daarna de prijs en beschikbaarheid.</p>
+          <div class="booking-review-actions"><a id="booking-send" class="button" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp met je ritaanvraag (opent een nieuw tabblad)">Open WhatsApp met je aanvraag</a><button type="button" id="booking-edit" class="booking-edit">Gegevens aanpassen</button></div>
+        </section>
       </div>
     </div>
   </section>
@@ -117,7 +140,7 @@
           <p class="eyebrow" id="service-kicker">DICHTBIJ. GOED GEREGELD.</p>
           <h3 id="service-title">Regulier taxivervoer.</h3>
           <p id="service-description">Snel en veilig van A naar B binnen Roermond en alle omliggende dorpen en steden.</p>
-          <a class="text-link" id="service-cta" href="https://goedkopetaxi24.nl/" target="_blank" rel="noopener noreferrer" aria-label="Boek je rit via Goedkopetaxi24.nl (opent een nieuw tabblad)">Boek je rit</a>
+          <a class="text-link" id="service-cta" href="#ritplanner" aria-label="Vraag je rit aan op deze website">Vraag je rit aan</a>
         </div>
       </article>
     </div>
@@ -131,15 +154,15 @@
   <section class="care section" id="werkwijze" aria-labelledby="booking-title">
     <div class="container care-grid">
       <div class="care-heading">
-        <p class="eyebrow">DIRECT EN EENVOUDIG ONLINE BOEKEN</p>
-        <h2 id="booking-title">Van ritprijs<br>naar <em>vertrek.</em></h2>
-        <p>Plan je rit via ons samenwerkende boekingsplatform Goedkopetaxi24.nl. Snel geregeld, met automatische verwerking van je online reservering.</p>
-        <a class="button button-outline" href="https://goedkopetaxi24.nl/" target="_blank" rel="noopener noreferrer" aria-label="Boek online via Goedkopetaxi24.nl (opent een nieuw tabblad)">Boek online via Goedkopetaxi24.nl</a>
+        <p class="eyebrow">EENVOUDIG JE RIT AANVRAGEN</p>
+        <h2 id="booking-title">Van aanvraag<br>naar <em>vertrek.</em></h2>
+        <p>Vul je rit in op deze website en verstuur de aanvraag via WhatsApp. Wij nemen persoonlijk contact met je op over de prijs en beschikbaarheid.</p>
+        <a class="button button-outline" href="#ritplanner" aria-label="Vraag je rit aan op deze website">Vraag je rit aan</a>
       </div>
       <div class="timeline">
-        <article><span>01</span><div><h3>Bereken je ritprijs.</h3><p>Open Goedkopetaxi24.nl en vul je vertrekpunt, bestemming en het gewenste tijdstip in.</p></div></article>
-        <article><span>02</span><div><h3>Boek jouw taxi.</h3><p>Rond je boeking af op het platform. De ritaanvraag komt automatisch bij onze centrale binnen.</p></div></article>
-        <article><span>03</span><div><h3>Stap ontspannen in.</h3><p>Wij zorgen dat er op het afgesproken tijdstip een chauffeur voor je deur staat.</p></div></article>
+        <article><span>01</span><div><h3>Vul je rit in.</h3><p>Geef je ophaaladres, bestemming, datum, tijd en het aantal personen door.</p></div></article>
+        <article><span>02</span><div><h3>Verstuur je aanvraag.</h3><p>Controleer je ritgegevens en verstuur het klaargezette bericht via WhatsApp.</p></div></article>
+        <article><span>03</span><div><h3>Stap ontspannen in.</h3><p>Na onze bevestiging van prijs en beschikbaarheid staat je rit vast en spreken we het ophaalmoment af.</p></div></article>
       </div>
     </div>
   </section>
@@ -149,14 +172,14 @@
       <article><span>01</span><h3>24/7 beschikbaar.</h3><p>Dag en nacht bereikbaar, ook in het weekend en op feestdagen.</p></article>
       <article><span>02</span><h3>Altijd op tijd.</h3><p>Wij houden rekening met verkeersdrukte en vluchttijden.</p></article>
       <article><span>03</span><h3>Klantvriendelijke chauffeurs.</h3><p>Ervaren chauffeurs met uitstekende stratenkennis in Limburg.</p></article>
-      <article><span>04</span><h3>Snel geregeld.</h3><p>Directe en automatische verwerking van je online reservering via Goedkopetaxi24.nl.</p></article>
+      <article><span>04</span><h3>Snel geregeld.</h3><p>Je ritgegevens in één overzicht, met persoonlijke bevestiging via WhatsApp.</p></article>
     </div>
   </section>
   <section class="container faq-section section" id="vragen" aria-labelledby="faq-title">
     <div><p class="eyebrow">GOED OM TE WETEN</p><h2 id="faq-title">Voor je<br><em>vertrekt.</em></h2><p class="faq-intro">Een paar antwoorden vooraf.<br>Zo begint je reis met een duidelijk plan.</p></div>
     <div class="faqs">
-      <details><summary>Hoe reserveer ik een rit?<span aria-hidden="true">+</span></summary><p>Klik op ‘Bereken je prijs &amp; boek direct’. Je gaat naar ons partnerplatform Goedkopetaxi24.nl, waar je de ritprijs berekent en jouw taxi boekt. Na afronding komt de ritaanvraag automatisch bij onze centrale binnen.</p></details>
-      <details><summary>Wat kost mijn rit?<span aria-hidden="true">+</span></summary><p>Bereken de prijs voor jouw vertrekpunt en bestemming via Goedkopetaxi24.nl. De prijsberekening en reservering vinden plaats op dat externe platform.</p></details>
+      <details><summary>Hoe reserveer ik een rit?<span aria-hidden="true">+</span></summary><p>Vul het aanvraagformulier op deze website in. Controleer je gegevens, open WhatsApp en verstuur daar je bericht. Je rit is pas gereserveerd na onze persoonlijke bevestiging van de prijs en beschikbaarheid.</p></details>
+      <details><summary>Wat kost mijn rit?<span aria-hidden="true">+</span></summary><p>Vraag je rit aan met je vertrekpunt en bestemming. Wij bevestigen de ritprijs persoonlijk voordat je reservering vaststaat. Op deze website vindt geen betaling plaats.</p></details>
       <details><summary>Welke luchthavens zijn mogelijk?<span aria-hidden="true">+</span></summary><p>Wij verzorgen vervoer naar onder andere Eindhoven Airport, Maastricht Aachen Airport, Düsseldorf, Weeze, Schiphol en Brussel.</p></details>
       <details><summary>Zijn jullie ook 's nachts beschikbaar?<span aria-hidden="true">+</span></summary><p>Ja. Roermondsetaxi.nl staat 24 uur per dag, 7 dagen per week voor je klaar, ook in het weekend en op feestdagen.</p></details>
       <details><summary>Kan ik zorgvervoer aanvragen?<span aria-hidden="true">+</span></summary><p>Ja. Wij verzorgen betrouwbaar, geduldig en veilig vervoer van en naar het ziekenhuis, de huisarts of andere zorginstellingen. Stem eventuele bijzondere vervoersbehoeften vooraf af.</p></details>
@@ -167,8 +190,8 @@
     <div class="container closing-content">
       <p class="eyebrow">DIRECT EEN TAXI NODIG OF ALVAST EEN RIT INPLANNEN?</p>
       <h2>Jouw rit begint<br>met een <em>goed gevoel.</em></h2>
-      <a class="button" href="https://goedkopetaxi24.nl/" target="_blank" rel="noopener noreferrer" aria-label="Bereken je prijs en boek direct via Goedkopetaxi24.nl (opent een nieuw tabblad)">Bereken je prijs &amp; boek direct</a>
-      <p class="external-caption">Boek je rit direct online via Goedkopetaxi24.nl.</p>
+      <a class="button" href="#ritplanner" aria-label="Vraag je rit aan op deze website">Vraag je rit aan</a>
+      <p class="external-caption">Vul je ritgegevens in en verstuur je aanvraag via WhatsApp.</p>
     </div>
   </section>
 </main>
@@ -178,7 +201,7 @@
     <p>Jouw betrouwbare vervoer<br>in Roermond en omstreken.</p>
     <span>Ontwerp &amp; ontwikkeling door <a href="https://mccai.nl/"><strong>MCC</strong></a></span>
   </div>
-  <div class="footer-bottom"><span>© 2026 Roermondse Taxi</span><span>Illustratieve AI-sfeerbeelden · Boeken via Goedkopetaxi24.nl</span></div>
+  <div class="footer-bottom"><span>© 2026 Roermondse Taxi</span><span>Illustratieve AI-sfeerbeelden · Ritaanvragen via WhatsApp</span></div>
 </footer>
 <a class="whatsapp-contact" href="https://wa.me/31687511403" target="_blank" rel="noopener noreferrer" aria-label="Stuur een WhatsApp-bericht naar +31 6 87511403 (opent een nieuw tabblad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 11.6a8.6 8.6 0 0 1-12.8 7.5L3 20.5l1.4-4.6a8.6 8.6 0 1 1 16.1-4.3Z"/><path d="M8.2 7.4c-.5.2-.8.8-.7 1.5.3 2.8 2.6 5.3 5.3 6 .8.2 1.7-.1 2.1-.7l.5-.8-2.2-1.1-.8 1c-1.4-.5-2.6-1.6-3.1-3l.8-.7-1-2.3Z"/></svg><span>WhatsApp</span></a>
 </body>
