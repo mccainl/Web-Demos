@@ -28,3 +28,7 @@
 .footer{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))}
 @media(hover:hover) and (pointer:fine){.whatsapp-contact:hover{background:var(--navy)}}
 @media(max-width:700px){.whatsapp-contact{right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));min-height:50px;padding:11px 16px;font-size:12px}}
+
+/* Keep the motion control clear of the fixed contact button. */
+.hero-bottom{justify-content:flex-start;gap:24px}
+@media(max-width:700px){.hero-bottom>span{display:none}}
