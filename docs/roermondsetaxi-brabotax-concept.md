@@ -30,3 +30,18 @@ Run the Python generator and structural check, JavaScript syntax checks, and exi
 The concept checklist requests final logo, actual photos, company story and legal identity, email, service/capacity confirmations, fares and conditions, and genuine review links. Local landmarks are example destinations, not claimed affiliations. Existing images are illustrative and are not represented as the client's fleet or verified Roermond photography. No fabricated reviews or placeholder contact information.
 
 Review this first-site direction with the owner/client before applying it to the other seven websites or deploying production/domain changes. Online payment/invoices, expanded SEO work, live tracking and apps remain separate scope.
+
+## Observed final verification
+
+- Published source: 9c524b0af2941eacdea294bc46e3689d5979da67; GitHub Pages run 51698337612. Public review: https://mccainl.github.io/Web-Demos/taxi-concept/?v=2026122502
+- All fourteen HTML review pages returned HTTP 200 with the expected titles and noindex,nofollow metadata.
+- Final five browser-frame settings: 320, 360, 390, 768 and 1280 px. Measured content widths were 305, 345, 375, 753 and 1265 px respectively because the review frame includes a desktop scrollbar. Document scroll widths matched in every case; no failed loaded images were observed.
+- A 12 px overflow at the intermediate 390 px setting was traced to service-card minimum content sizing. Fixed by stacking service and airport cards below 540 px. Final 375 px content viewport shows four service cards at 335 px each and no document overflow. Versioned asset URLs ensure the corrected stylesheet is served.
+- Inspected the desktop home and service overview, the mobile hero and airport service page, and the mobile contact layout.
+- Synthetic ride request produced the correct review, date/time, two-person count and fixed encoded WhatsApp destination. No WhatsApp navigation, message, booking or payment was submitted. Editing restored the form and cleared the prepared link.
+- Schiphol selection prefilled the destination and airport service. Motion pause set aria-pressed=true and reset the image offsets. FAQ opened with Enter. Mobile menu opened and Escape closed it.
+- No site-source errors returned in the inspected github.io error log filter. Unrelated browser-extension metadata errors were present and excluded.
+- Physical iPhone/Safari, virtual keyboard, device safe-area behavior and field Core Web Vitals remain unmeasured. Browser-frame checks do not establish those results. Reduced-motion/visibility guards were inspected in source; no physical reduced-motion device test was performed.
+- Final homepage HTML + CSS + JavaScript total approximately 62 KB uncompressed, excluding existing images/fonts. No runtime package or additional network service was introduced.
+
+Security disposition: allowed for this scoped static review concept; no unresolved material issue found in the changed source. Credential rules informed public-source handling; cryptographic implementation and certificate rules were not applicable to this code. This is not a security certification of the hosting or WhatsApp services.
