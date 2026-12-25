@@ -20,7 +20,7 @@ const nodes = Object.fromEntries(['booking-form','booking-fields','booking-revie
 nodes['#booking-form'] = form;
 const document = {querySelector:s=>nodes[s],querySelectorAll:()=>[],createElement:()=>new Element()};
 class FixedDate extends Date { constructor(...args){ super(...(args.length?args:['2026-12-23T12:00:00Z'])); } }
-const source = fs.readFileSync(__dirname+'/../clients/roermondsetaxi/app.js','utf8').split("\n(() => {\n  'use strict';\n  const $ =")[0];
+const source = fs.readFileSync(process.argv[2] || __dirname+'/../clients/roermondsetaxi/app.js','utf8').split("\n(() => {\n  'use strict';\n  const $ =")[0];
 vm.runInNewContext(source,{document,Date:FixedDate,Intl,Map,encodeURIComponent});
 assert.equal(nodes['#booking-fields'].disabled,false);
 assert.equal(inputs.date.min,'2026-12-23');

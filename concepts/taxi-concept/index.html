@@ -1,92 +1,6 @@
-<!doctype html>
-<html lang="nl">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#071827">
-  <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Roermondsetaxi.nl: comfortabel, veilig en stipt taxivervoer in Roermond en omstreken. Regulier taxivervoer, luchthavenvervoer, zakelijk vervoer en zorgvervoer.">
-  <title>Roermondse Taxi | Taxi in Roermond en omstreken</title>
-  <meta property="og:title" content="Roermondse Taxi | Jouw betrouwbare vervoer">
-  <meta property="og:description" content="Dag en nacht vervoer in Roermond en omstreken. Vul je ritgegevens in en vraag je rit aan via WhatsApp.">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="nl_NL">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta property="og:image:alt" content="Illustratief sfeerbeeld van een taxi">
-  <link rel="preload" as="image" href="assets/city.webp" fetchpriority="high">
-  <link rel="preload" as="font" href="assets/inter-400.woff" type="font/woff" crossorigin>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=15">
-  <script src="app.js?v=15" defer></script>
-  <link rel="canonical" href="https://roermondsetaxi.nl/">
-  <meta property="og:url" content="https://roermondsetaxi.nl/">
-  <meta property="og:image" content="https://roermondsetaxi.nl/taxi-hero.webp">
-</head>
-<body>
-<a class="skip" href="#main">Naar inhoud</a>
-<header class="header">
-  <div class="container header-inner">
-    <a class="brand" href="#main" aria-label="Roermondse Taxi, naar boven">Roermondse<span>Taxi.</span></a>
-    <nav class="desktop-nav" aria-label="Hoofdnavigatie">
-      <a href="#vervoer">Jouw vervoer</a>
-      <a href="#werkwijze">Online boeken</a>
-      <a href="#vragen">Goed om te weten</a>
-    </nav>
-    <div class="header-actions">
-      <span class="concept-label">WEBSITEVOORSTEL</span>
-      <a class="button button-small" href="#ritplanner" aria-label="Vraag je rit aan op deze website">Vraag je rit aan</a>
-      <button class="menu-toggle" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
-    </div>
-  </div>
-  <nav id="mobile-menu" class="mobile-menu" aria-label="Mobiele navigatie" hidden>
-    <a href="#vervoer">Jouw vervoer</a><a href="#werkwijze">Online boeken</a><a href="#vragen">Goed om te weten</a>
-  </nav>
-</header>
-<main id="main">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="scene" aria-hidden="true">
-      <img class="city-layer" fetchpriority="high" decoding="async" src="assets/city.webp" width="1536" height="1024" alt="">
-      <div class="scene-shade"></div>
-    </div>
-    <div class="container hero-copy">
-      <p class="eyebrow"><span class="signal"></span> ROERMOND EN OMSTREKEN · 24/7</p>
-      <h1 id="hero-title">Jouw taxi in<br><em>Roermond.</em></h1>
-      <p class="hero-lead">Op zoek naar een comfortabele, veilige en stipte taxi in de regio Roermond? Bij Roermondsetaxi.nl staan we 24 uur per dag, 7 dagen per week voor je klaar.</p>
-      <a class="button hero-button" href="#ritplanner" aria-label="Vraag je rit aan op deze website">Vraag je rit aan</a>
-      <p class="external-caption">Vul je rit in. Ontvang persoonlijk een bevestiging.</p>
-    </div>
-    <div class="container hero-choice-wrap">
-      <section class="hero-choice" aria-labelledby="choice-title">
-        <div class="choice-heading"><h2 id="choice-title">Kies je rit.</h2><span>JOUW PLANNEN, JOUW KEUZE</span></div>
-        <div class="choice-options" role="group" aria-label="Kies een type rit">
-          <button type="button" data-service="region" aria-pressed="true">In de regio</button>
-          <button type="button" data-service="airport" aria-pressed="false">Luchthaven</button>
-          <button type="button" data-service="business" aria-pressed="false">Zakelijk</button>
-          <button type="button" data-service="care" aria-pressed="false">Zorg</button>
-        </div>
-        <div class="choice-preview">
-          <img src="taxi-hero.webp" width="1536" height="1024" alt="Illustratief sfeerbeeld van een taxi met Nederlandse blauwe kentekenplaat">
-          <div aria-live="polite">
-            <h3 id="choice-name">Van A naar B.</h3>
-            <p id="choice-description">Snel en veilig binnen Roermond en alle omliggende dorpen en steden.</p>
-            <a class="text-link" id="choice-cta" href="#ritplanner" aria-label="Vraag je rit aan op deze website">Vraag deze rit aan</a>
-          </div>
-        </div>
-      </section>
-    </div>
-    <div class="container hero-bottom"><span>JOUW RIT. GOED GEREGELD.</span><button class="motion-control" type="button" aria-pressed="false">Beweging pauzeren</button></div>
-  </section>
-  <section class="container planner-wrap" id="ritplanner" aria-labelledby="planner-title">
-    <div class="planner booking-planner">
-      <div class="booking-intro">
-        <p class="eyebrow">JOUW RIT BEGINT HIER</p>
-        <h2 id="planner-title">Waar mogen we<br>je <em>naartoe brengen?</em></h2>
-        <p>Vul je ritgegevens hieronder in. Controleer je aanvraag en stuur deze vervolgens via WhatsApp naar onze centrale.</p>
-        <ol class="booking-steps"><li>Vul je rit in</li><li>Controleer je gegevens</li><li>Verstuur via WhatsApp</li></ol>
-        <p class="booking-notice">Dit is een ritaanvraag. Je rit staat pas vast nadat wij de beschikbaarheid, ritprijs en reservering persoonlijk hebben bevestigd. Je betaalt hier nog niets.</p>
-        <a class="text-link" href="tel:+31687511403">Liever bellen? +31 6 87511403</a>
-      </div>
-      <div class="booking-panel">
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"><meta name="theme-color" content="#071827"><meta name="robots" content="noindex,nofollow"><meta name="description" content="Ontwerpconcept: persoonlijk taxivervoer in Roermond, luchthavenvervoer, zakelijk vervoer en zorgvervoer. Vraag je rit aan."><title>Taxi in Roermond &amp; omstreken | Roermondse Taxi</title><meta property="og:title" content="Taxi in Roermond &amp; omstreken | Roermondse Taxi"><meta property="og:description" content="Ontwerpconcept voor persoonlijk taxivervoer in Roermond en omstreken."><meta property="og:type" content="website"><meta property="og:locale" content="nl_NL"><meta property="og:image" content="https://mccainl.github.io/Web-Demos/taxi-concept/taxi-hero.webp"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="preload" as="font" href="assets/inter-400.woff" type="font/woff" crossorigin><link rel="preload" as="image" href="taxi-hero.webp" fetchpriority="high"><link rel="stylesheet" href="design.css?v=20261225"><script src="app.js?v=20261225" defer></script><script src="navigation.js?v=20261225" defer></script></head><body><a class="skip" href="#main">Naar inhoud</a>
+<div class="review-ribbon"><div class="container"><span>ONTWERPCONCEPT · ROERMONDSE TAXI</span><a href="concept.html">Bekijk de voorgestelde opbouw</a></div></div>
+<header class="header"><div class="container header-inner"><a class="brand" href="./" aria-label="Roermondse Taxi, home"><span class="brand-mark" aria-hidden="true">R<span>.</span></span><span>Roermondse<strong>Taxi<span>.</span></strong></span></a><nav class="desktop-nav" aria-label="Hoofdnavigatie"><a href="diensten.html" class="">Diensten</a><a href="tarieven.html" class="">Tarieven</a><a href="over-ons.html" class="">Over ons</a><a href="contact.html" class="">Contact</a></nav><div class="header-actions"><a class="header-phone" href="tel:+31687511403"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 4 5-2 2c1 3 3 5 6 6l2-2 5 4c-1 6-8 3-13-2S0 4 6 3Z"/></svg><span>+31 6 87511403</span></a><a class="button button-small" href="taxi-boeken.html">Vraag een rit aan</a><button type="button" class="menu-toggle" aria-label="Menu openen" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button></div></div><nav id="mobile-menu" class="mobile-menu container" aria-label="Mobiele navigatie" hidden><a href="diensten.html" class="">Diensten</a><a href="tarieven.html" class="">Tarieven</a><a href="over-ons.html" class="">Over ons</a><a href="contact.html" class="">Contact</a><a href="taxi-boeken.html">Rit aanvragen</a><a href="tel:+31687511403">Bel +31 6 87511403</a></nav></header><main id="main"><section class="hero"><div class="hero-image" aria-hidden="true"><img src="taxi-hero.webp" width="1536" height="1024" alt="" fetchpriority="high"><div class="hero-scrim"></div></div><div class="container hero-grid"><div class="hero-copy"><p class="eyebrow"><span class="status-dot"></span> ROERMOND &amp; OMSTREKEN · 24/7</p><h1>Jouw plannen.<br>Onze taxi.<br><em>Goed geregeld.</em></h1><p class="hero-lead">Van een rit door Roermond tot het begin van je vakantie. Persoonlijk, comfortabel en op een afgesproken tijd.</p><div class="hero-contact"><a href="tel:+31687511403"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 4 5-2 2c1 3 3 5 6 6l2-2 5 4c-1 6-8 3-13-2S0 4 6 3Z"/></svg><span><small>LIEVER EVEN BELLEN?</small>+31 6 87511403</span></a></div><div class="hero-tags"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg> Dag &amp; nacht bereikbaar</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Persoonlijk bevestigd</span></div><div class="hero-caption"><span>JOUW RIT BEGINT HIER.</span><button class="motion-control" type="button" aria-pressed="false">Beweging pauzeren</button></div></div><section class="booking-card" id="ritplanner" aria-labelledby="planner-title"><div class="booking-card-heading"><span class="eyebrow">IN EEN PAAR STAPPEN AANGEVRAAGD</span><h2 id="planner-title">Waar wil je naartoe?</h2><p>Vul je rit in. Wij bevestigen de prijs persoonlijk.</p></div><div class="booking-panel">
         <form id="booking-form" aria-describedby="booking-privacy" autocomplete="on">
           <fieldset id="booking-fields" disabled>
             <legend>Jouw ritgegevens</legend>
@@ -100,9 +14,9 @@
               <div class="booking-field"><label for="booking-type">Soort vervoer</label><select id="booking-type" name="service" required><option value="region">Regulier taxivervoer</option><option value="airport">Luchthavenvervoer</option><option value="business">Zakelijk vervoer</option><option value="care">Zorgvervoer</option></select></div>
               <div class="booking-field booking-wide"><label for="booking-name">Jouw naam</label><input id="booking-name" name="name" type="text" autocomplete="name" maxlength="80" required></div>
             </div>
-            <p class="booking-privacy" id="booking-privacy">Je gegevens worden op deze pagina niet opgeslagen of verzonden. Pas als je hieronder WhatsApp opent, deel je de ingevulde ritgegevens met WhatsApp. Verstuur daar zelf je bericht om de aanvraag bij ons in te dienen. Vermeld geen medische gegevens.</p>
+            <p class="booking-privacy" id="booking-privacy">Je gegevens blijven in deze pagina totdat je WhatsApp opent. Verstuur daar zelf je aanvraag. Vermeld geen medische gegevens. <a href="privacy.html">Over je privacy</a>.</p>
             <p id="booking-error" class="booking-error" role="alert" hidden></p>
-            <button class="button booking-submit" type="submit">Controleer je ritaanvraag</button>
+            <button class="button booking-submit" type="submit">Controleer mijn ritaanvraag</button>
           </fieldset>
         </form>
         <noscript><p>Voor het formulier is JavaScript nodig. <a class="text-link" href="https://wa.me/31687511403" target="_blank" rel="noopener noreferrer">Vraag je rit aan via WhatsApp</a> of bel <a href="tel:+31687511403">+31 6 87511403</a>.</p></noscript>
@@ -113,96 +27,13 @@
           <p>Je aanvraag is nog niet verstuurd. Open WhatsApp en verstuur daar je bericht. Wij bevestigen daarna de prijs en beschikbaarheid.</p>
           <div class="booking-review-actions"><a id="booking-send" class="button" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp met je ritaanvraag (opent een nieuw tabblad)">Open WhatsApp met je aanvraag</a><button type="button" id="booking-edit" class="booking-edit">Gegevens aanpassen</button></div>
         </section>
-      </div>
-    </div>
-  </section>
-  <section class="container introduction" aria-labelledby="intro-title">
-    <p class="eyebrow">WELKOM BIJ ROERMONDSETAXI.NL</p>
-    <h2 class="intro-statement" id="intro-title">Jouw betrouwbare vervoer <br>in Roermond <em>en omstreken.</em></h2>
-    <p class="intro-body">Of je nu snel naar het station moet, een zorgeloze rit naar het vliegveld zoekt of representatief zakelijk vervoer nodig hebt: wij brengen je overal naartoe.</p>
-    <div class="assurances"><span>24/7 beschikbaar</span><span>Comfortabel en veilig</span><span>Persoonlijk vervoer</span></div>
-  </section>
-  <section class="services container section" id="vervoer" aria-labelledby="services-title">
-    <div class="section-heading">
-      <div><p class="eyebrow">ONZE DIENSTEN</p><h2 id="services-title">Voor elke rit<br>het juiste <em>vervoer.</em></h2></div>
-      <p>In Roermond en omstreken.<br>En verder, wanneer jij dat wilt.</p>
-    </div>
-    <div class="service-layout">
-      <div class="service-options" role="group" aria-label="Kies jouw vervoer">
-        <button class="service-option" type="button" data-service="region" aria-pressed="true"><span class="service-number">01</span><span><strong>Regulier taxivervoer</strong><small>Snel en veilig van A naar B in de regio.</small></span><span class="selection-mark" aria-hidden="true"></span></button>
-        <button class="service-option" type="button" data-service="airport" aria-pressed="false"><span class="service-number">02</span><span><strong>Luchthavenvervoer</strong><small>Begin je vakantie of zakenreis ontspannen.</small></span><span class="selection-mark" aria-hidden="true"></span></button>
-        <button class="service-option" type="button" data-service="business" aria-pressed="false"><span class="service-number">03</span><span><strong>Zakelijk vervoer</strong><small>Representatief en comfortabel onderweg.</small></span><span class="selection-mark" aria-hidden="true"></span></button>
-        <button class="service-option" type="button" data-service="care" aria-pressed="false"><span class="service-number">04</span><span><strong>Zorgvervoer</strong><small>Geduldig en veilig naar jouw zorgafspraak.</small></span><span class="selection-mark" aria-hidden="true"></span></button>
-      </div>
-      <article class="service-detail" aria-labelledby="service-title">
-        <div class="service-image"><img src="taxi-hero.webp" width="1536" height="1024" alt="Illustratief sfeerbeeld van een taxi met Nederlandse blauwe kentekenplaat" loading="lazy"><span class="image-caption">ROERMONDSE TAXI / PERSOONLIJK VERVOER</span></div>
-        <div class="service-copy" aria-live="polite">
-          <p class="eyebrow" id="service-kicker">DICHTBIJ. GOED GEREGELD.</p>
-          <h3 id="service-title">Regulier taxivervoer.</h3>
-          <p id="service-description">Snel en veilig van A naar B binnen Roermond en alle omliggende dorpen en steden.</p>
-          <a class="text-link" id="service-cta" href="#ritplanner" aria-label="Vraag je rit aan op deze website">Vraag je rit aan</a>
-        </div>
-      </article>
-    </div>
-    <div class="service-overview" aria-label="Onze vier vervoersdiensten">
-      <p><strong>Regulier taxivervoer.</strong> Snel en veilig van A naar B binnen Roermond en alle omliggende dorpen en steden.</p>
-      <p><strong>Luchthavenvervoer (Airport Service).</strong> Begin je vakantie of zakenreis ontspannen. Wij brengen je stipt op tijd naar onder andere Eindhoven Airport, Maastricht Aachen Airport, Düsseldorf, Weeze, Schiphol en Brussel.</p>
-      <p><strong>Zakelijk vervoer.</strong> Representatief en comfortabel vervoer voor jou en je zakelijke relaties, zodat je onderweg rustig kunt doorwerken.</p>
-      <p><strong>Zorgvervoer.</strong> Betrouwbaar, geduldig en veilig vervoer van en naar het ziekenhuis, de huisarts of andere zorginstellingen.</p>
-    </div>
-  </section>
-  <section class="care section" id="werkwijze" aria-labelledby="booking-title">
-    <div class="container care-grid">
-      <div class="care-heading">
-        <p class="eyebrow">EENVOUDIG JE RIT AANVRAGEN</p>
-        <h2 id="booking-title">Van aanvraag<br>naar <em>vertrek.</em></h2>
-        <p>Vul je rit in op deze website en verstuur de aanvraag via WhatsApp. Wij nemen persoonlijk contact met je op over de prijs en beschikbaarheid.</p>
-        <a class="button button-outline" href="#ritplanner" aria-label="Vraag je rit aan op deze website">Vraag je rit aan</a>
-      </div>
-      <div class="timeline">
-        <article><span>01</span><div><h3>Vul je rit in.</h3><p>Geef je ophaaladres, bestemming, datum, tijd en het aantal personen door.</p></div></article>
-        <article><span>02</span><div><h3>Verstuur je aanvraag.</h3><p>Controleer je ritgegevens en verstuur het klaargezette bericht via WhatsApp.</p></div></article>
-        <article><span>03</span><div><h3>Stap ontspannen in.</h3><p>Na onze bevestiging van prijs en beschikbaarheid staat je rit vast en spreken we het ophaalmoment af.</p></div></article>
-      </div>
-    </div>
-  </section>
-  <section class="container benefits section" aria-labelledby="benefits-title">
-    <div class="section-heading"><div><p class="eyebrow">WAAROM ROERMONDSETAXI.NL?</p><h2 id="benefits-title">Vertrouwd op weg.<br><em>Dag en nacht.</em></h2></div></div>
-    <div class="benefits-grid">
-      <article><span>01</span><h3>24/7 beschikbaar.</h3><p>Dag en nacht bereikbaar, ook in het weekend en op feestdagen.</p></article>
-      <article><span>02</span><h3>Altijd op tijd.</h3><p>Wij houden rekening met verkeersdrukte en vluchttijden.</p></article>
-      <article><span>03</span><h3>Klantvriendelijke chauffeurs.</h3><p>Ervaren chauffeurs met uitstekende stratenkennis in Limburg.</p></article>
-      <article><span>04</span><h3>Snel geregeld.</h3><p>Je ritgegevens in één overzicht, met persoonlijke bevestiging via WhatsApp.</p></article>
-    </div>
-  </section>
-  <section class="container faq-section section" id="vragen" aria-labelledby="faq-title">
-    <div><p class="eyebrow">GOED OM TE WETEN</p><h2 id="faq-title">Voor je<br><em>vertrekt.</em></h2><p class="faq-intro">Een paar antwoorden vooraf.<br>Zo begint je reis met een duidelijk plan.</p></div>
-    <div class="faqs">
-      <details><summary>Hoe reserveer ik een rit?<span aria-hidden="true">+</span></summary><p>Vul het aanvraagformulier op deze website in. Controleer je gegevens, open WhatsApp en verstuur daar je bericht. Je rit is pas gereserveerd na onze persoonlijke bevestiging van de prijs en beschikbaarheid.</p></details>
-      <details><summary>Wat kost mijn rit?<span aria-hidden="true">+</span></summary><p>Vraag je rit aan met je vertrekpunt en bestemming. Wij bevestigen de ritprijs persoonlijk voordat je reservering vaststaat. Op deze website vindt geen betaling plaats.</p></details>
-      <details><summary>Welke luchthavens zijn mogelijk?<span aria-hidden="true">+</span></summary><p>Wij verzorgen vervoer naar onder andere Eindhoven Airport, Maastricht Aachen Airport, Düsseldorf, Weeze, Schiphol en Brussel.</p></details>
-      <details><summary>Zijn jullie ook 's nachts beschikbaar?<span aria-hidden="true">+</span></summary><p>Ja. Roermondsetaxi.nl staat 24 uur per dag, 7 dagen per week voor je klaar, ook in het weekend en op feestdagen.</p></details>
-      <details><summary>Kan ik zorgvervoer aanvragen?<span aria-hidden="true">+</span></summary><p>Ja. Wij verzorgen betrouwbaar, geduldig en veilig vervoer van en naar het ziekenhuis, de huisarts of andere zorginstellingen. Stem eventuele bijzondere vervoersbehoeften vooraf af.</p></details>
-    </div>
-  </section>
-  <section class="closing">
-    <img src="assets/city.webp" width="1536" height="1024" alt="" loading="lazy"><div class="closing-scrim"></div>
-    <div class="container closing-content">
-      <p class="eyebrow">DIRECT EEN TAXI NODIG OF ALVAST EEN RIT INPLANNEN?</p>
-      <h2>Jouw rit begint<br>met een <em>goed gevoel.</em></h2>
-      <a class="button" href="#ritplanner" aria-label="Vraag je rit aan op deze website">Vraag je rit aan</a>
-      <p class="external-caption">Vul je ritgegevens in en verstuur je aanvraag via WhatsApp.</p>
-    </div>
-  </section>
-</main>
-<footer class="container footer">
-  <div class="footer-main">
-    <a class="brand" href="#main" aria-label="Roermondse Taxi, naar boven">Roermondse<span>Taxi.</span></a>
-    <p>Jouw betrouwbare vervoer<br>in Roermond en omstreken.</p>
-    <span>Ontwerp &amp; ontwikkeling door <a href="https://mccai.nl/"><strong>MCC</strong></a></span>
-  </div>
-  <div class="footer-bottom"><span>© 2026 Roermondse Taxi · Websitevoorstel</span><span>Illustratieve AI-sfeerbeelden · Ritaanvragen via WhatsApp</span></div>
-</footer>
-<a class="whatsapp-contact" href="https://wa.me/31687511403" target="_blank" rel="noopener noreferrer" aria-label="Stuur een WhatsApp-bericht naar +31 6 87511403 (opent een nieuw tabblad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 11.6a8.6 8.6 0 0 1-12.8 7.5L3 20.5l1.4-4.6a8.6 8.6 0 1 1 16.1-4.3Z"/><path d="M8.2 7.4c-.5.2-.8.8-.7 1.5.3 2.8 2.6 5.3 5.3 6 .8.2 1.7-.1 2.1-.7l.5-.8-2.2-1.1-.8 1c-1.4-.5-2.6-1.6-3.1-3l.8-.7-1-2.3Z"/></svg><span>WhatsApp</span></a>
-</body>
-</html>
+      </div><p class="booking-footnote">Een aanvraag is nog geen bevestigde reservering. Je betaalt hier niets.</p></section></div></section>
+<section class="trust-bar" aria-label="Onze dienstverlening"><div class="container"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><span><strong>24/7 bereikbaar</strong><small>Ook ’s nachts en in het weekend</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></svg><span><strong>Roermond & omstreken</strong><small>Dichtbij en verder onderweg</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 10 2-5h12l2 5M3 10h18v8H3zM6 18v2m12-2v2M6 14h2m8 0h2"/></svg><span><strong>Vier soorten vervoer</strong><small>Voor je dagelijkse en bijzondere rit</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span><strong>Duidelijk vooraf</strong><small>Prijs en rit persoonlijk afgestemd</small></span></div></div></section>
+<section class="section container" id="diensten"><div class="section-heading"><div><p class="eyebrow">ONZE DIENSTEN</p><h2>Elke rit een reden.<br><em>Altijd persoonlijk.</em></h2></div><p>Je werkdag, je vakantie of een belangrijke afspraak. Kies het vervoer dat bij je plannen past.</p></div><div class="service-grid"><article class="service-card"><div class="card-top"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 10 2-5h12l2 5M3 10h18v8H3zM6 18v2m12-2v2M6 14h2m8 0h2"/></svg></span><span class="card-index">01</span></div><p class="card-kicker">Dichtbij. En verder.</p><h3><a href="regulier-taxivervoer.html">Regulier taxivervoer</a></h3><p>Naar het station, een afspraak of een avond uit. Persoonlijk vervoer in Roermond en omstreken.</p><a class="text-link" href="regulier-taxivervoer.html">Meer over regulier taxivervoer</a></article><article class="service-card"><div class="card-top"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM11 13l5-5"/></svg></span><span class="card-index">02</span></div><p class="card-kicker">Je reis begint thuis.</p><h3><a href="luchthavenvervoer.html">Luchthavenvervoer</a></h3><p>Ontspannen naar de luchthaven. Van je voordeur naar de vertrekhal, op een afgesproken tijd.</p><a class="text-link" href="luchthavenvervoer.html">Meer over luchthavenvervoer</a></article><article class="service-card"><div class="card-top"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8 7V3h8v4M3 12c5 3 13 3 18 0M10 14h4"/></svg></span><span class="card-index">03</span></div><p class="card-kicker">Ruimte voor je werkdag.</p><h3><a href="zakelijk-vervoer.html">Zakelijk vervoer</a></h3><p>Representatief vervoer voor jou, je collega’s en je zakelijke relaties. Rustig onderweg naar je volgende afspraak.</p><a class="text-link" href="zakelijk-vervoer.html">Meer over zakelijk vervoer</a></article><article class="service-card"><div class="card-top"><span class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 5c-3-3-6-1-8 1-2-2-5-4-8-1-4 4 2 10 8 15 6-5 12-11 8-15Z"/></svg></span><span class="card-index">04</span></div><p class="card-kicker">Met aandacht onderweg.</p><h3><a href="zorgvervoer.html">Zorgvervoer</a></h3><p>Geduldig en veilig vervoer naar het ziekenhuis, de huisarts of een andere zorgafspraak.</p><a class="text-link" href="zorgvervoer.html">Meer over zorgvervoer</a></article></div></section>
+<section class="local-section section"><div class="container local-grid"><div class="local-visual"><img src="assets/city.webp" width="1536" height="1024" alt="Illustratief Nederlands stadsbeeld bij avond" loading="lazy"><div class="local-plaque"><span class="eyebrow">DICHTBIJ. VERTROUWD.</span><strong>Roermond<br><em>&amp; omstreken.</em></strong></div><span class="image-disclosure">Illustratief sfeerbeeld</span></div><div class="local-copy"><p class="eyebrow">JOUW TAXI IN DE REGIO</p><h2>De stad in.<br>De regio door.<br><em>De wereld tegemoet.</em></h2><p>Even naar het station, een dagje uit of op bezoek bij familie. Geef je vertrekpunt en bestemming door; wij stemmen de rit met je af.</p><div class="local-destinations"><a href="taxi-boeken.html?destination=Station%20Roermond">Station Roermond</a><a href="taxi-boeken.html?destination=Centrum%20Roermond">Centrum &amp; binnenstad</a><a href="taxi-boeken.html?destination=Designer%20Outlet%20Roermond">Designer Outlet</a></div><a class="text-link" href="werkgebied.html">Meer over vervoer in de regio</a></div></div></section>
+<section class="section container"><div class="section-heading"><div><p class="eyebrow">LUCHTHAVENVERVOER</p><h2>Van je voordeur<br><em>naar de vertrekhal.</em></h2></div><p>Vroeg vertrekken of laat thuiskomen? Bespreek je heen- en terugreis met ons. Dit zijn de luchthavens uit ons aanbod.</p></div><div class="airport-grid"><a href="taxi-boeken.html?airport=Eindhoven Airport" class="airport-link"><span class="airport-code">EIN</span><span>Eindhoven Airport<small>Vraag je luchthavenrit aan</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM11 13l5-5"/></svg></a><a href="taxi-boeken.html?airport=Maastricht Aachen Airport" class="airport-link"><span class="airport-code">MST</span><span>Maastricht Aachen Airport<small>Vraag je luchthavenrit aan</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM11 13l5-5"/></svg></a><a href="taxi-boeken.html?airport=Düsseldorf Airport" class="airport-link"><span class="airport-code">DUS</span><span>Düsseldorf Airport<small>Vraag je luchthavenrit aan</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM11 13l5-5"/></svg></a><a href="taxi-boeken.html?airport=Airport Weeze" class="airport-link"><span class="airport-code">NRN</span><span>Airport Weeze<small>Vraag je luchthavenrit aan</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM11 13l5-5"/></svg></a><a href="taxi-boeken.html?airport=Schiphol" class="airport-link"><span class="airport-code">AMS</span><span>Schiphol<small>Vraag je luchthavenrit aan</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM11 13l5-5"/></svg></a><a href="taxi-boeken.html?airport=Brussels Airport" class="airport-link"><span class="airport-code">BRU</span><span>Brussels Airport<small>Vraag je luchthavenrit aan</small></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7ZM11 13l5-5"/></svg></a></div><div class="section-note"><span>Je luchthavenrit begint met duidelijke afspraken over tijd, bagage en prijs.</span><a class="text-link" href="luchthavenvervoer.html">Alles over luchthavenvervoer</a></div></section>
+<section class="process-section section" id="werkwijze"><div class="container"><div class="section-heading"><div><p class="eyebrow">ZO WERKT HET</p><h2>Van jouw plannen<br><em>naar een afgesproken rit.</em></h2></div><a class="button button-outline" href="taxi-boeken.html">Plan je rit</a></div><div class="steps"><article><span class="step-number">01</span><h3>Vertel ons je plannen.</h3><p>Vul je route, ophaalmoment en aantal personen in. Of bel om je rit te bespreken.</p></article><article><span class="step-number">02</span><h3>Stem je rit met ons af.</h3><p>Verstuur je aanvraag via WhatsApp. Wij bevestigen de prijs en beschikbaarheid persoonlijk.</p></article><article><span class="step-number">03</span><h3>Vertrek met een goed gevoel.</h3><p>Na onze bevestiging staat je reservering vast en spreken we het ophaalmoment af.</p></article></div></div></section>
+<section class="section container story-grid"><div><p class="eyebrow">WAAROM ROERMONDSE TAXI</p><h2>Geen omwegen.<br><em>Wel persoonlijke aandacht.</em></h2><p>Of je nu alleen reist, voor je werk onderweg bent of naar een zorgafspraak gaat: een goede rit begint met iemand die met je meedenkt.</p><a class="text-link" href="over-ons.html">Maak kennis met Roermondse Taxi</a></div><div class="reasons"><article><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg></span><div><h3>Dag en nacht bereikbaar</h3><p>Ook voor vroege vluchten en late afspraken kun je contact opnemen.</p></div></article><article><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 10 2-5h12l2 5M3 10h18v8H3zM6 18v2m12-2v2M6 14h2m8 0h2"/></svg></span><div><h3>Comfortabel onderweg</h3><p>Persoonlijk vervoer, afgestemd op je bestemming en reisplannen.</p></div></article><article><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></span><div><h3>Je weet waar je aan toe bent</h3><p>We bevestigen de ritprijs en beschikbaarheid voordat je reservering vaststaat.</p></div></article></div></section>
+<section class="faq-section section"><div class="container faq-grid"><div><p class="eyebrow">GOED OM TE WETEN</p><h2>Voor je<br><em>instapt.</em></h2><p>Antwoorden op de vragen die je vooraf wilt stellen.</p><a class="text-link" href="veelgestelde-vragen.html">Alle veelgestelde vragen</a></div><div class="faqs"><details><summary>Hoe vraag ik een taxi aan?<span aria-hidden="true">+</span></summary><p>Vul je vertrekpunt, bestemming, datum, tijd en naam in. Controleer het overzicht en open WhatsApp. Verstuur daar zelf het bericht. Wij bevestigen vervolgens persoonlijk de prijs en beschikbaarheid.</p></details><details><summary>Wanneer staat mijn reservering vast?<span aria-hidden="true">+</span></summary><p>Je reservering staat pas vast nadat wij de ritprijs, beschikbaarheid en het ophaalmoment persoonlijk hebben bevestigd. Het invullen van het formulier alleen is nog geen reservering.</p></details><details><summary>Wat kost mijn taxirit?<span aria-hidden="true">+</span></summary><p>De prijs wordt persoonlijk afgestemd op je rit. Geef je volledige route, ophaalmoment en aantal personen door. Je ontvangt de ritprijs voordat de reservering wordt bevestigd.</p></details><details><summary>Rijden jullie ook ’s nachts?<span aria-hidden="true">+</span></summary><p>Ja, we zijn 24 uur per dag, 7 dagen per week bereikbaar, ook in het weekend en op feestdagen. Bel voor een rit op korte termijn; beschikbaarheid stemmen we persoonlijk af.</p></details><details><summary>Naar welke luchthavens rijden jullie?<span aria-hidden="true">+</span></summary><p>Je kunt vervoer aanvragen naar Eindhoven Airport, Maastricht Aachen Airport, Düsseldorf, Weeze, Schiphol en Brussel. Geef je luchthaven, vertrekdatum en gewenste ophaaltijd door.</p></details></div></div></section></main><section class="closing"><div class="container closing-inner"><div><p class="eyebrow">JOUW RIT. PERSOONLIJK GEREGELD.</p><h2>Waar je ook heen gaat.<br><em>We denken met je mee.</em></h2></div><div class="closing-actions"><a class="button" href="taxi-boeken.html">Vraag je rit aan</a><a class="phone-link" href="tel:+31687511403"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 4 5-2 2c1 3 3 5 6 6l2-2 5 4c-1 6-8 3-13-2S0 4 6 3Z"/></svg>+31 6 87511403</a></div></div></section>
+<footer class="footer"><div class="container footer-grid"><div><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">R<span>.</span></span><span>Roermondse<strong>Taxi<span>.</span></strong></span></a><p>Persoonlijk taxivervoer in Roermond en omstreken. Voor je dagelijkse rit, luchthaven, zakelijke afspraak of zorgafspraak.</p><a class="footer-contact" href="tel:+31687511403">+31 6 87511403</a><a href="https://wa.me/31687511403" target="_blank" rel="noopener noreferrer">Stuur een WhatsApp-bericht <span class="sr-only">(nieuw tabblad)</span></a></div><div><h2>Jouw vervoer</h2><a href="regulier-taxivervoer.html" class="">Regulier taxivervoer</a><a href="luchthavenvervoer.html" class="">Luchthavenvervoer</a><a href="zakelijk-vervoer.html" class="">Zakelijk vervoer</a><a href="zorgvervoer.html" class="">Zorgvervoer</a></div><div><h2>Boeken &amp; informatie</h2><a href="taxi-boeken.html" class="">Rit aanvragen</a><a href="tarieven.html" class="">Tarieven</a><a href="veelgestelde-vragen.html" class="">Veelgestelde vragen</a><a href="contact.html" class="">Contact</a></div><div><h2>Roermondse Taxi</h2><a href="over-ons.html" class="">Over ons</a><a href="werkgebied.html" class="">Roermond & omstreken</a><a href="privacy.html" class="">Privacy</a><a href="concept.html" class="">Over dit concept</a><p class="footer-hours">24 uur per dag<br>7 dagen per week</p></div></div><div class="container footer-bottom"><span>© 2026 Roermondse Taxi · Concept ter beoordeling</span><span>Illustratieve AI-sfeerbeelden · Ontwerp door <a href="https://mccai.nl/">MCC</a></span></div></footer>
+<a class="whatsapp-contact" href="https://wa.me/31687511403" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp met Roermondse Taxi (nieuw tabblad)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 11.6a8.6 8.6 0 0 1-12.8 7.5L3 20.5l1.4-4.6a8.6 8.6 0 1 1 16.1-4.3Z"/><path d="M8 7c-3 3 3 10 7 8l1-2-3-1-1 1-2-2 1-1-1-3Z"/></svg><span>WhatsApp</span></a></body></html>

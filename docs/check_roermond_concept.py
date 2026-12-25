@@ -1,0 +1,49 @@
+"""Check the preview's page, asset, anchor and disclosure integrity using stdlib."""
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+from collections import Counter
+
+root = Path(__file__).resolve().parents[1] / 'concepts/taxi-concept'
+
+class Page(HTMLParser):
+    def __init__(self, path):
+        super().__init__(convert_charrefs=True)
+        self.path, self.ids, self.refs, self.h1, self.labels, self.controls = path, [], [], 0, [], []
+        self.robots = None
+        self.feed(path.read_text())
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if a.get('id'): self.ids.append(a['id'])
+        if tag == 'h1': self.h1 += 1
+        if tag == 'label': self.labels.append(a.get('for'))
+        if tag in ('input','select'): self.controls.append(a.get('id'))
+        if tag == 'meta' and a.get('name') == 'robots': self.robots = a.get('content')
+        if tag == 'img':
+            assert 'alt' in a and a.get('width') and a.get('height'), (self.path, 'image dimensions/alt')
+        if tag == 'a' and a.get('target') == '_blank':
+            assert {'noopener','noreferrer'} <= set(a.get('rel','').split()), (self.path,'unsafe new tab')
+        for key in ('href','src'):
+            if a.get(key): self.refs.append(a[key])
+
+pages = {p.name: Page(p) for p in root.glob('*.html') if p.name != 'review.html'}
+for name,p in pages.items():
+    assert p.h1 == 1, (name, p.h1)
+    assert not [i for i,n in Counter(p.ids).items() if n > 1], (name,'duplicate ids')
+    assert p.robots == 'noindex,nofollow', (name,'preview indexing')
+    assert set(p.controls) <= set(p.labels), (name,'missing form labels')
+    for ref in p.refs:
+        u = urlsplit(ref)
+        if u.scheme or u.netloc: continue
+        target = (root / unquote(u.path)) if u.path else p.path
+        if target.is_dir(): target = target / 'index.html'
+        assert target.is_file(), (name,ref,'missing file')
+        if u.fragment and target.name in pages:
+            assert unquote(u.fragment) in pages[target.name].ids, (name,ref,'missing anchor')
+    text = p.path.read_text()
+    assert 'goedkopetaxi24.nl' not in text
+    assert 'Illustratieve AI-sfeerbeelden' in text
+assert len(pages) == 14, len(pages)
+for f in ('index.html','taxi-boeken.html'):
+    assert 'id="booking-fields" disabled' in pages[f].path.read_text()
+print(f'PASS: {len(pages)} pages; internal destinations, assets, anchors, H1s, labels, unique IDs, preview indexing and disclosures.')
