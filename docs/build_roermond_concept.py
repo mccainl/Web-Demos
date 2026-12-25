@@ -5,7 +5,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'concepts/taxi-concept'
-VERSION = '20261225'
+VERSION = '2026122502'
 PHONE = '+31 6 87511403'
 ICON_PATHS = {
     'car': '<path d="m4 10 2-5h12l2 5M3 10h18v8H3zM6 18v2m12-2v2M6 14h2m8 0h2"/>',
@@ -122,6 +122,6 @@ page('privacy.html','Privacy van dit concept','Hoe dit concept met ingevulde rit
 page('concept.html','Voorgestelde opbouw','De voorgestelde pagina’s en benodigde inhoud voor de nieuwe Roermondse Taxi website.',intro('Concept ter beoordeling','Een complete website.<br><em>Een duidelijke richting.</em>','Dit werkende ontwerp gebruikt Brabotax als referentie voor de opbouw, de zichtbaarheid van het aanvragen van een rit en de diepgang van de pagina’s. De uitstraling en teksten zijn voor Roermondse Taxi uitgewerkt.')+'<section class="section container article-content reading"><section><h2>Wat kun je beoordelen?</h2><p>Bekijk de homepage, dienstenpagina’s, luchthavenbestemmingen, tarievenuitleg, het werkgebied, contact en de ritaanvraag. Controleer ook de mobiele weergave. Alle pagina’s zijn bereikbaar via de navigatie en voettekst.</p></section><section><h2>Wat hebben we nog van je nodig?</h2><ul><li>Je definitieve logo, kleuren en eigen bedrijfs- en voertuigfoto’s.</li><li>Je bedrijfsverhaal en de juiste juridische bedrijfsgegevens.</li><li>Een bevestiging van diensten, werkgebied, openingstijden en voertuigcapaciteit.</li><li>Je tarieven, betaalafspraken en boekings- en annuleringsvoorwaarden.</li><li>Een zakelijk e-mailadres en eventuele echte reviewlinks.</li><li>Je voorkeuren voor de pagina’s en aanpassingen aan dit ontwerp.</li></ul></section><section><h2>Wat werkt al?</h2><p>Navigatie, dienstpagina’s, luchthavenkeuze, veelgestelde vragen en de ritaanvraag met overzicht. De WhatsApp- en telefoonlinks gebruiken het eerder aangeleverde bedrijfsnummer. Het openen van WhatsApp verstuurt nog geen bericht; dat doet de bezoeker zelf.</p></section><section><h2>Wat is nog geen onderdeel?</h2><p>Er is geen automatische ritprijs, online betaling, factuur, chauffeursapp, live tracking of directe boekingsbevestiging. De bestaande persoonlijke aanvraagroute blijft het uitgangspunt. De gebruikte sfeerbeelden zijn illustratief en tonen niet het eigen wagenpark of een geverifieerde locatie in Roermond.</p></section><section><h2>Volgende stap</h2><p>Geef feedback op deze eerste website en de voorgestelde pagina’s. Na het afstemmen van de richting en de teksten werken we de eerste website af. Daarna passen we de gekozen richting toe op de andere websites.</p></section><a class="button" href="./">Terug naar het concept</a></section>')
 
 # Keep the existing review surface, but point it at this revision.
-review = (OUT/'review.html').read_text().replace('review=12','review='+VERSION)
+review = (OUT/'review.html').read_text().replace('review=20261225','review='+VERSION)
 (OUT/'review.html').write_text(review)
 print(f'Built {len(list(OUT.glob("*.html")))} static review pages.')
