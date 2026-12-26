@@ -1,35 +1,38 @@
 {
   "date": "2026-12-26",
   "timezone": "Europe/Amsterdam",
-  "sourceCommit": "133c42ef507824777ceed5e8559ec77c76743521",
-  "assetRevision": "2026122605",
+  "sourceCommit": "cbbcbbbcf2e35cca993c9dd9c59ad46932ad044e",
+  "assetRevision": "2026122606",
   "handoverComplete": true,
   "qualityWorkflow": {
-    "id": 51977082920,
+    "id": 51980891917,
     "conclusion": "success"
   },
   "pagesWorkflow": {
-    "id": 51977083024,
+    "id": 51980891863,
     "conclusion": "success"
   },
   "browserChecks": {
-    "previewPages": 113,
+    "scope": "Focused arrow/emoji and typographic-link regression; earlier full-page review remains in dated quality record",
     "viewportSettings": [
+      320,
       390,
       1280
     ],
     "effectiveContentWidths": [
+      289,
       359,
       1249
     ],
-    "layoutChecks": 226,
+    "layoutChecks": 24,
     "reportedIssues": 0
   },
   "liveChecks": {
     "htmlAndRecoveryPages": 112,
     "cssAndJavaScriptFiles": 32,
     "totalByteComparisons": 144,
-    "errors": 0
+    "errors": 0,
+    "prohibitedGlyphs": 0
   },
   "limitations": [
     "Owner/client visual approval remains their decision",
@@ -42,64 +45,64 @@
       "slug": "roermondsetaxi",
       "domain": "roermondsetaxi.nl",
       "projectId": "prj_SENV58rEokHgi0XwG0lkb6f15YK8",
-      "deploymentId": "dpl_C1M985vXRCSVxJfjAFQHStw9P5Ad",
-      "rollbackDeploymentId": "dpl_Gvb6h3BrHYv5CacAyDgaBYeQkW6m",
+      "deploymentId": "dpl_CC2UbY9Zhu95KTZaqABjJwv9uZe5",
+      "rollbackDeploymentId": "dpl_C1M985vXRCSVxJfjAFQHStw9P5Ad",
       "state": "READY"
     },
     {
       "slug": "taxihelden",
       "domain": "taxihelden.nl",
       "projectId": "prj_aRiPIk0B5dAhrLXxzzxkzxCcdS1h",
-      "deploymentId": "dpl_6BH1Yk68LBZx2TaV73ed1XiHVquj",
-      "rollbackDeploymentId": "dpl_2BDUHM9XB94tHp5GEhiDd2LzGcZD",
+      "deploymentId": "dpl_3a99WCqgEN3hdHXJCLN4HKg8s18L",
+      "rollbackDeploymentId": "dpl_6BH1Yk68LBZx2TaV73ed1XiHVquj",
       "state": "READY"
     },
     {
       "slug": "taxisevenum",
       "domain": "taxisevenum.nl",
       "projectId": "prj_ZJsFXm4GiJgbeAjvb6wzSI8q75LO",
-      "deploymentId": "dpl_5TggwZYn8CExsPZVuSabZDJQWPAA",
-      "rollbackDeploymentId": "dpl_HthoR3HbcLowk4NbBwYDvEdyuJeC",
+      "deploymentId": "dpl_6Ht4BRDgvPdqd8VBXRf82Lp9Q8cc",
+      "rollbackDeploymentId": "dpl_5TggwZYn8CExsPZVuSabZDJQWPAA",
       "state": "READY"
     },
     {
       "slug": "taxiarcen24",
       "domain": "taxiarcen24.nl",
       "projectId": "prj_gDzQBYb2HX8ymJg8yHtftwEMkmsq",
-      "deploymentId": "dpl_BUuqSN1XHHqbyafQcQy1i8F5BGLR",
-      "rollbackDeploymentId": "dpl_734mnBLeFALJXLJv84hVoU2ivB3K",
+      "deploymentId": "dpl_DD8myj3rNiV1s6U8DoXd9yG2MMVa",
+      "rollbackDeploymentId": "dpl_BUuqSN1XHHqbyafQcQy1i8F5BGLR",
       "state": "READY"
     },
     {
       "slug": "venraysetaxi",
       "domain": "venraysetaxi.nl",
       "projectId": "prj_Wm2pHQJJIJaPzhPLsB7KqIYXzrBq",
-      "deploymentId": "dpl_hC66MJov842Xatj7zdQbFHESA4Yc",
-      "rollbackDeploymentId": "dpl_GXQ8YmjBFBjPZr5SSQHucSUPBf8X",
+      "deploymentId": "dpl_4Vhd3Co887Y9AH7fAZPAW5fZ6z57",
+      "rollbackDeploymentId": "dpl_hC66MJov842Xatj7zdQbFHESA4Yc",
       "state": "READY"
     },
     {
       "slug": "venlosetaxi",
       "domain": "venlosetaxi.nl",
       "projectId": "prj_3R4Ik1JziWoLL4OJQX05fxmKGkek",
-      "deploymentId": "dpl_J4FdXqhntuCvmJov82GzhyTk3SFt",
-      "rollbackDeploymentId": "dpl_DfBqLrE2LuVCcWySmZ6AeyGZKcz8",
+      "deploymentId": "dpl_354zsypZKkgw4cg38EuxDwcHxSa4",
+      "rollbackDeploymentId": "dpl_J4FdXqhntuCvmJov82GzhyTk3SFt",
       "state": "READY"
     },
     {
       "slug": "groepsvervoer24",
       "domain": "groepsvervoer24.nl",
       "projectId": "prj_tBSlf1RwABpBgCWNhT9LAKJ6a6pb",
-      "deploymentId": "dpl_3abG8tJupHHfKC7hFAwsFpBf874Q",
-      "rollbackDeploymentId": "dpl_C5hANJycACDmGe7VGqKCbahDEDqK",
+      "deploymentId": "dpl_5PmkZR1RPJvnyv7LHHtDjFYxvAL1",
+      "rollbackDeploymentId": "dpl_3abG8tJupHHfKC7hFAwsFpBf874Q",
       "state": "READY"
     },
     {
       "slug": "uitgaansbusje",
       "domain": "uitgaansbusje.nl",
       "projectId": "prj_QoD0AJC68qlngDCA2Vwdw21QTdx9",
-      "deploymentId": "dpl_G3KLHcytEMU1amaVwZkT73kMpZ6N",
-      "rollbackDeploymentId": "dpl_8UQ5bamLATCzgoEcmQoTZQD9Mwdg",
+      "deploymentId": "dpl_2tPqYwrGjhCZB6Uc2jh8fm19JCyF",
+      "rollbackDeploymentId": "dpl_G3KLHcytEMU1amaVwZkT73kMpZ6N",
       "state": "READY"
     }
   ]

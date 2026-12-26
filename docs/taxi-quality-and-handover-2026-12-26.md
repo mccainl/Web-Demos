@@ -1,5 +1,7 @@
 # Eight taxi sites — complete-page quality and handover
 
+Latest focused owner correction and live revision: [arrow-free UI release](taxi-arrow-free-release-2026-12-26.md), 2026122606. The complete-page evidence below remains historical; current deployment IDs are in taxi-current-release.json.
+
 Owner request: make the design consistently beautiful across the websites and fully finish the repository handover. This extends the earlier homepage correction to inner pages and recovery states; it does not invent customer content or establish owner visual approval.
 
 ## What changed
