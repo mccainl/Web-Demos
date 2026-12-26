@@ -12,6 +12,18 @@ The form now collects route/time/passengers, then name/service, then presents th
 
 Static checks passed for all fourteen pages; both JavaScript files pass node --check. New synthetic two-stage tests cover progression, review, edit, swap, passenger bounds, invalid/past data, expiry while editing and safe WhatsApp encoding. Existing production booking tests also pass. Production/Vercel/domain settings and the other seven sites remain outside this concept revision. Final browser/deployment verification follows below when observed.
 
+### 26 December observed release verification
+
+Published source: 1c4fa6c78dd684cdae168eddddf2d09478af9ce2. GitHub Pages run 51956872885 completed successfully. Review URL: https://mccainl.github.io/Web-Demos/taxi-concept/?v=2026122602
+
+All fourteen pages returned HTTP 200 with noindex metadata and the new navigation. Initial revised layout checked at five frame settings: 320/360/390/768/1280 px, with actual content widths 305/345/375/753/1265 px due to the review frame scrollbar. Scroll width equalled content width in all five cases, with no failed loaded images observed. The final asset version was rechecked at 375 px with the shortened header action, no overflow and the correct city hero preload.
+
+Visually inspected the centred desktop hero against the reference, the photo-led service section, mobile opening panel and final desktop version. Tested route → details → review with synthetic data on desktop and at 375 px, then edited and swapped the addresses. Summary showed the correct route, date, service and count, and editing cleared the prepared WhatsApp URL. No WhatsApp navigation, message, booking or payment was submitted. Schiphol selection prefilled the destination and airport service before the second step. Desktop service dropdown opened with Enter and closed with Escape; mobile navigation opened, and Escape was exercised. FAQ expanded with Enter. The inspected site-source error filter returned no entries.
+
+Final polish shortens the header action to fit narrow phones and preloads the image actually used in the hero. All fonts, imagery and runtime code remain self-hosted. Physical iPhone/Safari, virtual keyboard and safe-area behavior and field Core Web Vitals remain unmeasured; these checks used Chrome and browser frames. Source includes reduced-motion, offscreen and hidden-tab motion guards.
+
+## 25 December implementation and verification (historical)
+
 25 December 2026. Owner requested implementing the reviewed plan and showing the updated concept.
 
 ## Scope and sources
