@@ -1,5 +1,7 @@
 # Roermondse Taxi production release — 26 December 2026
 
+Subsequent owner correction and latest live release: [photographic finish and linked MCCAI footer credit](taxi-visual-refinement-2026-12-26.md), revision 2026122604. The original source/deployment record below is retained as history; the new record identifies the current deployment and visual checks.
+
 Owner explicitly requested the new Brabotax-aligned design on the real domain, not only the MCC review address.
 
 Target verified through Vercel: team MCC / mcc-0c18 (team_20wPErU0KyKetRib6pI5Bkeb), project roermondsetaxi (prj_SENV58rEokHgi0XwG0lkb6f15YK8), production, roermondsetaxi.nl. Both apex and www are attached and verified. Apex resolves to the current recommended Vercel A records; Vercel reports misconfigured=false. www redirects to the apex with HTTP 308. No DNS, mail routing, registrar or account protection changes are needed.

@@ -1,5 +1,7 @@
 # Seven taxi concepts — 26 December 2026
 
+Latest visual revision: [owner-directed photographic finish and MCCAI credit](taxi-visual-refinement-2026-12-26.md), asset revision 2026122604. The owner rejected the earlier sparse white cards after the first technical-readiness review. The later record supersedes the visual/deployment version below; owner design approval remains separate.
+
 The earlier seven unrelated visual directions are superseded. Read [the current customer brief and agent handoff](taxi-client-handoff.md), also linked from root AGENTS.md and README.md.
 
 All seven now use the Brabotax-aligned structure of the reviewed Roermond design, with their own brands and proposed local/service content. Each includes 13 concept pages plus a 404, working navigation, a two-stage request form and review, optional later return, and explicit WhatsApp handoff. Groepsvervoer24 and Uitgaansbusje preserve 9+ requests. No payments, price engine, dispatch, automatic bookings or invoices are claimed.
