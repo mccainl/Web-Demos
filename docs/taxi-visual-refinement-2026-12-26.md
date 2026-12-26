@@ -42,4 +42,3 @@ All seven related concepts passed 28 further browser width checks at 320/390/768
 The extra shared finish stylesheet is 18,354 source bytes, approximately 4,616 gzip bytes locally. This is a source-size observation, not a Lighthouse/Core Web Vitals result. No new dependencies, image downloads, image generations, videos, trackers or model spend were added.
 
 Physical iPhone/Safari testing and real-world performance metrics remain unverified. The revision is deployed for the owner's visual review; technical checks do not substitute for the owner's design approval.
-
