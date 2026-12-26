@@ -28,3 +28,5 @@
 .identity-arcen .page-intro h1,.identity-arcen .page-intro .lead{margin-inline:auto}
 .identity-arcen .page-intro .breadcrumbs{justify-content:center}
 @media(max-width:760px){.identity-arcen .brand-hero{padding-top:25px}.identity-arcen .brand-hero-top{min-height:0;padding:20px 18px 45px}.identity-arcen .brand-hero-top>.brand-hero-visual{border-radius:120px 120px 0 0;min-height:0}.identity-arcen .brand-hero h1{font-size:45px}.identity-arcen .brand-hero-copy{padding-top:10px}.identity-arcen .brand-hero-actions{gap:14px}.identity-arcen .service-grid{grid-template-columns:1fr}.identity-arcen .service-grid .service-card,.identity-arcen .service-grid .service-card-copy{min-height:325px}.identity-arcen .service-grid .service-card-copy{padding:29px 25px}.identity-arcen .service-card h3{font-size:30px}.identity-arcen .brand-request-band{margin-top:0}.identity-arcen .page-intro h1{font-size:37px}}
+
+.identity-arcen .footer .brand-mark{color:var(--brand-accent)}

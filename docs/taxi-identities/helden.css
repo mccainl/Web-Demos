@@ -23,3 +23,5 @@
 .identity-helden .trust-grid h3{font-family:Inter,Arial,sans-serif;font-weight:600}
 .identity-helden .closing h2{font-size:50px}
 @media(max-width:760px){.identity-helden .brand-hero-top{grid-template-columns:1fr;gap:30px}.identity-helden .brand-hero h1{font-size:43px}.identity-helden .brand-hero-visual{min-height:300px;max-width:480px;width:calc(100% - 13px);margin-inline:auto;box-shadow:9px 10px 0 #e6decb}.identity-helden .brand-request-band{margin-top:34px;grid-template-columns:1fr}.identity-helden .service-grid .service-card{display:flex;min-height:295px}.identity-helden .service-grid .service-photo{position:absolute;inset:0;min-height:0;height:100%}.identity-helden .service-grid .service-card-copy{min-height:295px;padding:26px}.identity-helden .service-grid .service-card:after{background:linear-gradient(180deg,transparent,var(--brand-deep))}.identity-helden .service-card h3{font-size:29px}.identity-helden .closing h2{font-size:37px}}
+
+.identity-helden .footer .brand-mark{color:var(--brand-accent)}
