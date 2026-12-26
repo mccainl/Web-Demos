@@ -1,6 +1,6 @@
 # Eight taxi websites — customer brief and agent handoff
 
-Updated: 26 December 2026, Europe/Amsterdam. Current source asset revision: **2026122608**. Start with [the latest quality/handover record](taxi-quality-and-handover-2026-12-26.md) and [verified target catalogue](taxi-projects.json). This document supersedes older taxi **design-direction** notes. Release evidence is separate: source preparation is never proof of deployment.
+Updated: 27 December 2026, Europe/Amsterdam. Current source asset revision: **2026122701**. Start with [the latest quality/handover record](taxi-quality-and-handover-2026-12-26.md) and [verified target catalogue](taxi-projects.json). This document supersedes older taxi **design-direction** notes. Release evidence is separate: source preparation is never proof of deployment.
 
 ## Start here
 
@@ -56,7 +56,7 @@ Use original copy and approved/owned media. Do not copy Brabotax's logo, photos,
 
 Roermond's four service categories, 24/7 reachability and six named airports were supplied in the earlier customer materials. Airports: Eindhoven Airport, Maastricht Aachen Airport, Düsseldorf Airport, Airport Weeze, Schiphol, Brussels Airport. Do not propagate those exact operational promises to the other seven without confirmation. A brand containing “24” alone is not proof of 24/7 availability. The other seven service texts are proposals for customer review, not independently verified operations.
 
-The business contact already used and approved across the eight sites is +31 6 87511403 / https://wa.me/31687511403. Confirm requested changes against the customer, never substitute MCC's number. No verified email/legal identity/fare table/fleet sizes/ratings/years in business/certifications are available for the seven. Ask for these when needed; never fabricate them.
+The business contact already used and approved across the eight sites is +31 6 87511403 / https://wa.me/31687511403. Confirm requested changes against the customer, never substitute MCC's number. Tariff groups and VAT inclusion were confirmed on 27 December and are recorded below. No verified email/legal identity/fleet sizes/ratings/years in business/certifications are available for the seven; never fabricate them.
 
 ## Actual request behaviour
 
@@ -65,7 +65,7 @@ The business contact already used and approved across the eight sites is +31 6 8
 - Fixed approved recipient, safe textContent rendering, bounded inputs, Netherlands-local future pickup time, optional return strictly after departure. Group/night sites accept 9+ **as a request**, not a capacity guarantee.
 - The seven related sites have explicit return-date/time controls. Roermond currently asks visitors to discuss a return directly; do not assume those extra controls already exist on Roermond.
 - Data remains in page memory before the handoff: no local/session storage, analytics, background API submission, database or dispatch service.
-- No automatic distance/fare calculation, instant booking confirmation, Mollie/Stripe payments or automatic invoices. These were discussed as later extensions, and representative concepts were explicitly authorized. Do not present them as implemented.
+- Fare indications calculate from visitor-entered one-way kilometres using the confirmed, VAT-inclusive per-brand rates. There is no automatic address-to-road-distance calculation, instant booking confirmation, payment or invoice service. Do not present these as implemented.
 - Form stays disabled until scripts attach. Preserve CSP form-action none so a script failure cannot leak addresses through native GET.
 - Price, availability, capacity and reservation are personally confirmed. Do not label an unsent local review as a successful booking.
 
@@ -152,10 +152,23 @@ The customer corrected the heading to **Waarom Roermondse Taxi**. All eight home
 
 The owner rejected the same vehicle/photo across all sites. There are now eight independently generated OpenAI images, with different vehicles, settings, viewpoints, time of day and colour treatments. Active HTML/CSS and the collection use **assets/journey-2026122608.webp** within each brand's own folder; the identical relative name does not imply identical bytes. Media hashes/provenance are in [taxi-media-2026-12-26.json](taxi-media-2026-12-26.json). Do not restore the old shared car/canal background. Media remains illustrative, not actual fleet or verified town photography. Existing distinct palettes, layouts and fonts remain mandatory.
 
-### Fare calculator: required customer confirmation remains pending
+### Confirmed fares and active kilometre-entry calculator — 27 December 2026
 
-The supplied figures are €4.50 start + €1.75/km. Mário requested a message to ask the customer whether both include VAT and whether the same rate applies to every brand, especially group transport and Uitgaansbusje. Do not silently decide these answers. Settings in **docs/taxi-fare-settings.json** keep public activation false while this answer is pending. The tested **docs/taxi-fare-calculator.js** implements one-way distance-entry arithmetic (10 km = €22.00), decimal-comma input, bounds, stale-output reset and accessible errors. It performs no address lookup or road-distance routing. It is not currently advertised as a live calculator. The optional generator component is in docs/taxi_customer_updates.py; before activation, reconcile the VAT wording, scope, group exceptions and any return/start-fare rules with the customer. An automatic address-to-driving-distance service would require a separately verified production integration; public demo servers were not silently added.
+The customer confirmed **all amounts include VAT**. This supersedes the earlier pending-VAT and same-rate assumptions.
 
-This means the release completes imagery, heading and partnership changes; **the calculator is prepared but not live**, awaiting those tariff answers. Payments, automatic invoices and instant booking confirmations remain unimplemented.
+| Brands | Start tariff | Per kilometre |
+| --- | --- | --- |
+| Roermondse Taxi, Taxi Helden, Taxi Sevenum, Taxi Arcen 24, Venrayse Taxi, Venlose Taxi | €4.50 | €1.75 |
+| Groepsvervoer24, Uitgaansbusje | €8.70 | **€3.00** |
+
+The customer's final €3.00/km correction overrides his initial €2.00/km message. Do not apply the local rate to group/night transport. Do not add VAT again or assume an unconfirmed VAT percentage.
+
+**docs/taxi-fare-settings.json** is the rate source of truth: one group mapping per site, published true, VAT included. The Python generator embeds the right integer-cent rates and site slug in the form. Browser JS reads those values; it never guesses a local rate when configuration is absent. Both groups have arithmetic and DOM-behaviour fixtures. Examples: 10 km = €22.00 for local sites; 10 km = €38.70 for group/night, including VAT.
+
+A complete calculator appears on each homepage, tariff page and booking page. The booking card links to its calculator. The visitor explicitly enters the kilometres for **one outward journey**; this is clearly labelled. The local calculation displays a VAT-inclusive indication and breakdown, not an instant confirmed reservation. A request link carries the normalised distance to the booking-page calculator; it does not send a WhatsApp message or turn the estimate into a charge. Editing the input clears stale amounts and stale request links. Invalid input gets an accessible error. Controls stay disabled until listeners and a valid tariff are available; CSP form-action none remains in place. No API, browser storage, tracking or new dependency is added.
+
+**Automatic address-to-driving-distance lookup remains unimplemented.** No route-service credentials were supplied and no public demo-routing dependency was added. Do not claim that typing addresses calculates kilometres. Return fares, waiting, extra stops, applicable terms and vehicle/capacity confirmations remain personally agreed. Do not invent a return-start-fare formula or a payment/invoice capability.
 
 New shared source files: docs/taxi_customer_updates.py (media remapping, partnership and optional calculator markup), docs/taxi-customer.css (brand-aware responsive styles), docs/taxi-fare-settings.json and docs/taxi-fare-calculator.js. The two main builders integrate these; regenerate, do not hand-edit output pages. There are now **14 public pages + branded 404 per production site**, with a separate concept-info page on Roermond's preview. Existing noindex/security policy boundaries stay as before.
+
+Latest tariff release record: [VAT-inclusive calculator activation](taxi-fare-release-2026-12-27.md).

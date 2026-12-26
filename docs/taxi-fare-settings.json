@@ -1,9 +1,22 @@
 {
-  "startCents": 450,
-  "perKmCents": 175,
-  "published": false,
-  "vatStatus": "Awaiting customer confirmation",
-  "scopeStatus": "Awaiting confirmation for all eight brands, group transport and Uitgaansbusje",
+  "schemaVersion": 2,
+  "published": true,
+  "vatIncluded": true,
+  "confirmedOn": "2026-12-27",
+  "distanceMode": "visitor-entered one-way kilometres",
   "routeDistanceProvider": null,
-  "source": "Customer supplied start tariff and kilometre rate in WhatsApp; owner requested a message to confirm VAT and group scope before activation."
+  "groups": {
+    "local": {
+      "startCents": 450,
+      "perKmCents": 175,
+      "sites": ["roermondsetaxi", "taxihelden", "taxisevenum", "taxiarcen24", "venraysetaxi", "venlosetaxi"]
+    },
+    "group": {
+      "startCents": 870,
+      "perKmCents": 300,
+      "sites": ["groepsvervoer24", "uitgaansbusje"]
+    }
+  },
+  "source": "Customer confirmed two rate groups, corrected group/night kilometre rate to EUR 3.00, and confirmed all amounts include VAT. Owner supplied the confirmation on 27 December 2026.",
+  "returnPolicy": "Calculator covers one outward journey only. Return journeys, extra stops and waiting are personally agreed; do not infer a return formula."
 }
