@@ -42,7 +42,7 @@ def header(active):
 
 
 def intro(kicker,title,text):
-    return f'<section class="page-intro"><div class="container"><nav class="breadcrumbs" aria-label="Broodkruimel"><a href="./">Home</a><span aria-hidden="true">/</span><span>{kicker}</span></nav><p class="eyebrow">{kicker}</p><h1>{title}</h1><p class="lead">{text}</p></div></section>'
+    return f'<section class="page-intro"><div class="page-intro-image" aria-hidden="true"><img src="assets/city.webp" width="1536" height="1024" alt="" fetchpriority="high"></div><div class="container"><nav class="breadcrumbs" aria-label="Broodkruimel"><a href="./">Home</a><span aria-hidden="true">/</span><span>{kicker}</span></nav><p class="eyebrow">{kicker}</p><h1>{title}</h1><p class="lead">{text}</p></div></section>'
 
 def faq_html(items):
     return '<div class="faqs">'+''.join(f'<details><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>' for q,a in items)+'</div>'

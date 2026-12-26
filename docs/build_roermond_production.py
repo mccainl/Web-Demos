@@ -3,6 +3,8 @@ from pathlib import Path
 from html import escape, unescape
 import re
 import shutil
+from taxi_site_settings import VERSION
+from taxi_error_page import error_page
 
 root=Path(__file__).resolve().parents[1]
 source=root/'concepts/taxi-concept'
@@ -10,7 +12,7 @@ target=root/'clients/roermondsetaxi'
 domain='https://roermondsetaxi.nl'
 pages=[]
 for path in sorted(source.glob('*.html')):
-    if path.name in ('concept.html','review.html'): continue
+    if path.name in ('concept.html','review.html','404.html'): continue
     text=path.read_text()
     text=text.replace('noindex,nofollow','index,follow')
     text=text.replace('Ontwerpconcept: ','').replace('Ontwerpconcept voor ','')
@@ -37,11 +39,8 @@ for name in ('design.css','finish.css','app.js','navigation.js','taxi-hero.webp'
 shutil.copytree(source/'assets',target/'assets',dirs_exist_ok=True)
 (target/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+domain+'/sitemap.xml\n')
 (target/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in pages)+'</urlset>\n')
-# The existing branded 404 remains, with the current stylesheet and a simple matching layout.
-error=(target/'404.html').read_text().replace('/style.css?v=12','/design.css?v=2026122602')
-if '.error-content{min-height:80svh' not in error:
-    error=error.replace('<body class="error-page">','<body class="error-page"><style>.error-content{min-height:80svh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:24px;padding-block:60px}.error-content p{max-width:560px}</style>')
-(target/'404.html').write_text(error)
+(target/'404.html').write_text(error_page('Roermondse Taxi','design.css',VERSION))
+(source/'404.html').write_text(error_page('Roermondse Taxi','design.css',VERSION,preview=True))
 (target/'style.css').unlink(missing_ok=True)
 assert len(pages)==13
 print('Prepared thirteen production pages, canonical metadata, sitemap, assets and branded 404. Vercel security settings preserved.')

@@ -1,0 +1,86 @@
+{
+  "repository": "mccainl/Web-Demos",
+  "teamId": "team_20wPErU0KyKetRib6pI5Bkeb",
+  "sites": [
+    {
+      "slug": "roermondsetaxi",
+      "brand": "Roermondse Taxi",
+      "domain": "roermondsetaxi.nl",
+      "projectId": "prj_SENV58rEokHgi0XwG0lkb6f15YK8",
+      "source": "clients/roermondsetaxi",
+      "concept": "concepts/taxi-concept",
+      "indexing": "index,follow",
+      "reviewStatus": "Awaiting owner/client visual and final-content approval"
+    },
+    {
+      "slug": "taxihelden",
+      "brand": "Taxi Helden",
+      "domain": "taxihelden.nl",
+      "projectId": "prj_aRiPIk0B5dAhrLXxzzxkzxCcdS1h",
+      "source": "clients/taxihelden",
+      "concept": "concepts/taxihelden",
+      "indexing": "noindex,follow",
+      "reviewStatus": "Awaiting owner/client visual and final-content approval"
+    },
+    {
+      "slug": "taxisevenum",
+      "brand": "Taxi Sevenum",
+      "domain": "taxisevenum.nl",
+      "projectId": "prj_ZJsFXm4GiJgbeAjvb6wzSI8q75LO",
+      "source": "clients/taxisevenum",
+      "concept": "concepts/taxisevenum",
+      "indexing": "noindex,follow",
+      "reviewStatus": "Awaiting owner/client visual and final-content approval"
+    },
+    {
+      "slug": "taxiarcen24",
+      "brand": "Taxi Arcen 24",
+      "domain": "taxiarcen24.nl",
+      "projectId": "prj_gDzQBYb2HX8ymJg8yHtftwEMkmsq",
+      "source": "clients/taxiarcen24",
+      "concept": "concepts/taxiarcen24",
+      "indexing": "noindex,follow",
+      "reviewStatus": "Awaiting owner/client visual and final-content approval"
+    },
+    {
+      "slug": "venraysetaxi",
+      "brand": "Venrayse Taxi",
+      "domain": "venraysetaxi.nl",
+      "projectId": "prj_Wm2pHQJJIJaPzhPLsB7KqIYXzrBq",
+      "source": "clients/venraysetaxi",
+      "concept": "concepts/venraysetaxi",
+      "indexing": "noindex,follow",
+      "reviewStatus": "Awaiting owner/client visual and final-content approval"
+    },
+    {
+      "slug": "venlosetaxi",
+      "brand": "Venlose Taxi",
+      "domain": "venlosetaxi.nl",
+      "projectId": "prj_3R4Ik1JziWoLL4OJQX05fxmKGkek",
+      "source": "clients/venlosetaxi",
+      "concept": "concepts/venlosetaxi",
+      "indexing": "noindex,follow",
+      "reviewStatus": "Awaiting owner/client visual and final-content approval"
+    },
+    {
+      "slug": "groepsvervoer24",
+      "brand": "Groepsvervoer24",
+      "domain": "groepsvervoer24.nl",
+      "projectId": "prj_tBSlf1RwABpBgCWNhT9LAKJ6a6pb",
+      "source": "clients/groepsvervoer24",
+      "concept": "concepts/groepsvervoer24",
+      "indexing": "noindex,follow",
+      "reviewStatus": "Awaiting owner/client visual and final-content approval"
+    },
+    {
+      "slug": "uitgaansbusje",
+      "brand": "Uitgaansbusje",
+      "domain": "uitgaansbusje.nl",
+      "projectId": "prj_QoD0AJC68qlngDCA2Vwdw21QTdx9",
+      "source": "clients/uitgaansbusje",
+      "concept": "concepts/uitgaansbusje",
+      "indexing": "noindex,follow",
+      "reviewStatus": "Awaiting owner/client visual and final-content approval"
+    }
+  ]
+}

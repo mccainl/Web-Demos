@@ -1,0 +1,52 @@
+name: Verify eight taxi websites
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'clients/**'
+      - 'concepts/taxi-*/**'
+      - 'concepts/taxihelden/**'
+      - 'concepts/taxisevenum/**'
+      - 'concepts/taxiarcen24/**'
+      - 'concepts/venraysetaxi/**'
+      - 'concepts/venlosetaxi/**'
+      - 'concepts/groepsvervoer24/**'
+      - 'concepts/uitgaansbusje/**'
+      - 'docs/*taxi*'
+      - 'docs/*roermond*'
+      - 'docs/*seven*'
+      - 'docs/build_concept_hub.py'
+      - 'AGENTS.md'
+      - '.github/workflows/verify-taxi.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Rebuild documented sources
+        run: |
+          python3 docs/build_roermond_concept.py
+          python3 docs/build_roermond_production.py
+          python3 docs/build_seven_concepts.py
+          python3 docs/build_concept_hub.py
+      - name: Check pages, continuity and request fixtures
+        run: |
+          python3 docs/check_roermond_concept.py
+          python3 docs/check_roermond_concept.py --production
+          python3 docs/test_seven_concepts.py
+          python3 docs/check_taxi_handoff.py
+          node docs/test_roermond_steps.cjs
+          node docs/test_roermond_steps.cjs clients/roermondsetaxi/app.js
+          node docs/test_seven_booking.cjs
+          node --check concepts/taxi-review/review.js
+      - name: Require committed generator output
+        run: git diff --exit-code -- clients concepts

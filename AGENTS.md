@@ -8,6 +8,8 @@ Seven related slugs: `taxihelden`, `taxisevenum`, `taxiarcen24`, `venraysetaxi`,
 
 The customer explicitly chose https://www.brabotax.nl/. Closely follow its layout and hierarchy with each customer's own branding/content. Do not revert to the superseded seven unrelated editorial styles. Keep the MCC standard: polished dimensional presentation, restrained accessible animation, high performance, strong mobile usability and complete working navigation.
 
+Use docs/taxi-projects.json to resolve the exact target and docs/taxi_site_settings.py for the shared asset revision. The all-page review utility and .github/workflows/verify-taxi.yml cover inner pages and generator reproducibility.
+
 Generated files must be changed through the documented generators/shared sources, then rebuilt and checked. A GitHub Pages concept update does not deploy a Vercel custom domain. Record the actual target and verify its served result. Do not alter DNS/mail/account protections as part of design changes.
 
 Use OpenAI image generation for generated stills. Before selecting a Higgsfield video model, ask Mário to choose it; prefer the cheapest appropriate model. Existing illustrative media is sufficient unless replacement is requested. Never claim illustrations depict the client's real fleet or location.

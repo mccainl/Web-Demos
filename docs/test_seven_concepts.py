@@ -1,6 +1,7 @@
 from pathlib import Path
 from html.parser import HTMLParser
 import json,re,subprocess
+from taxi_site_settings import VERSION
 ROOT=Path(__file__).resolve().parents[1]
 sites=json.loads((ROOT/'docs/seven-concept-content.json').read_text())
 class Page(HTMLParser):
@@ -40,7 +41,7 @@ for s in sites:
   if html.name!='404.html':
    assert 'Illustratieve AI-sfeerbeelden' not in content
    assert 'Website door <strong>MCCAI</strong>' in content
-   assert 'finish.css?v=2026122604' in content
+   assert 'finish.css?v='+VERSION in content
   q=Page();q.feed(content);assert q.h1==1 and len(q.ids)==len(set(q.ids)),html
   for href in q.links:
    local=href.split('?')[0].split('#')[0]

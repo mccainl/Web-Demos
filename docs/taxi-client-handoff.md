@@ -1,10 +1,10 @@
 # Eight taxi websites — customer brief and agent handoff
 
-Updated: 26 December 2026, Europe/Amsterdam. This document supersedes older taxi **design-direction** notes. Release evidence is separate: source preparation is never proof of deployment.
+Updated: 26 December 2026, Europe/Amsterdam. Current source asset revision: **2026122605**. Start with [the latest quality/handover record](taxi-quality-and-handover-2026-12-26.md) and [verified target catalogue](taxi-projects.json). This document supersedes older taxi **design-direction** notes. Release evidence is separate: source preparation is never proof of deployment.
 
 ## Start here
 
-Repository: https://github.com/mccainl/Web-Demos (MCC account, main branch). Real Roermond website: https://roermondsetaxi.nl/. Customer concept collection: https://mccainl.github.io/Web-Demos/taxi-collection/. Responsive inspection utility: https://mccainl.github.io/Web-Demos/taxi-review/ (layout simulation, not physical-device certification).
+Repository: https://github.com/mccainl/Web-Demos (MCC account, main branch). Real Roermond website: https://roermondsetaxi.nl/. Customer concept collection: https://mccainl.github.io/Web-Demos/taxi-collection/. All-eight-site / all-page responsive inspection utility: https://mccainl.github.io/Web-Demos/taxi-review/ (layout simulation, not physical-device certification).
 
 **Reference chosen by the customer: https://www.brabotax.nl/**. The customer mentioned it repeatedly. Mário explicitly requested a substantially closer implementation, with Roermondse Taxi branding and MCC quality, and required the result on the actual domain. Broad inspiration alone was rejected.
 
@@ -31,7 +31,7 @@ Closely follow the reference's composition, proportions, hierarchy and page dept
 
 Use self-hosted Inter, navy/white/gold, careful spacing, rounded controls, readable mobile typography, dimensional image/card depth and restrained background motion. Maintain pause controls, reduced-motion handling, keyboard focus, touch targets, visible labels and progressive enhancement. No autoplay audio/video, heavy 3D dependencies, decorative loading blockers or external font trackers. Strong MCC polish includes fast and reliable interactions.
 
-Canonical MCC engineering/design instructions are in the authorized [MCC repository AGENTS.md](https://github.com/mariocarloschaves/MCC/blob/main/AGENTS.md) and its frontend, performance, design-system, creative-quality-standard and content-lifecycle documents under docs/. Read applicable current instructions when changing the implementation; this handoff records the customer-specific direction.
+Canonical MCC engineering/design instructions are in the authorized [MCC repository AGENTS.md](https://github.com/mariocarloschaves/MCC/blob/main/AGENTS.md) plus [frontend](https://github.com/mariocarloschaves/MCC/blob/main/agent-skills/frontend.md), [performance](https://github.com/mariocarloschaves/MCC/blob/main/agent-skills/performance.md), [design system](https://github.com/mariocarloschaves/MCC/blob/main/docs/design-system.md), [creative quality](https://github.com/mariocarloschaves/MCC/blob/main/docs/creative-quality-standard.md) and [content lifecycle](https://github.com/mariocarloschaves/MCC/blob/main/docs/content-lifecycle.md). Read applicable current instructions when changing the implementation; this handoff records the customer-specific direction.
 
 Roermond's current implementation is the shared layout baseline; previous technical readiness did not establish the owner's visual approval. The seven older ivory/forest/burgundy/editorial layouts are superseded. Their content fields remain useful but do not override the reference composition. Preserve each brand name, region and genuine service differences.
 
@@ -71,6 +71,9 @@ The business contact already used and approved across the eight sites is +31 6 8
 
 | Area | Edit here | Output |
 | --- | --- | --- |
+| Shared asset revision | docs/taxi_site_settings.py | All generators and inspection links; change once and rebuild |
+| Shared inner-page heading | docs/taxi_reference_components.py / intro | Photographic inner headers on all eight sites |
+| Branded recovery pages | docs/taxi_error_page.py | All client and preview 404 pages, each with MCCAI credit |
 | Roermond concept markup | docs/build_roermond_concept.py | concepts/taxi-concept/*.html |
 | Roermond concept behaviour/style | concepts/taxi-concept/app.js, navigation.js, design.css, finish.css | copied into production by its builder |
 | Roermond production adaptation | docs/build_roermond_production.py | clients/roermondsetaxi/ (13 public pages) |
@@ -89,7 +92,9 @@ python3 docs/build_seven_concepts.py
 python3 docs/build_concept_hub.py
 python3 docs/test_seven_concepts.py
 node docs/test_seven_booking.cjs
+python3 docs/check_roermond_concept.py
 python3 docs/check_roermond_concept.py --production
+python3 docs/check_taxi_handoff.py
 node docs/test_roermond_steps.cjs
 ```
 
@@ -110,3 +115,22 @@ A complete, working, deployed concept can be sent for feedback. Final service wo
 Current release evidence: [Roermond production release](roermondsetaxi-production-release-2026-12-26.md) and [seven-site release](seven-taxi-concepts.md). Read them before claiming a live version is verified.
 
 Visual refinement record: [26 December owner corrections and release](taxi-visual-refinement-2026-12-26.md). The shared finish.css deliberately replaces the sparse card styling; do not remove it or reintroduce the old footer when rebuilding.
+
+## Current handover delivery
+
+The handover package is the combination of root AGENTS.md, this brief, taxi-projects.json, the source generators and shared revision, automated checks, and the latest dated release record. The README links this entry point. `.github/workflows/verify-taxi.yml` rebuilds all eight websites, checks their links/labels/brands/footer/indexing, runs the request fixtures and rejects uncommitted generator drift. It does not publish to Vercel.
+
+The review utility offers a site selector (all eight), a page selector (all customer pages and 404; the Roermond owner checklist is review-only), viewport widths and a link to the matching actual domain. Use it for inner pages as well as homepages. Source/preview checks do not prove an actual-domain deployment; retain the live-response comparisons and IDs in the release record.
+
+The latest design pass extends the shared photographic language to service, booking, about, contact, tariffs, coverage, FAQ and reading pages. Trust/business white-card stacks and the giant care icon remain rejected directions. Keep legal/reading pages calm and legible. Never interpret “extremely beautiful” as permission for invented content, heavy dependencies, inaccessible effects or broken forms. Visual approval is the owner's decision; record concrete observations and unresolved content instead of declaring subjective perfection.
+
+## Pickup sequence for the next person or agent
+
+1. Read root AGENTS.md, this brief and the latest quality/release record. Check main and local status before editing; preserve concurrent changes.
+2. Resolve the exact brand/domain/source/project in taxi-projects.json. Read the site content JSON and current pages rather than copying operational claims from another brand.
+3. Edit generators/shared sources, rebuild all affected outputs, run the commands above plus both request-fixture suites. Check the CI job and generator drift.
+4. Review the affected inner pages and homepage at desktop and mobile widths, keyboard/form states, reduced motion and error recovery. Do not send WhatsApp test messages.
+5. Deploy the correct existing Vercel projects when authorized; verify READY, aliases, served source and headers. Record immutable deployment/source identifiers and rollback references.
+6. Update this brief/release record when facts or requirements change. Keep the final client content/approval list explicit; never revive superseded designs.
+
+No credentials or secrets belong in these public handover documents. Known pending client input is listed above and does not mean the handover documentation is unfinished. Physical-device checks, field performance and owner/client visual acceptance must remain explicitly unverified until actually observed.
