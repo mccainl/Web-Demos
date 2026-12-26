@@ -22,7 +22,7 @@ for s in sites:
  assert all(v in p.labels for v in p.fields)
  assert all(x[1:] in p.ids for x in p.links if x.startswith('#'))
  assert all((f/x.split('?')[0]).exists() for x in p.assets)
- assert 'goedkopetaxi24' not in text.lower()
+ assert 'href="samenwerking.html"' in text
  assert 'noindex,follow' in text and 'id="booking-fields" disabled' in text
  assert 'maximum-scale' not in text
  assert len(re.findall('class="service-card service-card-',text))==3

@@ -19,3 +19,5 @@ Do not use decorative arrow glyphs, emoji arrows or emoji icons in the taxi UI, 
 Do not invent prices, reviews, operational claims, booking confirmations, payment or invoice capabilities. Do not send customer messages or real booking requests without explicit authorization.
 
 These taxi instructions do not redefine unrelated client projects in this repository. Follow their own applicable instructions.
+
+Latest taxi correction, revision 2026122608: the eight websites must also have different vehicle imagery, not the same car under different palettes. Use docs/taxi-media-2026-12-26.json and the brand-local assets/journey-2026122608.webp. Maintain the new samenwerking.html partnership page on all eight sites and the Waarom [brand] assurance headings. Fare settings remain unpublished pending the customer VAT/group-scope answer; follow the current handoff instead of assuming rates. Do not claim automatic route calculation is implemented.

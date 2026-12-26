@@ -268,7 +268,7 @@ body{background:#fcfbf8}
 .article-content .eyebrow{font-size:10px}
 .article-content p{max-width:720px}
 .article-content li::marker{color:var(--copper)}
-.service-aside{isolation:isolate;overflow:hidden;background:linear-gradient(180deg,#071f3199,#071f31f2 54%),url('taxi-hero.webp') center 61%/cover;color:#fff;border:1px solid #284253;border-top:3px solid var(--gold);box-shadow:0 20px 40px #0718271c;min-width:0;padding:30px}
+.service-aside{isolation:isolate;overflow:hidden;background:linear-gradient(180deg,#071f3199,#071f31f2 54%),url('assets/journey-2026122608.webp') center 61%/cover;color:#fff;border:1px solid #284253;border-top:3px solid var(--gold);box-shadow:0 20px 40px #0718271c;min-width:0;padding:30px}
 .service-aside .icon-box{background:#ffffff0b;border-color:#e2bb8055;color:var(--gold-soft)}
 .service-aside h2{color:#fff;font-size:28px;line-height:1.18;margin-top:24px}
 .service-aside p{color:#cfdae1;font-size:13px;line-height:1.85}
@@ -282,7 +282,7 @@ body{background:#fcfbf8}
 .about-grid .article-content h2{font-size:30px}
 .contact-grid{gap:0;overflow:hidden;background:#f3efe6;border:1px solid #ded5c7;border-radius:24px;padding:0;margin-block:var(--section);box-shadow:0 18px 45px #0718270b}
 .contact-card{border:0;border-radius:0;background:transparent;padding:40px}
-.contact-card:first-child{background:linear-gradient(0deg,#071f31fa 12%,#071f31d9 62%,#071f316b),url('taxi-hero.webp') center 55%/cover;color:#fff}
+.contact-card:first-child{background:linear-gradient(0deg,#071f31fa 12%,#071f31d9 62%,#071f316b),url('assets/journey-2026122608.webp') center 55%/cover;color:#fff}
 .contact-card:first-child p,.contact-card:first-child .aside-note{color:#cbd8e0}
 .contact-card:first-child .icon-box{background:#ffffff0d;color:var(--gold-soft);border-color:#e2bb8055}
 .contact-card h2{font-size:30px;line-height:1.2;max-width:390px}

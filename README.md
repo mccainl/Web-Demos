@@ -8,6 +8,8 @@ This repository is reserved for original, interactive MCC concept projects (webs
 
 For the eight actual taxi client websites, read [the current customer brief and handoff](docs/taxi-client-handoff.md) before making changes. It records the customer’s Brabotax reference, MCC quality expectations, content boundaries, generators, tests, domain deployment process and review status. See [the customer concept collection](https://mccainl.github.io/Web-Demos/taxi-collection/) and [release evidence](docs/seven-taxi-concepts.md). Use [the all-page inspection tool](https://mccainl.github.io/Web-Demos/taxi-review/) for all eight sites, [target catalogue](docs/taxi-projects.json) for exact source/project mappings and [the quality/handover record](docs/taxi-quality-and-handover-2026-12-26.md) for current evidence. The [seven distinct brand identities](docs/taxi-distinct-identities-2026-12-26.md) and [current live release](docs/taxi-current-release.json) record the latest visual direction and deployment evidence. The Verify eight taxi websites workflow checks generator reproducibility and handover boundaries. These client sites are separate from the fictional portfolio demos described below.
 
+Latest taxi customer update: [heading, partnership and independent imagery](docs/taxi-customer-release-2026-12-26.md). The fare calculator awaits customer VAT/group-tariff confirmation; see the current handoff.
+
 ## Publication process
 
 1. Build the interactive project and test both visitor and owner journeys.

@@ -26,7 +26,7 @@ for site in manifest['sites']:
  for surface in [folder,preview]:
   for file in surface.iterdir():
    if file.suffix in ['.html','.css','.js']:assert_clean_ui(file)
- pages=list(folder.glob('*.html'));assert len(pages)==14,(site['slug'],len(pages))
+ pages=list(folder.glob('*.html'));assert len(pages)==15,(site['slug'],len(pages))
  assert folder.is_dir() and preview.is_dir()
  for p in pages:
   text=p.read_text();q=Page();q.feed(text)
@@ -50,7 +50,7 @@ for site in manifest['sites']:
  headers={h['key'].lower():h['value'] for row in config['headers'] if row['source']=='/(.*)' for h in row['headers']}
  assert "form-action 'none'" in headers['content-security-policy']
  assert ('noindex' in headers.get('x-robots-tag',''))==(site['slug']!='roermondsetaxi')
- print(site['domain']+': 13 pages + 404, brand, links, credit, revision, source consistency and indexing/CSP passed')
+ print(site['domain']+': 14 pages + 404, brand, links, credit, revision, source consistency and indexing/CSP passed')
 # Every newly documented local source path must exist, not merely look plausible.
 for ref in re.findall(r'\]\(([^)#]+)',brief):
  if not urlsplit(ref).scheme and not ref.startswith('#'):assert (ROOT/'docs'/ref).exists(),ref

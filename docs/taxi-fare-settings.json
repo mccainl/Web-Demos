@@ -1,0 +1,9 @@
+{
+  "startCents": 450,
+  "perKmCents": 175,
+  "published": false,
+  "vatStatus": "Awaiting customer confirmation",
+  "scopeStatus": "Awaiting confirmation for all eight brands, group transport and Uitgaansbusje",
+  "routeDistanceProvider": null,
+  "source": "Customer supplied start tariff and kilometre rate in WhatsApp; owner requested a message to confirm VAT and group scope before activation."
+}

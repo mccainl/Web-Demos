@@ -43,11 +43,11 @@ for name,p in pages.items():
         if u.fragment and target.name in pages:
             assert unquote(u.fragment) in pages[target.name].ids, (name,ref,'missing anchor')
     text = p.path.read_text()
-    assert 'goedkopetaxi24.nl' not in text
+    assert 'samenwerking.html' in text
     assert 'finish.css?v=' in text
     assert 'Illustratieve AI-sfeerbeelden' not in text
     assert 'Website door <strong>MCCAI</strong>' in text and 'https://mccai.nl/' in text
-assert len(pages) == (13 if production else 14), len(pages)
+assert len(pages) == (14 if production else 15), len(pages)
 if production:
     for name,p in pages.items():
         canonical='https://roermondsetaxi.nl'+('/' if name=='index.html' else '/'+Path(name).stem)

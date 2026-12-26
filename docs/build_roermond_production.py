@@ -5,6 +5,7 @@ import re
 import shutil
 from taxi_site_settings import VERSION
 from taxi_error_page import error_page
+import taxi_customer_updates as updates
 
 root=Path(__file__).resolve().parents[1]
 source=root/'concepts/taxi-concept'
@@ -20,7 +21,7 @@ for path in sorted(source.glob('*.html')):
     text=text.replace('ROERMONDSE TAXI · ONTWERPCONCEPT','ROERMONDSE TAXI · PERSOONLIJK VERVOER')
     text=text.replace('<a href="concept.html" class="">Over dit concept</a>','')
     text=text.replace('<a href="concept.html">Inhoud ter beoordeling</a> · ','')
-    text=text.replace('https://mccainl.github.io/Web-Demos/taxi-concept/taxi-hero.webp',domain+'/taxi-hero.webp')
+    text=text.replace('https://mccainl.github.io/Web-Demos/taxi-concept/',domain+'/')
     if path.name=='privacy.html':
         text=text.replace('Privacy van dit concept','Privacy')
         text=text.replace('Hoe dit concept met ingevulde ritgegevens omgaat.','Hoe Roermondse Taxi omgaat met de ritgegevens die je op deze website invult.')
@@ -34,7 +35,7 @@ for path in sorted(source.glob('*.html')):
     text=text.replace('</head>',f'<link rel="canonical" href="{canonical}"><meta property="og:url" content="{canonical}"></head>')
     (target/path.name).write_text(text)
     pages.append(canonical)
-for name in ('design.css','finish.css','app.js','navigation.js','taxi-hero.webp','favicon.svg'):
+for name in ('design.css','finish.css','app.js','navigation.js','taxi-hero.webp','favicon.svg','customer.css','fare-calculator.js'):
     shutil.copyfile(source/name,target/name)
 shutil.copytree(source/'assets',target/'assets',dirs_exist_ok=True)
 (target/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+domain+'/sitemap.xml\n')
@@ -42,5 +43,5 @@ shutil.copytree(source/'assets',target/'assets',dirs_exist_ok=True)
 (target/'404.html').write_text(error_page('Roermondse Taxi','design.css',VERSION))
 (source/'404.html').write_text(error_page('Roermondse Taxi','design.css',VERSION,preview=True))
 (target/'style.css').unlink(missing_ok=True)
-assert len(pages)==13
-print('Prepared thirteen production pages, canonical metadata, sitemap, assets and branded 404. Vercel security settings preserved.')
+assert len(pages)==14
+print('Prepared fourteen production pages, canonical metadata, sitemap, assets and branded 404. Vercel security settings preserved.')

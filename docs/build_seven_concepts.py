@@ -7,6 +7,7 @@ from html import escape as esc
 import json, re, shutil
 import taxi_reference_components as ui
 import taxi_brand_design as design
+import taxi_customer_updates as updates
 ROOT=Path(__file__).resolve().parents[1]
 from taxi_site_settings import VERSION
 from taxi_error_page import error_page
@@ -54,7 +55,7 @@ def faqs(s):return [
 def page(s,folder,filename,title,body,hero=False):
  description=esc(s['lead'],quote=True);domain=s['slug']+'.nl'
  h=f'''<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"><meta name="robots" content="noindex,follow"><meta name="theme-color" content="{design.IDENTITIES[s['slug']]['dark']}"><meta name="description" content="{description}"><title>{esc(title)} | {esc(s['brand'])}</title><meta property="og:title" content="{esc(s['brand'])} · Concept"><meta property="og:description" content="{description}"><meta property="og:type" content="website"><meta property="og:locale" content="nl_NL"><meta property="og:url" content="https://{domain}/{'' if filename=='index.html' else filename}"><meta property="og:image" content="https://{domain}/taxi-hero.webp"><link rel="icon" href="favicon.svg"><link rel="preload" as="font" href="assets/inter-400.woff" type="font/woff" crossorigin>{'<link rel="preload" as="image" href="assets/city.webp" fetchpriority="high">' if hero else ''}<link rel="stylesheet" href="style.css?v={VERSION}"><link rel="stylesheet" href="finish.css?v={VERSION}"><link rel="stylesheet" href="identity.css?v={VERSION}"><script src="app.js?v={VERSION}" defer></script><script src="navigation.js?v={VERSION}" defer></script></head><body class="identity identity-{s['theme']}" data-page="{Path(filename).stem}">{header(s,filename)}<main id="main">{body}</main>{footer(s)}</body></html>'''
- (folder/filename).write_text(h)
+ (folder/filename).write_text(updates.enhance(h,filename,s["brand"]))
 
 def build():
  for s in SITES:
@@ -64,7 +65,8 @@ def build():
   hero=design.hero(s,booking(s),benefits)
 
   contact=f'''<section class="contact-feature"><div class="container contact-feature-grid"><div><p class="eyebrow">CONTACT ZOALS JIJ DAT FIJN VINDT</p><h2>{s['intro']}</h2><p>{esc(s['lead'])}</p><div class="feature-actions"><a class="button" href="tel:+31687511403">Bel {ui.PHONE}</a><a class="button button-outline" href="https://wa.me/31687511403" target="_blank" rel="noopener noreferrer">Open WhatsApp <span class="sr-only">(nieuw tabblad)</span></a></div><p class="feature-caption">Je reservering staat vast na onze persoonlijke bevestiging.</p></div><div class="feature-photo"><img src="taxi-hero.webp" width="1536" height="1024" alt="Illustratief sfeerbeeld van een taxi bij avond" loading="lazy"><span>{esc(s['region'])} · PERSOONLIJK CONTACT</span></div></div></section>'''
-  trust='<section class="section trust-section"><div class="container"><h2>Goed voorbereid op weg</h2><p class="section-lead">Eén duidelijke aanvraag. Persoonlijke afstemming over je plannen.</p><div class="trust-grid">'+''.join(f'<article><span class="icon-box">{ui.icon(i)}</span><h3>{t}</h3><p>{d}</p></article>' for i,t,d in [('pin','Jouw route','Geef het volledige vertrekadres en je bestemming door.'),('clock','Jouw ophaalmoment','Bespreek je heenreis, eventuele terugrit en planning vooraf.'),('check','Duidelijk afgesproken','Prijs en beschikbaarheid worden persoonlijk bevestigd.')])+'</div></div></section>'
+  trust='<section class="section trust-section"><div class="container"><h2>Waarom {brand}</h2><p class="section-lead">Eén duidelijke aanvraag. Persoonlijke afstemming over je plannen.</p><div class="trust-grid">'+''.join(f'<article><span class="icon-box">{ui.icon(i)}</span><h3>{t}</h3><p>{d}</p></article>' for i,t,d in [('pin','Jouw route','Geef het volledige vertrekadres en je bestemming door.'),('clock','Jouw ophaalmoment','Bespreek je heenreis, eventuele terugrit en planning vooraf.'),('check','Duidelijk afgesproken','Prijs en beschikbaarheid worden persoonlijk bevestigd.')])+'</div></div></section>'
+  trust=trust.replace('{brand}',esc(s['brand']))
   services=f'<section class="section container" id="diensten"><p class="eyebrow">DIENSTEN</p><h2>{s["section"]}</h2><p class="section-lead">{esc(s["lead"])}</p>{cards(s)}</section>'
   tariffs='''<section class="section tariff-section"><div class="container"><p class="eyebrow">TARIEVEN</p><h2>Jouw route. Een duidelijke ritprijs.</h2><p class="section-lead">Ontvang een persoonlijke prijs voordat je reservering vaststaat.</p><div class="info-columns"><article><h3>De route</h3><p>Geef de adressen en het gewenste ophaalmoment door.</p></article><article><h3>Je wensen</h3><p>Bespreek personen, bagage, extra stops en een eventuele terugrit.</p></article><article><h3>De bevestiging</h3><p>Je aanvraag is nog geen reservering. Je betaalt hier niets.</p></article></div><a class="button" href="taxi-boeken.html">Vraag je ritprijs aan</a></div></section>'''
   facts='''<section class="facts-banner"><img src="taxi-hero.webp" width="1536" height="1024" alt="" loading="lazy"><div class="container"><h2>Jouw plannen.<br>Persoonlijk afgestemd.</h2><dl><div><dt>Contact</dt><dd>Direct</dd></div><div><dt>Ritprijs</dt><dd>Vooraf</dd></div><div><dt>Reservering</dt><dd>Bevestigd</dd></div></dl></div></section>'''
@@ -74,6 +76,7 @@ def build():
   faq='<section class="section container faq-section"><p class="eyebrow">VEELGESTELDE VRAGEN</p><h2>Veelgestelde vragen</h2>'+ui.faq_html(faqs(s))+'</section>'
   sections=dict(contact=contact,trust=trust,services=services,tariffs=tariffs,facts=facts,plans=plans,region=region,preparation=preparation,faq=faq)
   page(s,folder,'index.html',s['brand'],hero+''.join(sections[key] for key in design.IDENTITIES[s['slug']]['sectionOrder']),True)
+  page(s,folder,'samenwerking.html','Samenwerking met Goedkopetaxi24.nl',ui.intro('Samenwerking',esc(s['brand'])+' &amp;<br><em>Goedkopetaxi24.nl</em>','Samenwerking voor persoonlijk taxivervoer in Limburg.')+updates.partner_body(s['brand'],s['scene']))
   page(s,folder,'diensten.html','Onze diensten',ui.intro('Diensten','Voor jouw plannen.<br><em>Persoonlijk vervoer.</em>',s['lead'])+services)
   for k,lab,title,copy in s['services']:
    page(s,folder,k+'.html',lab,ui.intro(lab,esc(title),esc(copy))+f'<section class="section container detail-grid"><div class="article-content"><h2>Vertel ons over je reis</h2><p>{esc(copy)}</p><h2>Duidelijkheid vooraf</h2><p>Geef de adressen, het ophaalmoment en het aantal personen door. Bespreek ook bagage, een extra stop of een terugrit. De prijs en beschikbare vervoersmogelijkheden bevestigen we persoonlijk.</p></div><aside class="service-aside"><h2>Jouw rit aanvragen</h2><p>Een aanvraag is nog geen bevestigde reservering.</p><a class="button" href="taxi-boeken.html?service={k}">Vraag deze rit aan</a></aside></section>')
@@ -88,9 +91,11 @@ def build():
   page(s,folder,'concept.html','Over dit concept',ui.intro('Concept ter beoordeling','De richting staat.<br><em>Nu samen verfijnen.</em>','De indeling volgt de gekozen Brabotax-referentie, met eigen branding, eigen teksten en illustratieve beelden.')+'<section class="section container article-content reading"><h2>Graag je feedback</h2><p>Beoordeel de indeling, diensten en lokale teksten. Bevestig de gewenste pagina’s, werkgebieden, bereikbaarheid, vervoersmogelijkheden en bedrijfsgegevens. Eigen foto’s kunnen de sfeerbeelden vervangen.</p><h2>Wat de aanvraag doet</h2><p>Een controleoverzicht en een zelf te versturen WhatsApp-bericht. Prijzen, beschikbaarheid en reserveringen worden persoonlijk bevestigd. Betalingen en automatische facturen zijn een latere uitbreiding.</p><h2>Beelden</h2><p>De AI-sfeerbeelden tonen geen werkelijke locatie, chauffeurs of eigen wagenpark.</p></section>')
   # The same small tested layout, with long-brand and third-card refinements.
   css=(ROOT/'concepts/taxi-concept/design.css').read_text()+'''\n/* Seven-site adaptation of the approved reference structure. */\n.brand>span:last-child{font-size:15px;overflow-wrap:anywhere;max-width:180px}.brand strong{font-size:9px;letter-spacing:.04em;margin-top:3px}.return-fields{margin-top:12px}.passenger-field>select{width:100%;min-height:48px}.booking-card .booking-field:has(>select[name=return]){margin-top:14px}.service-grid .service-card-2:last-child{grid-column:1/-1}.facts-banner dd{font-size:clamp(21px,3vw,42px)}@media(max-width:600px){.brand>span:last-child{font-size:12px;max-width:140px}.brand strong{font-size:8px}.service-grid .service-card-2:last-child{grid-column:auto}}\n'''
-  (folder/'style.css').write_text(css)
+  (folder/'style.css').write_text(updates.media(css))
+  (folder/'customer.css').write_text((ROOT/'docs/taxi-customer.css').read_text())
+  (folder/'fare-calculator.js').write_text((ROOT/'docs/taxi-fare-calculator.js').read_text())
   shutil.copyfile(ROOT/'concepts/taxi-concept/finish.css',folder/'finish.css')
-  (folder/'identity.css').write_text(design.stylesheet(s))
+  (folder/'identity.css').write_text(updates.media(design.stylesheet(s)))
   (folder/'favicon.svg').write_text(design.favicon(s))
   (folder/'app.js').write_text((ROOT/'docs/seven-booking.js').read_text())
   nav=(ROOT/'concepts/taxi-concept/navigation.js').read_text();a=nav.index('    const airports =');b=nav.index('\n  const hero =',a)
@@ -104,5 +109,5 @@ def build():
   (folder/'robots.txt').write_text('User-agent: *\nDisallow: /\n')
   preview=ROOT/'concepts'/s['slug'];shutil.copytree(folder,preview,dirs_exist_ok=True)
   (preview/'404.html').write_text(design.decorate_error(error_page(s['brand'],'style.css',VERSION,preview=True),s).replace('__VERSION__',VERSION))
-  print(s['slug']+': 13 pages built, distinct brand identity, local services, return trip'+(', 9+ group requests' if group else ''))
+  print(s['slug']+': 14 pages built, distinct brand identity, local services, return trip'+(', 9+ group requests' if group else ''))
 if __name__=='__main__':build()

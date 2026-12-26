@@ -1,6 +1,6 @@
 # Eight taxi websites — customer brief and agent handoff
 
-Updated: 26 December 2026, Europe/Amsterdam. Current source asset revision: **2026122607**. Start with [the latest quality/handover record](taxi-quality-and-handover-2026-12-26.md) and [verified target catalogue](taxi-projects.json). This document supersedes older taxi **design-direction** notes. Release evidence is separate: source preparation is never proof of deployment.
+Updated: 26 December 2026, Europe/Amsterdam. Current source asset revision: **2026122608**. Start with [the latest quality/handover record](taxi-quality-and-handover-2026-12-26.md) and [verified target catalogue](taxi-projects.json). This document supersedes older taxi **design-direction** notes. Release evidence is separate: source preparation is never proof of deployment.
 
 ## Start here
 
@@ -80,14 +80,14 @@ The business contact already used and approved across the eight sites is +31 6 8
 | Branded recovery pages | docs/taxi_error_page.py | All client and preview 404 pages, each with MCCAI credit |
 | Roermond concept markup | docs/build_roermond_concept.py | concepts/taxi-concept/*.html |
 | Roermond concept behaviour/style | concepts/taxi-concept/app.js, navigation.js, design.css, finish.css | copied into production by its builder |
-| Roermond production adaptation | docs/build_roermond_production.py | clients/roermondsetaxi/ (13 public pages) |
+| Roermond production adaptation | docs/build_roermond_production.py | clients/roermondsetaxi/ (14 public pages) |
 | Seven brands and proposed service text | docs/seven-concept-content.json | consumed by seven-site builder; do not overwrite from old code |
 | Seven page/layout generation | docs/build_seven_concepts.py, docs/taxi_reference_components.py | clients/<seven slugs>/ and matching concepts/<slug>/ |
 | Seven request logic | docs/seven-booking.js | each seven-site app.js |
 | Seven style/navigation baseline | concepts/taxi-concept/design.css, finish.css, navigation.js plus documented builder adaptations | each seven-site style.css/navigation.js |
 | Customer hub and layout utility | docs/build_concept_hub.py | concepts/taxi-collection/, concepts/taxi-review/ |
 
-Seven site folders contain 13 customer concept pages plus a branded 404. They remain marked concept/noindex while customer service copy, business details and final approval are pending. Roermond production is separate, indexable and excludes review utilities/owner checklist. Do not accidentally enable indexing on seven concepts or copy concept status into Roermond production.
+Seven site folders contain 14 customer concept pages plus a branded 404. They remain marked concept/noindex while customer service copy, business details and final approval are pending. Roermond production is separate, indexable and excludes review utilities/owner checklist. Do not accidentally enable indexing on seven concepts or copy concept status into Roermond production.
 
 From repo root:
 
@@ -144,3 +144,18 @@ No credentials or secrets belong in these public handover documents. Known pendi
 Latest focused correction: [arrow-free UI release](taxi-arrow-free-release-2026-12-26.md). Earlier visual records are historical where this explicit prohibition applies.
 
 Latest identity diversification: [seven distinct brand directions](taxi-distinct-identities-2026-12-26.md). This owner correction overrides the earlier instruction to visually match Roermond across all sites. The arrow/emoji prohibition, no empty card stacks and MCCAI footer credit remain in force.
+
+
+## Latest customer changes — 26 December, revision 2026122608
+
+The customer corrected the heading to **Waarom Roermondse Taxi**. All eight homepage assurance headings now use **Waarom [brand]**. Each site has a dedicated **samenwerking.html** page describing its customer-confirmed cooperation with https://goedkopetaxi24.nl/, linked from the footer and homepage/about strip. Present the partnership truthfully; do not invent popularity, members, rankings, platform activity, guarantees or a shared dispatch/payment system. External platform uptime was not established by the research tool. Original per-brand copy and the existing request recipient remain intact.
+
+The owner rejected the same vehicle/photo across all sites. There are now eight independently generated OpenAI images, with different vehicles, settings, viewpoints, time of day and colour treatments. Active HTML/CSS and the collection use **assets/journey-2026122608.webp** within each brand's own folder; the identical relative name does not imply identical bytes. Media hashes/provenance are in [taxi-media-2026-12-26.json](taxi-media-2026-12-26.json). Do not restore the old shared car/canal background. Media remains illustrative, not actual fleet or verified town photography. Existing distinct palettes, layouts and fonts remain mandatory.
+
+### Fare calculator: required customer confirmation remains pending
+
+The supplied figures are €4.50 start + €1.75/km. Mário requested a message to ask the customer whether both include VAT and whether the same rate applies to every brand, especially group transport and Uitgaansbusje. Do not silently decide these answers. Settings in **docs/taxi-fare-settings.json** keep public activation false while this answer is pending. The tested **docs/taxi-fare-calculator.js** implements one-way distance-entry arithmetic (10 km = €22.00), decimal-comma input, bounds, stale-output reset and accessible errors. It performs no address lookup or road-distance routing. It is not currently advertised as a live calculator. The optional generator component is in docs/taxi_customer_updates.py; before activation, reconcile the VAT wording, scope, group exceptions and any return/start-fare rules with the customer. An automatic address-to-driving-distance service would require a separately verified production integration; public demo servers were not silently added.
+
+This means the release completes imagery, heading and partnership changes; **the calculator is prepared but not live**, awaiting those tariff answers. Payments, automatic invoices and instant booking confirmations remain unimplemented.
+
+New shared source files: docs/taxi_customer_updates.py (media remapping, partnership and optional calculator markup), docs/taxi-customer.css (brand-aware responsive styles), docs/taxi-fare-settings.json and docs/taxi-fare-calculator.js. The two main builders integrate these; regenerate, do not hand-edit output pages. There are now **14 public pages + branded 404 per production site**, with a separate concept-info page on Roermond's preview. Existing noindex/security policy boundaries stay as before.
