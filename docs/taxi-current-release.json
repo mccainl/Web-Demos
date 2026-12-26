@@ -1,38 +1,42 @@
 {
   "date": "2026-12-26",
   "timezone": "Europe/Amsterdam",
-  "sourceCommit": "cbbcbbbcf2e35cca993c9dd9c59ad46932ad044e",
-  "assetRevision": "2026122606",
+  "sourceCommit": "129c6b967be8ce03ae99a695308acf77dde5b4de",
+  "assetRevision": "2026122607",
   "handoverComplete": true,
   "qualityWorkflow": {
-    "id": 51980891917,
+    "id": 51995844376,
     "conclusion": "success"
   },
   "pagesWorkflow": {
-    "id": 51980891863,
+    "id": 51995844367,
     "conclusion": "success"
   },
   "browserChecks": {
-    "scope": "Focused arrow/emoji and typographic-link regression; earlier full-page review remains in dated quality record",
+    "scope": "Seven redesigned sites: every homepage/inner page/404 at phone and desktop widths; additional homepage checks at small-phone and tablet widths. Desktop and mobile screenshots reviewed for all seven identities; Helden service rows, evening contact page and actual Venlo domain also inspected.",
     "viewportSettings": [
       320,
       390,
+      768,
       1280
     ],
     "effectiveContentWidths": [
       289,
       359,
+      737,
       1249
     ],
-    "layoutChecks": 24,
-    "reportedIssues": 0
+    "layoutChecks": 210,
+    "reportedIssues": 0,
+    "physicalDeviceTest": false
   },
   "liveChecks": {
     "htmlAndRecoveryPages": 112,
-    "cssAndJavaScriptFiles": 32,
-    "totalByteComparisons": 144,
+    "cssJavaScriptAndFavicons": 47,
+    "totalByteComparisons": 159,
     "errors": 0,
-    "prohibitedGlyphs": 0
+    "prohibitedGlyphs": 0,
+    "notes": "Canonical clean URLs checked after expected .html 308 redirects. Helden and Arcen identity styles rechecked after footer contrast polish; both match."
   },
   "limitations": [
     "Owner/client visual approval remains their decision",
@@ -45,65 +49,90 @@
       "slug": "roermondsetaxi",
       "domain": "roermondsetaxi.nl",
       "projectId": "prj_SENV58rEokHgi0XwG0lkb6f15YK8",
-      "deploymentId": "dpl_CC2UbY9Zhu95KTZaqABjJwv9uZe5",
-      "rollbackDeploymentId": "dpl_C1M985vXRCSVxJfjAFQHStw9P5Ad",
-      "state": "READY"
+      "deploymentId": "dpl_74WBDHP3b3kNnyT3RRGHk3cPea89",
+      "rollbackDeploymentId": "dpl_CC2UbY9Zhu95KTZaqABjJwv9uZe5",
+      "state": "READY",
+      "visualDirection": "Existing Roermond design preserved; common asset revision only",
+      "deploymentSourceCommit": "69fc7a751b58f793f7d9f6b4fc3a3af809fd8678"
     },
     {
       "slug": "taxihelden",
       "domain": "taxihelden.nl",
       "projectId": "prj_aRiPIk0B5dAhrLXxzzxkzxCcdS1h",
-      "deploymentId": "dpl_3a99WCqgEN3hdHXJCLN4HKg8s18L",
-      "rollbackDeploymentId": "dpl_6BH1Yk68LBZx2TaV73ed1XiHVquj",
-      "state": "READY"
+      "deploymentId": "dpl_HScTaUq895HHWk252BXVuKJhbdPJ",
+      "rollbackDeploymentId": "dpl_3a99WCqgEN3hdHXJCLN4HKg8s18L",
+      "state": "READY",
+      "identity": "arrival",
+      "visualDirection": "Warm cream, forest green and copper; serif arrival story, landscape image and separate request band",
+      "deploymentSourceCommit": "129c6b967be8ce03ae99a695308acf77dde5b4de"
     },
     {
       "slug": "taxisevenum",
       "domain": "taxisevenum.nl",
       "projectId": "prj_ZJsFXm4GiJgbeAjvb6wzSI8q75LO",
-      "deploymentId": "dpl_6Ht4BRDgvPdqd8VBXRf82Lp9Q8cc",
-      "rollbackDeploymentId": "dpl_5TggwZYn8CExsPZVuSabZDJQWPAA",
-      "state": "READY"
+      "deploymentId": "dpl_C2zcZczvofePZyqcHmCNffZMyc6G",
+      "rollbackDeploymentId": "dpl_6Ht4BRDgvPdqd8VBXRf82Lp9Q8cc",
+      "state": "READY",
+      "identity": "calm",
+      "visualDirection": "Sage and deep green; form-first split hero, arched photography and softly rounded panels",
+      "deploymentSourceCommit": "69fc7a751b58f793f7d9f6b4fc3a3af809fd8678"
     },
     {
       "slug": "taxiarcen24",
       "domain": "taxiarcen24.nl",
       "projectId": "prj_gDzQBYb2HX8ymJg8yHtftwEMkmsq",
-      "deploymentId": "dpl_DD8myj3rNiV1s6U8DoXd9yG2MMVa",
-      "rollbackDeploymentId": "dpl_BUuqSN1XHHqbyafQcQy1i8F5BGLR",
-      "state": "READY"
+      "deploymentId": "dpl_4QuusEx2kiiVGFqRcjNjh19pvhKx",
+      "rollbackDeploymentId": "dpl_DD8myj3rNiV1s6U8DoXd9yG2MMVa",
+      "state": "READY",
+      "identity": "panorama",
+      "visualDirection": "Burgundy, oat and champagne; panoramic heading, elegant serif type and editorial service triptych",
+      "deploymentSourceCommit": "129c6b967be8ce03ae99a695308acf77dde5b4de"
     },
     {
       "slug": "venraysetaxi",
       "domain": "venraysetaxi.nl",
       "projectId": "prj_Wm2pHQJJIJaPzhPLsB7KqIYXzrBq",
-      "deploymentId": "dpl_4Vhd3Co887Y9AH7fAZPAW5fZ6z57",
-      "rollbackDeploymentId": "dpl_hC66MJov842Xatj7zdQbFHESA4Yc",
-      "state": "READY"
+      "deploymentId": "dpl_AMtzFZDeGnyuymwxw6EWZHydkFtU",
+      "rollbackDeploymentId": "dpl_4Vhd3Co887Y9AH7fAZPAW5fZ6z57",
+      "state": "READY",
+      "identity": "planner",
+      "visualDirection": "Cobalt and ice blue; structured journey board, compact geometry and a right-hand request form",
+      "deploymentSourceCommit": "69fc7a751b58f793f7d9f6b4fc3a3af809fd8678"
     },
     {
       "slug": "venlosetaxi",
       "domain": "venlosetaxi.nl",
       "projectId": "prj_3R4Ik1JziWoLL4OJQX05fxmKGkek",
-      "deploymentId": "dpl_354zsypZKkgw4cg38EuxDwcHxSa4",
-      "rollbackDeploymentId": "dpl_J4FdXqhntuCvmJov82GzhyTk3SFt",
-      "state": "READY"
+      "deploymentId": "dpl_CyqfQtyzfUg4o7JBKCqSNzDUU9qC",
+      "rollbackDeploymentId": "dpl_354zsypZKkgw4cg38EuxDwcHxSa4",
+      "state": "READY",
+      "identity": "poster",
+      "visualDirection": "Charcoal and apricot; oversized urban typography, angular photography and graphic service tiles",
+      "deploymentSourceCommit": "69fc7a751b58f793f7d9f6b4fc3a3af809fd8678"
     },
     {
       "slug": "groepsvervoer24",
       "domain": "groepsvervoer24.nl",
       "projectId": "prj_tBSlf1RwABpBgCWNhT9LAKJ6a6pb",
-      "deploymentId": "dpl_5PmkZR1RPJvnyv7LHHtDjFYxvAL1",
-      "rollbackDeploymentId": "dpl_3abG8tJupHHfKC7hFAwsFpBf874Q",
-      "state": "READY"
+      "deploymentId": "dpl_DEsCPwqSVCzsjMNNFvQFyBrMji2K",
+      "rollbackDeploymentId": "dpl_5PmkZR1RPJvnyv7LHHtDjFYxvAL1",
+      "state": "READY",
+      "identity": "gather",
+      "visualDirection": "Warm sand, terracotta and olive; group-planning board, rounded geometry and people/return-led hierarchy",
+      "deploymentSourceCommit": "69fc7a751b58f793f7d9f6b4fc3a3af809fd8678"
     },
     {
       "slug": "uitgaansbusje",
       "domain": "uitgaansbusje.nl",
       "projectId": "prj_QoD0AJC68qlngDCA2Vwdw21QTdx9",
-      "deploymentId": "dpl_2tPqYwrGjhCZB6Uc2jh8fm19JCyF",
-      "rollbackDeploymentId": "dpl_G3KLHcytEMU1amaVwZkT73kMpZ6N",
-      "state": "READY"
+      "deploymentId": "dpl_4LcqA1AihT3t3rdt9MtiEqMV72ZZ",
+      "rollbackDeploymentId": "dpl_2tPqYwrGjhCZB6Uc2jh8fm19JCyF",
+      "state": "READY",
+      "identity": "night",
+      "visualDirection": "Dark wine and champagne; evening-led stage, large headline, itinerary strip and right-hand request form",
+      "deploymentSourceCommit": "69fc7a751b58f793f7d9f6b4fc3a3af809fd8678"
     }
-  ]
+  ],
+  "identityRecord": "docs/taxi-distinct-identities-2026-12-26.md",
+  "initialIdentityCommit": "69fc7a751b58f793f7d9f6b4fc3a3af809fd8678"
 }
