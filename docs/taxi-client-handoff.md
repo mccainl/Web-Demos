@@ -1,6 +1,6 @@
 # Eight taxi websites — customer brief and agent handoff
 
-Updated: 26 December 2026, Europe/Amsterdam. Current source asset revision: **2026122605**. Start with [the latest quality/handover record](taxi-quality-and-handover-2026-12-26.md) and [verified target catalogue](taxi-projects.json). This document supersedes older taxi **design-direction** notes. Release evidence is separate: source preparation is never proof of deployment.
+Updated: 26 December 2026, Europe/Amsterdam. Current source asset revision: **2026122606**. Start with [the latest quality/handover record](taxi-quality-and-handover-2026-12-26.md) and [verified target catalogue](taxi-projects.json). This document supersedes older taxi **design-direction** notes. Release evidence is separate: source preparation is never proof of deployment.
 
 ## Start here
 
@@ -28,6 +28,8 @@ Closely follow the reference's composition, proportions, hierarchy and page dept
 4. Photo-led bento service cards; substantial tariff explanation; photographic factual band.
 5. Destination links suited to the site's services; local coverage or group pickup planning; practical/business information.
 6. Full-width native FAQ accordions, photographic closing CTA and a complete five-column footer.
+
+Owner correction, 26 December: **decorative arrows and emoji-style icons are prohibited**. Remove Unicode arrow glyphs from links, CSS pseudo-elements, the MCCAI credit and review surfaces. Keep links typographic with subtle underlines and deliberate spacing. Functional controls such as route swapping may use a consistent inline SVG; disclosure state uses a CSS plus/minus, never an emoji glyph. The visual regression rule in docs/taxi_visual_rules.py runs through the existing CI handover check. Do not silently substitute another decorative arrow.
 
 Use self-hosted Inter, navy/white/gold, careful spacing, rounded controls, readable mobile typography, dimensional image/card depth and restrained background motion. Maintain pause controls, reduced-motion handling, keyboard focus, touch targets, visible labels and progressive enhancement. No autoplay audio/video, heavy 3D dependencies, decorative loading blockers or external font trackers. Strong MCC polish includes fast and reliable interactions.
 
@@ -136,3 +138,5 @@ The latest design pass extends the shared photographic language to service, book
 6. Update this brief/release record when facts or requirements change. Keep the final client content/approval list explicit; never revive superseded designs.
 
 No credentials or secrets belong in these public handover documents. Known pending client input is listed above and does not mean the handover documentation is unfinished. Physical-device checks, field performance and owner/client visual acceptance must remain explicitly unverified until actually observed.
+
+Latest focused correction: [arrow-free UI release](taxi-arrow-free-release-2026-12-26.md). Earlier visual records are historical where this explicit prohibition applies.

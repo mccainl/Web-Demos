@@ -14,6 +14,8 @@ Generated files must be changed through the documented generators/shared sources
 
 Use OpenAI image generation for generated stills. Before selecting a Higgsfield video model, ask Mário to choose it; prefer the cheapest appropriate model. Existing illustrative media is sufficient unless replacement is requested. Never claim illustrations depict the client's real fleet or location.
 
+Do not use decorative arrow glyphs, emoji arrows or emoji icons in the taxi UI, CSS generated content, link labels or footer credit. Keep CTAs typographic; functional controls use consistent inline SVG or CSS rather than Unicode icon characters. This explicit owner correction is enforced by docs/taxi_visual_rules.py.
+
 Do not invent prices, reviews, operational claims, booking confirmations, payment or invoice capabilities. Do not send customer messages or real booking requests without explicit authorization.
 
 These taxi instructions do not redefine unrelated client projects in this repository. Follow their own applicable instructions.

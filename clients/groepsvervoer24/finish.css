@@ -59,7 +59,6 @@ body{background:#fcfbf8}
 .service-card h3,.service-card-0 h3{font-size:26px;line-height:1.15;letter-spacing:-.035em;text-wrap:balance}
 .service-card p,.service-card-0 p{color:#d7e0e5;font-size:13px;line-height:1.75;max-width:460px;margin-top:12px}
 .service-card .text-link,.service-card-0 .text-link{color:var(--gold-soft);font-size:12px;min-height:44px;margin-top:11px;gap:10px;text-decoration:none}
-.service-card .text-link:after{content:'↗';font-size:19px;line-height:1}
 .service-card-0{grid-column:span 2}
 .service-card-1{grid-column:span 1}
 .service-card-2{grid-column:span 1}
@@ -94,7 +93,6 @@ body{background:#fcfbf8}
 .business-visual figcaption>span{color:var(--gold-soft);font-size:9px;letter-spacing:.13em}
 .business-visual figcaption strong{font-size:31px;line-height:1.15;letter-spacing:-.035em;font-weight:600}
 .business-visual figcaption>a{display:inline-flex;align-items:center;justify-content:space-between;gap:25px;border-top:1px solid #ffffff40;padding-block:15px 0;margin-top:4px;color:#f2d6ae;font-size:12px;min-height:44px}
-.business-visual figcaption>a>span{font-size:21px}
 .business-grid{display:block;margin:0;counter-reset:business}
 .business-grid article{display:grid;grid-template-columns:39px minmax(0,1fr);column-gap:18px;background:transparent;padding:24px 0;border:0;border-bottom:1px solid #ffffff25;border-radius:0;box-shadow:none;counter-increment:business}
 .business-grid article:first-child{padding-top:8px}
@@ -104,7 +102,6 @@ body{background:#fcfbf8}
 .business-grid h3{grid-column:2;grid-row:1;font-size:23px;margin:0;line-height:1.25;letter-spacing:-.035em}
 .business-grid p{grid-column:2;grid-row:2;font-size:13px;line-height:1.8;color:#c3d0d7;margin-top:9px;max-width:420px}
 .business-grid .text-link{grid-column:2;grid-row:3;justify-self:start;margin-top:6px;color:var(--gold-soft);font-size:12px;text-decoration:none}
-.business-grid .text-link:after{content:'↗';font-size:18px;padding-left:12px}
 .faq-section{background:#fcfbf8}
 .faqs summary{min-height:66px}
 .faqs details[open]{background:#f3efe6}
@@ -118,13 +115,11 @@ body{background:#fcfbf8}
 .footer-bottom{align-items:center}
 .mcc-credit{display:inline-flex;align-items:center;gap:7px;color:#d6dde1;min-height:44px;font-size:11px;letter-spacing:.01em;justify-self:start}
 .mcc-credit strong{font-weight:600;letter-spacing:.09em;color:var(--gold-soft)}
-.mcc-credit>span{display:inline-grid;place-content:center;width:22px;height:22px;border:1px solid #ffffff33;border-radius:50%;font-size:12px;color:var(--gold-soft)}
 @media(hover:hover) and (pointer:fine){
  .service-card:hover{transform:translateY(-4px);border-color:#b99058;box-shadow:0 25px 44px #07182726}
  .service-card:hover .service-photo img{transform:scale(1.065);opacity:1}
  .service-card-2:hover .service-photo img{transform:scale(1.17)}
- .mcc-credit:hover>span{background:var(--gold-soft);color:var(--ink)}
-}
+ }
 @media(max-width:980px){
  .trust-grid article{padding-inline:19px;column-gap:10px}
  .trust-grid h3{font-size:17px}
@@ -356,3 +351,12 @@ body{background:#fcfbf8}
  .error-footer{align-items:flex-start;flex-direction:column;gap:1px;padding-block:20px}
 }
 @media(max-width:370px){.page-intro h1{font-size:32px}.contact-card{padding:24px}.contact-card:first-child .contact-number{font-size:25px}.error-content h1{font-size:32px}.service-aside{padding:24px}}
+
+/* Owner rule: no decorative arrows, emoji glyphs or platform-dependent icon characters. */
+.service-card .text-link,.business-grid .text-link{padding-block:7px;min-height:44px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;text-decoration-color:#c7a67680}
+.business-visual figcaption>a{justify-content:flex-start;min-height:44px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;text-decoration-color:#c7a67680}
+.mcc-credit{gap:6px;min-height:44px;font-size:11px}
+.mcc-credit strong{letter-spacing:.07em}
+.nav-services>summary:after{content:'';display:block;width:9px;height:9px;background:linear-gradient(currentColor,currentColor) center/9px 1px no-repeat,linear-gradient(currentColor,currentColor) center/1px 9px no-repeat;opacity:.65;margin-left:3px;flex-shrink:0}
+.nav-services[open]>summary:after{background-size:9px 1px,0 0}
+@media(hover:hover) and (pointer:fine){.service-card .text-link:hover,.business-grid .text-link:hover,.business-visual figcaption>a:hover{text-decoration-color:var(--gold-soft)}.mcc-credit:hover strong{color:#fff;text-decoration:underline;text-underline-offset:5px}}

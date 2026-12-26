@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 import json,re
 from taxi_site_settings import VERSION
+from taxi_visual_rules import assert_clean_ui
 ROOT=Path(__file__).resolve().parents[1]
 manifest=json.loads((ROOT/'docs/taxi-projects.json').read_text())
 brief=(ROOT/'docs/taxi-client-handoff.md').read_text()
@@ -22,6 +23,9 @@ class Page(HTMLParser):
    if a.get(key):self.refs.append(a[key])
 for site in manifest['sites']:
  folder=ROOT/site['source'];preview=ROOT/site['concept']
+ for surface in [folder,preview]:
+  for file in surface.iterdir():
+   if file.suffix in ['.html','.css','.js']:assert_clean_ui(file)
  pages=list(folder.glob('*.html'));assert len(pages)==14,(site['slug'],len(pages))
  assert folder.is_dir() and preview.is_dir()
  for p in pages:
@@ -51,3 +55,8 @@ for site in manifest['sites']:
 for ref in re.findall(r'\]\(([^)#]+)',brief):
  if not urlsplit(ref).scheme and not ref.startswith('#'):assert (ROOT/'docs'/ref).exists(),ref
 print('PASS: repository entry points, current brief, all eight targets and reproducible-source boundaries.')
+
+for surface in ['concepts/taxi-review','concepts/taxi-collection']:
+ for path in (ROOT/surface).iterdir():
+  if path.suffix in ['.html','.css','.js']:assert_clean_ui(path)
+print('PASS: no decorative Unicode arrows or emoji-style glyphs on any active taxi surface.')
