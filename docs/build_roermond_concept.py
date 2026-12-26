@@ -125,6 +125,9 @@ page('concept.html','Voorgestelde opbouw','De voorgestelde pagina’s en benodig
 
 page('samenwerking.html','Samenwerking met Goedkopetaxi24.nl','Roermondse Taxi werkt samen met Goedkopetaxi24.nl voor taxivervoer in Limburg.',intro('Samenwerking','Roermondse Taxi &amp;<br><em>Goedkopetaxi24.nl</em>','Samenwerking voor persoonlijk taxivervoer in Limburg.')+updates.partner_body('Roermondse Taxi','Roermond en omstreken'))
 
+for asset,source_name in [('customer.css','taxi-customer.css'),('fare-calculator.js','taxi-fare-calculator.js')]:
+    (OUT/asset).write_text((ROOT/'docs'/source_name).read_text())
+
 # Keep the existing review surface, but point it at this revision.
 review = re.sub(r'review=\d+', 'review='+VERSION, (OUT/'review.html').read_text())
 (OUT/'review.html').write_text(review)
