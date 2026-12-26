@@ -4,6 +4,10 @@ The official public demo repository for [MCC AI Automation](https://mccai.nl).
 
 This repository is reserved for original, interactive MCC concept projects (websites, web applications, automation demos, and AI-assistant demos).
 
+## Taxi client websites — current brief
+
+For the eight actual taxi client websites, read [the current customer brief and handoff](docs/taxi-client-handoff.md) before making changes. It records the customer’s Brabotax reference, MCC quality expectations, content boundaries, generators, tests, domain deployment process and review status. See [the customer concept collection](https://mccainl.github.io/Web-Demos/taxi-collection/) and [release evidence](docs/seven-taxi-concepts.md). These client sites are separate from the fictional portfolio demos described below.
+
 ## Publication process
 
 1. Build the interactive project and test both visitor and owner journeys.

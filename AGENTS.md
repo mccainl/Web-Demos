@@ -1,0 +1,17 @@
+# MCC repository working instructions
+
+## Eight taxi websites only
+
+Before changing `clients/roermondsetaxi`, the seven taxi client folders listed below, their corresponding `concepts` folders, `concepts/taxi-concept`, `concepts/taxi-collection`, or taxi generators/tests, read **[docs/taxi-client-handoff.md](docs/taxi-client-handoff.md)**. This is the current customer brief, reference direction, truthfulness rules, source map and release checklist. Older taxi documents are historical when they conflict with it.
+
+Seven related slugs: `taxihelden`, `taxisevenum`, `taxiarcen24`, `venraysetaxi`, `venlosetaxi`, `groepsvervoer24`, `uitgaansbusje`.
+
+The customer explicitly chose https://www.brabotax.nl/. Closely follow its layout and hierarchy with each customer's own branding/content. Do not revert to the superseded seven unrelated editorial styles. Keep the MCC standard: polished dimensional presentation, restrained accessible animation, high performance, strong mobile usability and complete working navigation.
+
+Generated files must be changed through the documented generators/shared sources, then rebuilt and checked. A GitHub Pages concept update does not deploy a Vercel custom domain. Record the actual target and verify its served result. Do not alter DNS/mail/account protections as part of design changes.
+
+Use OpenAI image generation for generated stills. Before selecting a Higgsfield video model, ask Mário to choose it; prefer the cheapest appropriate model. Existing illustrative media is sufficient unless replacement is requested. Never claim illustrations depict the client's real fleet or location.
+
+Do not invent prices, reviews, operational claims, booking confirmations, payment or invoice capabilities. Do not send customer messages or real booking requests without explicit authorization.
+
+These taxi instructions do not redefine unrelated client projects in this repository. Follow their own applicable instructions.

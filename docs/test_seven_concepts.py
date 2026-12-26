@@ -22,14 +22,22 @@ for s in sites:
  assert all(x[1:] in p.ids for x in p.links if x.startswith('#'))
  assert all((f/x.split('?')[0]).exists() for x in p.assets)
  assert 'goedkopetaxi24' not in text.lower()
- assert 'noindex,follow' in text and 'id="booking-fields" class="booking-fields" disabled' in text
+ assert 'noindex,follow' in text and 'id="booking-fields" disabled' in text
  assert 'maximum-scale' not in text
- assert len(re.findall('data-ride=',text))==3
+ assert len(re.findall('class="service-card service-card-',text))==3
+ assert 'booking-benefits' in text and 'hero-benefits' in text
+ assert ('value="9+"' in text)==(s['theme'] in ['groep','nacht'])
  js=(f/'app.js').read_text()
  assert not re.search(r'innerHTML|localStorage|sessionStorage|fetch\(|XMLHttpRequest|sendBeacon|eval\(',js)
- assert "encodeURIComponent(message)" in js and 'textContent=value' in js
+ assert "encodeURIComponent(message)" in js and 'textContent = value' in js
  for name in ['index.html','app.js','style.css']:assert (f/name).read_bytes()==(ROOT/'concepts'/s['slug']/name).read_bytes()
  subprocess.run(['node','--check',str(f/'app.js')],check=True)
  cfg=json.loads((f/'vercel.json').read_text())
  assert any(h['key']=='X-Robots-Tag' and 'noindex' in h['value'] for h in cfg['headers'][0]['headers'])
+ # Validate all detail pages and relative destinations, not only the homepage.
+ for html in f.glob('*.html'):
+  q=Page();q.feed(html.read_text());assert q.h1==1 and len(q.ids)==len(set(q.ids)),html
+  for href in q.links:
+   local=href.split('?')[0].split('#')[0]
+   if local and not local.startswith(('http:','https:','tel:','mailto:')): assert (f/local).exists(),(html,href)
  print(s['slug']+'.nl: HTML, labels, anchors, assets, JS syntax, preview consistency and security checks passed; '+str(sum((f/n).stat().st_size for n in ['index.html','style.css','app.js']))+' source bytes')

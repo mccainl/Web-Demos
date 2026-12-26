@@ -1,0 +1,51 @@
+'''Shared Brabotax-aligned layout helpers. Keep structure in sync with the reviewed Roermond concept.'''
+from html import escape
+PHONE = '+31 6 87511403'
+ICON_PATHS = {
+    'car': '<path d="m4 10 2-5h12l2 5M3 10h18v8H3zM6 18v2m12-2v2M6 14h2m8 0h2"/>',
+    'plane': '<path d="m22 2-7 20-4-9-9-4 20-7ZM11 13l5-5"/>',
+    'case': '<rect x="3" y="7" width="18" height="14" rx="3"/><path d="M8 7V3h8v4M3 12c5 3 13 3 18 0M10 14h4"/>',
+    'care': '<path d="M20 5c-3-3-6-1-8 1-2-2-5-4-8-1-4 4 2 10 8 15 6-5 12-11 8-15Z"/>',
+    'pin': '<path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/>',
+    'clock': '<circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/>',
+    'phone': '<path d="m6 3 4 5-2 2c1 3 3 5 6 6l2-2 5 4c-1 6-8 3-13-2S0 4 6 3Z"/>',
+    'check': '<path d="m5 12 4 4L19 6"/>',
+}
+def icon(name):
+    return f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICON_PATHS[name]}</svg>'
+
+services = [
+    ('regulier-taxivervoer', 'car', 'Regulier taxivervoer', 'Dichtbij. En verder.', 'Naar het station, een afspraak of een avond uit. Persoonlijk vervoer in Roermond en omstreken.', 'region'),
+    ('luchthavenvervoer', 'plane', 'Luchthavenvervoer', 'Je reis begint thuis.', 'Ontspannen naar de luchthaven. Van je voordeur naar de vertrekhal, op een afgesproken tijd.', 'airport'),
+    ('zakelijk-vervoer', 'case', 'Zakelijk vervoer', 'Ruimte voor je werkdag.', 'Representatief vervoer voor jou, je collega’s en je zakelijke relaties. Rustig onderweg naar je volgende afspraak.', 'business'),
+    ('zorgvervoer', 'care', 'Zorgvervoer', 'Met aandacht onderweg.', 'Geduldig en veilig vervoer naar het ziekenhuis, de huisarts of een andere zorgafspraak.', 'care'),
+]
+airports = [('Eindhoven Airport','EIN'), ('Maastricht Aachen Airport','MST'), ('Düsseldorf Airport','DUS'), ('Airport Weeze','NRN'), ('Schiphol','AMS'), ('Brussels Airport','BRU')]
+faqs = [
+    ('Hoe vraag ik een taxi aan?', 'Vul je vertrekpunt, bestemming, datum, tijd en naam in. Controleer het overzicht en open WhatsApp. Verstuur daar zelf het bericht. Wij bevestigen vervolgens persoonlijk de prijs en beschikbaarheid.'),
+    ('Wanneer staat mijn reservering vast?', 'Je reservering staat pas vast nadat wij de ritprijs, beschikbaarheid en het ophaalmoment persoonlijk hebben bevestigd. Het invullen van het formulier alleen is nog geen reservering.'),
+    ('Wat kost mijn taxirit?', 'De prijs wordt persoonlijk afgestemd op je rit. Geef je volledige route, ophaalmoment en aantal personen door. Je ontvangt de ritprijs voordat de reservering wordt bevestigd.'),
+    ('Rijden jullie ook ’s nachts?', 'Ja, we zijn 24 uur per dag, 7 dagen per week bereikbaar, ook in het weekend en op feestdagen. Bel voor een rit op korte termijn; beschikbaarheid stemmen we persoonlijk af.'),
+    ('Naar welke luchthavens rijden jullie?', 'Je kunt vervoer aanvragen naar Eindhoven Airport, Maastricht Aachen Airport, Düsseldorf, Weeze, Schiphol en Brussel. Geef je luchthaven, vertrekdatum en gewenste ophaaltijd door.'),
+    ('Kan ik een retourrit aanvragen?', 'Ja, bespreek de terugreis bij je aanvraag. Geef voor beide ritten de datum, het tijdstip en de route door. Wij stemmen de mogelijkheden en prijs persoonlijk met je af.'),
+    ('Kan ik bijzondere vervoersbehoeften bespreken?', 'Bel vooraf om te bespreken welk vervoer past. Geef geen medische gegevens door via het formulier of WhatsApp. Bijzondere voorzieningen en voertuigcapaciteit moeten vooraf worden afgestemd.'),
+    ('Hoe wijzig of annuleer ik mijn aanvraag?', f'Neem zo snel mogelijk telefonisch contact op via {PHONE}, of reageer op het WhatsApp-gesprek van je aanvraag. Laat een wijziging altijd persoonlijk bevestigen. Bespreek de toepasselijke voorwaarden bij je reservering.'),
+]
+
+def link(file, label, active='', cls=''):
+    return f'<a href="{file}"{(" aria-current=\"page\"" if active == file else "")} class="{cls}">{label}</a>'
+
+def header(active):
+    service_links=''.join(link(x[0]+'.html',x[2],active) for x in services)
+    nav=''.join(link(p,t,active) for p,t in [('zakelijk-vervoer.html','Zakelijk'),('tarieven.html','Tarieven'),('werkgebied.html','Werkgebied'),('over-ons.html','Over ons'),('contact.html','Contact')])
+    return f'''<a class="skip" href="#main">Naar inhoud</a><header class="header"><div class="container header-inner"><a class="brand" href="./" aria-label="Roermondse Taxi, home"><span class="brand-mark" aria-hidden="true">R<span>.</span></span><span>Roermondse<strong>Taxi<span>.</span></strong></span></a><nav class="desktop-nav" aria-label="Hoofdnavigatie"><details class="nav-services"><summary>Diensten <span aria-hidden="true">⌄</span></summary><div class="service-menu">{link('diensten.html','Alle diensten',active)}{service_links}</div></details>{nav}</nav><div class="header-actions"><a class="header-phone" href="tel:+31687511403" aria-label="Bel Roermondse Taxi: {PHONE}">{icon('phone')}</a><a class="button button-small" href="taxi-boeken.html">Taxi aanvragen</a><button type="button" class="menu-toggle" aria-label="Menu openen" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button></div></div><nav id="mobile-menu" class="mobile-menu container" aria-label="Mobiele navigatie" hidden>{link('diensten.html','Alle diensten',active)}{service_links}{nav}<a href="taxi-boeken.html">Taxi aanvragen</a><a href="tel:+31687511403">Bel {PHONE}</a></nav></header>'''
+
+
+def intro(kicker,title,text):
+    return f'<section class="page-intro"><div class="container"><nav class="breadcrumbs" aria-label="Broodkruimel"><a href="./">Home</a><span aria-hidden="true">/</span><span>{kicker}</span></nav><p class="eyebrow">{kicker}</p><h1>{title}</h1><p class="lead">{text}</p></div></section>'
+
+def faq_html(items):
+    return '<div class="faqs">'+''.join(f'<details><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>' for q,a in items)+'</div>'
+
+def booking_panel():
+    return f'''<section class="booking-card" id="ritplanner" aria-labelledby="planner-title"><div class="booking-card-heading"><h2 id="planner-title">Vraag eenvoudig je taxi aan</h2><ol class="form-progress" aria-label="Stappen van je aanvraag"><li id="progress-route" aria-current="step">1. Je rit</li><li id="progress-details">2. Je gegevens</li><li id="progress-review">3. Controleren</li></ol></div><div class="booking-panel"><form id="booking-form" aria-describedby="booking-status"><fieldset id="booking-fields" disabled><legend>Jouw ritaanvraag</legend><div id="route-step"><div class="route-fields"><div class="booking-field"><label for="booking-pickup">VAN</label><input id="booking-pickup" name="pickup" autocomplete="street-address" placeholder="Straat, huisnummer en plaats" maxlength="160" required></div><div class="booking-field"><label for="booking-destination">NAAR</label><input id="booking-destination" name="destination" autocomplete="off" placeholder="Adres, station of luchthaven" maxlength="160" required></div><button id="swap-route" class="swap-route" type="button" aria-label="Wissel ophaaladres en bestemming"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3v18m-4-4 4 4 4-4M16 21V3m-4 4 4-4 4 4"/></svg></button></div><div class="trip-options"><div class="passenger-field"><label for="booking-passengers">PERSONEN</label><div class="passenger-stepper"><button type="button" id="passengers-less" aria-label="Minder personen" disabled>−</button><input id="booking-passengers" name="passengers" type="number" min="1" max="8" value="1" inputmode="numeric" required><button type="button" id="passengers-more" aria-label="Meer personen">+</button></div></div><div class="schedule-fields"><div class="booking-field"><label for="booking-date">DATUM</label><input id="booking-date" name="date" type="date" aria-describedby="booking-time-hint" required></div><div class="booking-field"><label for="booking-time">TIJD</label><input id="booking-time" name="time" type="time" aria-describedby="booking-time-hint" required></div></div></div><p class="booking-hint" id="booking-time-hint">Datum en tijd in Nederland.</p></div><fieldset id="details-step" disabled hidden><legend>Je gegevens</legend><p class="details-route" id="details-route"></p><div class="booking-field"><label for="booking-type">Soort vervoer</label><select id="booking-type" name="service" required><option value="region">Regulier taxivervoer</option><option value="airport">Luchthavenvervoer</option><option value="business">Zakelijk vervoer</option><option value="care">Zorgvervoer</option></select></div><div class="booking-field"><label for="booking-name">Jouw naam</label><input id="booking-name" name="name" autocomplete="name" maxlength="80" required></div><p class="booking-privacy">Je gegevens blijven in deze pagina totdat je WhatsApp opent. Verstuur daar zelf je aanvraag. Vermeld geen medische gegevens. <a href="privacy.html">Over je privacy</a>.</p><button class="booking-edit" id="booking-back" type="button">Rit aanpassen</button></fieldset><p id="booking-error" class="booking-error" role="alert" hidden></p><button class="button booking-submit" type="submit" id="booking-next">Verder met mijn rit</button></fieldset></form><noscript><p>Het formulier heeft JavaScript nodig. <a href="https://wa.me/31687511403" target="_blank" rel="noopener noreferrer">Vraag je rit aan via WhatsApp</a> of bel <a href="tel:+31687511403">{PHONE}</a>.</p></noscript><section id="booking-review" class="booking-review" aria-labelledby="booking-review-title" hidden><h3 id="booking-review-title" tabindex="-1">Klopt jouw rit?</h3><dl id="booking-summary"></dl><p>Je aanvraag is nog niet verstuurd. Open WhatsApp en verstuur daar je bericht. Wij bevestigen daarna de prijs en beschikbaarheid.</p><div class="booking-review-actions"><a id="booking-send" class="button" target="_blank" rel="noopener noreferrer" aria-label="Open WhatsApp met je ritaanvraag (nieuw tabblad)">Open WhatsApp met je aanvraag</a><button type="button" id="booking-edit" class="booking-edit">Gegevens aanpassen</button></div></section></div><p class="booking-footnote" id="booking-status">Ritaanvraag · Prijs en beschikbaarheid persoonlijk bevestigd</p></section>'''

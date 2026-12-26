@@ -1,0 +1,105 @@
+# Eight taxi websites — customer brief and agent handoff
+
+Updated: 26 December 2026, Europe/Amsterdam. This document supersedes older taxi **design-direction** notes. Release evidence is separate: source preparation is never proof of deployment.
+
+## Start here
+
+Repository: https://github.com/mccainl/Web-Demos (MCC account, main branch). Real Roermond website: https://roermondsetaxi.nl/. Customer concept collection: https://mccainl.github.io/Web-Demos/taxi-collection/. Responsive inspection utility: https://mccainl.github.io/Web-Demos/taxi-review/ (layout simulation, not physical-device certification).
+
+**Reference chosen by the customer: https://www.brabotax.nl/**. The customer mentioned it repeatedly. Mário explicitly requested a substantially closer implementation, with Roermondse Taxi branding and MCC quality, and required the result on the actual domain. Broad inspiration alone was rejected.
+
+## What the customer communicated
+
+- The earlier sites felt bare/too simple and did not convey enough trust to local visitors.
+- Use Brabotax's concept to make the sites feel substantial and professional.
+- Show a complete concept first, so the customer can then provide texts and confirm the page list.
+- Mário requires all eight websites to follow the same direction, and a durable repo handoff so another agent can continue without rediscovering the brief.
+- The eighth site is Uitgaansbusje. Group and nightlife concepts need group sizes and an optional return trip, including journeys returning after midnight.
+
+These are paraphrased requirements from the supplied customer conversation and Mário's instructions. Do not publish private chat screenshots, financial arrangements or unrelated customer details in this public repository.
+
+## Required visual and content direction
+
+Closely follow the reference's composition, proportions, hierarchy and page depth:
+
+1. White header, compact wordmark, accessible Diensten dropdown, supporting navigation, phone shortcut, rounded gold request CTA.
+2. Compact centred heading above a central two-column booking form and pale benefits panel with a gold top rule, over a photographic navy city background.
+3. Dark contact feature, then pale trust cards. Trust comes from clear factual process, never invented reviews.
+4. Photo-led bento service cards; substantial tariff explanation; photographic factual band.
+5. Destination links suited to the site's services; local coverage or group pickup planning; practical/business information.
+6. Full-width native FAQ accordions, photographic closing CTA and a complete five-column footer.
+
+Use self-hosted Inter, navy/white/gold, careful spacing, rounded controls, readable mobile typography, dimensional image/card depth and restrained background motion. Maintain pause controls, reduced-motion handling, keyboard focus, touch targets, visible labels and progressive enhancement. No autoplay audio/video, heavy 3D dependencies, decorative loading blockers or external font trackers. Strong MCC polish includes fast and reliable interactions.
+
+Roermond's reviewed implementation is the layout baseline. The seven older ivory/forest/burgundy/editorial layouts are superseded. Their content fields remain useful but do not override the reference composition. Preserve each brand name, region and genuine service differences.
+
+Use original copy and approved/owned media. Do not copy Brabotax's logo, photos, exact copy, testimonials, prices, app, tracking, customer account, dispatch or business claims. The existing OpenAI-generated taxi/city WebPs are illustrative, not verified fleet or town photographs; disclose that. Replace with actual client photography if supplied and authorized.
+
+## Sites and content boundaries
+
+| Site | Source folder under clients/ | Concept focus |
+| --- | --- | --- |
+| https://roermondsetaxi.nl/ | roermondsetaxi | Roermond; regular, airport, business, care |
+| https://taxihelden.nl/ | taxihelden | Helden/Peel en Maas; local, airport, business |
+| https://taxisevenum.nl/ | taxisevenum | Sevenum; daily, leisure, airport |
+| https://taxiarcen24.nl/ | taxiarcen24 | Arcen; local, visits/leisure, airport |
+| https://venraysetaxi.nl/ | venraysetaxi | Venray; station, business, airport |
+| https://venlosetaxi.nl/ | venlosetaxi | Venlo; city, business, airport |
+| https://groepsvervoer24.nl/ | groepsvervoer24 | Family/friends, teams/business, joint travel; 9+ request option |
+| https://uitgaansbusje.nl/ | uitgaansbusje | Concerts/events, nights out, occasions; 9+ request option |
+
+Roermond's four service categories, 24/7 reachability and six named airports were supplied in the earlier customer materials. Airports: Eindhoven Airport, Maastricht Aachen Airport, Düsseldorf Airport, Airport Weeze, Schiphol, Brussels Airport. Do not propagate those exact operational promises to the other seven without confirmation. A brand containing “24” alone is not proof of 24/7 availability. The other seven service texts are proposals for customer review, not independently verified operations.
+
+The business contact already used and approved across the eight sites is +31 6 87511403 / https://wa.me/31687511403. Confirm requested changes against the customer, never substitute MCC's number. No verified email/legal identity/fare table/fleet sizes/ratings/years in business/certifications are available for the seven. Ask for these when needed; never fabricate them.
+
+## Actual request behaviour
+
+- Route → personal details → review → explicit WhatsApp handoff. No request is sent by viewing or submitting the local form.
+- Customer checks the summary and opens WhatsApp; opening transfers the encoded details to WhatsApp, where the visitor must send the message.
+- Fixed approved recipient, safe textContent rendering, bounded inputs, Netherlands-local future pickup time, optional return strictly after departure. Group/night sites accept 9+ **as a request**, not a capacity guarantee.
+- Data remains in page memory before the handoff: no local/session storage, analytics, background API submission, database or dispatch service.
+- No automatic distance/fare calculation, instant booking confirmation, Mollie/Stripe payments or automatic invoices. These were discussed as later extensions, and representative concepts were explicitly authorized. Do not present them as implemented.
+- Form stays disabled until scripts attach. Preserve CSP form-action none so a script failure cannot leak addresses through native GET.
+- Price, availability, capacity and reservation are personally confirmed. Do not label an unsent local review as a successful booking.
+
+## Sources and rebuilds
+
+| Area | Edit here | Output |
+| --- | --- | --- |
+| Roermond concept markup | docs/build_roermond_concept.py | concepts/taxi-concept/*.html |
+| Roermond concept behaviour/style | concepts/taxi-concept/app.js, navigation.js, design.css | copied into production by its builder |
+| Roermond production adaptation | docs/build_roermond_production.py | clients/roermondsetaxi/ (13 public pages) |
+| Seven brands and proposed service text | docs/seven-concept-content.json | consumed by seven-site builder; do not overwrite from old code |
+| Seven page/layout generation | docs/build_seven_concepts.py, docs/taxi_reference_components.py | clients/<seven slugs>/ and matching concepts/<slug>/ |
+| Seven request logic | docs/seven-booking.js | each seven-site app.js |
+| Seven style/navigation baseline | concepts/taxi-concept/design.css, navigation.js plus documented builder adaptations | each seven-site style.css/navigation.js |
+| Customer hub and layout utility | docs/build_concept_hub.py | concepts/taxi-collection/, concepts/taxi-review/ |
+
+Seven site folders contain 13 customer concept pages plus a branded 404. They remain marked concept/noindex while customer service copy, business details and final approval are pending. Roermond production is separate, indexable and excludes review utilities/owner checklist. Do not accidentally enable indexing on seven concepts or copy concept status into Roermond production.
+
+From repo root:
+
+```sh
+python3 docs/build_seven_concepts.py
+python3 docs/build_concept_hub.py
+python3 docs/test_seven_concepts.py
+node docs/test_seven_booking.cjs
+python3 docs/check_roermond_concept.py --production
+node docs/test_roermond_steps.cjs
+```
+
+If changing Roermond, first rebuild its concept and production via the two Roermond builders, then run its check in both modes and its tests against both app.js copies. Seven fixtures cover phases, safe encoding, fixed recipient, editing, swap, future times, optional next-day return and group9+. They are synthetic, not delivery tests. Structural checks cover each page's links, assets, labels, unique IDs, H1, noindex/CSP and matching concept/client sources.
+
+## Hosting and releases
+
+Vercel team MCC, slug mcc-0c18, team ID team_20wPErU0KyKetRib6pI5Bkeb. Existing projects match site slugs. Custom domains are already attached; DNS is at Hostnet. **Do not change DNS, mail routing, registrar, deployment protections or account permissions for a content/design update.** Existing Vercel SSO protects deployment hostnames while custom domains remain public.
+
+GitHub Pages publishes concepts via .github/workflows/pages.yml on main. A successful Pages workflow updates the collection/review addresses only. The real domains use separate Vercel projects and must be deployed and verified separately. Vercel's Git connection previously returned repo_no_access, so authenticated files deployments were used. Do not assume a repository commit automatically updates the domains.
+
+Release safely: verify exact project/team/domain and existing rollback deployment; run checks; commit the reviewed source; deploy clients/<slug> to that same existing Vercel project with the main commit SHA in metadata; wait for READY and no alias error; fetch actual custom-domain HTML/CSS/JS and compare against source; verify redirects, headers, linked pages and branded 404; inspect desktop/mobile layouts and harmless synthetic form journeys. Never send real test requests. Record deployment IDs, source commit, observed checks and limitations in a dated release note. Reused unchanged binary hashes are valid only when uploaded assets exist in that account.
+
+## Customer-review readiness versus final sign-off
+
+A complete, working, deployed concept can be sent for feedback. Final service wording, precise work areas, reachability, actual photos, legal identity/privacy retention/terms and operational pricing still require the customer's input/approval. Those dependencies must not prevent preparing a polished concept, and must not be silently presented as confirmed facts. Physical iPhone/Safari testing and real-world performance metrics require separate observation; browser width simulation is not evidence of those.
+
+Current release evidence: [Roermond production release](roermondsetaxi-production-release-2026-12-26.md) and [seven-site release](seven-taxi-concepts.md). Read them before claiming a live version is verified.

@@ -1,42 +1,130 @@
+/* Dependency-free two-stage request. No data leaves this page until the visitor opens WhatsApp. */
 (() => {
- 'use strict';
- const $=s=>document.querySelector(s);
- const reduced=typeof matchMedia==='function'?matchMedia('(prefers-reduced-motion: reduce)'):{matches:true};
- const menu=$('#mobile-menu'),menuButton=$('.menu-button');
- function closeMenu(){if(menu&&menuButton){menu.hidden=true;menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Menu openen');}}
- if(menu&&menuButton){menuButton.addEventListener('click',()=>{const open=menu.hidden;menu.hidden=!open;menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Menu sluiten':'Menu openen');});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){closeMenu();menuButton.focus();}});}
- const scene=$('.journey-scene'),pause=$('.motion-control');let paused=false,inView=true,pointerFrame=0;
- function syncMotion(){if(scene)scene.dataset.running=String(!paused&&!reduced.matches&&inView&&!document.hidden);}
- if(pause&&scene){pause.addEventListener('click',()=>{paused=!paused;pause.setAttribute('aria-pressed',String(paused));pause.lastChild.textContent=paused?'Beweging hervatten':'Beweging pauzeren';document.body.classList.toggle('motion-paused',paused);syncMotion();});scene.addEventListener('pointermove',e=>{if(reduced.matches||paused||e.pointerType!=='mouse'||pointerFrame)return;const x=e.clientX,y=e.clientY;pointerFrame=requestAnimationFrame(()=>{const b=scene.getBoundingClientRect();scene.style.setProperty('--scene-x',((x-b.left)/b.width-.5)*12+'px');scene.style.setProperty('--scene-y',((y-b.top)/b.height-.5)*9+'px');pointerFrame=0;});});scene.addEventListener('pointerleave',()=>{scene.style.setProperty('--scene-x','0px');scene.style.setProperty('--scene-y','0px');});document.addEventListener('visibilitychange',syncMotion);if('IntersectionObserver'in window)new IntersectionObserver(es=>{inView=es[0].isIntersecting;syncMotion();}).observe(scene);if(typeof reduced.addEventListener==='function')reduced.addEventListener('change',syncMotion);syncMotion();}
- if('IntersectionObserver'in window&&!reduced.matches){const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');obs.unobserve(e.target);}}),{threshold:.1});document.querySelectorAll('.intro-content,.section-title,.process-card,.closing-content').forEach(e=>{e.classList.add('reveal-ready');obs.observe(e);});}
- const form=$('#booking-form');if(!form)return;
- const fields=$('#booking-fields'),review=$('#booking-review'),summary=$('#booking-summary'),send=$('#booking-send'),error=$('#booking-error');
- const input=name=>form.elements.namedItem(name),date=input('date'),time=input('time'),type=input('service'),returnChoice=input('return'),returnFields=$('#return-fields');
- const allowedServices=new Map([...type.options].map(e=>[e.value,e.textContent]));
- function dutchNow(){const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Amsterdam',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());const f=n=>p.find(x=>x.type===n).value;return f('year')+'-'+f('month')+'-'+f('day')+'T'+f('hour')+':'+f('minute');}
- function invalidate(){review.hidden=true;send.removeAttribute('href');summary.replaceChildren();error.hidden=true;time.setCustomValidity('');date.setCustomValidity('');input('return-date').setCustomValidity('');input('return-time').setCustomValidity('');}
- function syncReturn(){const yes=returnChoice.value==='yes';returnFields.hidden=!yes;['return-date','return-time'].forEach(n=>{input(n).disabled=!yes;input(n).required=yes;});}
- function setService(value){if(!allowedServices.has(value))return;type.value=value;document.querySelectorAll('[data-ride]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ride===value)));const b=document.querySelector('[data-ride="'+value+'"]');if(b){$('#ride-title').textContent=b.dataset.title;$('#ride-copy').textContent=b.dataset.copy;$('#ride-label').textContent=b.dataset.label;}invalidate();}
- document.querySelectorAll('[data-ride]').forEach(b=>b.addEventListener('click',()=>setService(b.dataset.ride)));
- type.addEventListener('change',()=>setService(type.value));
- document.querySelectorAll('[data-count]').forEach(b=>b.addEventListener('click',()=>{input('passengers').value=b.dataset.count;document.querySelectorAll('[data-count]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));invalidate();}));
- input('passengers').addEventListener('change',()=>document.querySelectorAll('[data-count]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.count===input('passengers').value))));
- form.addEventListener('input',invalidate);form.addEventListener('change',invalidate);returnChoice.addEventListener('change',syncReturn);
- function fail(message,field){error.textContent=message;error.hidden=false;field.focus();}
- form.addEventListener('submit',e=>{
-  e.preventDefault();invalidate();const now=dutchNow();date.min=now.slice(0,10);input('return-date').min=date.value||date.min;if(!form.reportValidity())return;
-  const clean=n=>input(n).value.trim().replace(/\s+/gu,' ');const pickup=clean('pickup'),destination=clean('destination'),name=clean('name');
-  if(!pickup)return fail('Vul je ophaaladres in.',input('pickup'));if(!destination)return fail('Vul je bestemming in.',input('destination'));if(!name)return fail('Vul je naam in.',input('name'));
-  const start=date.value+'T'+time.value;if(start<=now){time.setCustomValidity('Kies een ophaalmoment in de toekomst (Nederlandse tijd).');time.reportValidity();return;}
-  const passengers=clean('passengers');if(!/^(?:[1-8]|9\+)$/.test(passengers))return fail('Kies het aantal personen.',input('passengers'));if(!allowedServices.has(type.value))return fail('Kies een soort rit.',type);
-  const pretty=(d,t)=>d.split('-').reverse().join('-')+' om '+t+' (Nederlandse tijd)';
-  const rows=[['Ophaaladres',pickup],['Bestemming',destination],['Heenreis',pretty(date.value,time.value)],['Personen',passengers==='9+'?'9 of meer (afstemmen)':passengers],['Soort rit',allowedServices.get(type.value)],['Naam',name]];
-  if(returnChoice.value==='yes'){const end=input('return-date').value+'T'+input('return-time').value;if(end<=start){input('return-time').setCustomValidity('Kies een terugrit na de heenreis.');input('return-time').reportValidity();return;}rows.push(['Terugrit',pretty(input('return-date').value,input('return-time').value)]);}else rows.push(['Terugrit','Niet aangevraagd']);
-  rows.forEach(([label,value])=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=value;summary.append(dt,dd);});
-  const message='Ritaanvraag via '+document.body.dataset.domain+'\n\n'+rows.map(([k,v])=>k+': '+v).join('\n')+'\n\nGraag ontvang ik de ritprijs en een bevestiging van beschikbaarheid en vervoersmogelijkheden. Deze aanvraag is nog geen bevestigde reservering.';
-  send.href='https://wa.me/31687511403?text='+encodeURIComponent(message);review.hidden=false;$('#booking-review-title').focus();
- });
- $('#booking-edit').addEventListener('click',()=>{invalidate();input('pickup').focus();});
- // Attach handlers before enabling; a no-JS page must not submit trip details as URL parameters.
- date.min=dutchNow().slice(0,10);fields.disabled=false;syncReturn();
+  'use strict';
+  const $ = selector => document.querySelector(selector);
+  const form = $('#booking-form');
+  if (!form) return;
+  const fields = $('#booking-fields');
+  const routeStep = $('#route-step');
+  const detailsStep = $('#details-step');
+  const review = $('#booking-review');
+  const summary = $('#booking-summary');
+  const send = $('#booking-send');
+  const error = $('#booking-error');
+  const next = $('#booking-next');
+  const input = name => form.elements.namedItem(name);
+  const serviceNames = new Map([...input('service').options].map(option => [option.value,option.textContent]));
+  const returnChoice = input('return');
+  function syncReturn() {
+    const yes = returnChoice.value === 'yes';
+    $('#return-fields').hidden = !yes;
+    for (const name of ['return-date','return-time']) { input(name).disabled = !yes; input(name).required = yes; }
+  }
+  returnChoice.addEventListener('change',syncReturn);
+  let phase = 'route';
+  function dutchNow() {
+    const parts = new Intl.DateTimeFormat('en-GB', {timeZone:'Europe/Amsterdam',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+    const part = name => parts.find(item => item.type === name).value;
+    return part('year')+'-'+part('month')+'-'+part('day')+'T'+part('hour')+':'+part('minute');
+  }
+  const clean = name => input(name).value.trim().replace(/\s+/gu,' ');
+  function clearReview() {
+    send.removeAttribute('href');
+    summary.replaceChildren();
+    review.hidden = true;
+    error.hidden = true;
+    for (const name of ['pickup','destination','date','time','passengers','name','service','return-date','return-time']) input(name).setCustomValidity('');
+  }
+  function setPhase(value) {
+    phase = value;
+    form.hidden = value === 'review';
+    routeStep.hidden = value !== 'route';
+    detailsStep.hidden = value !== 'details';
+    detailsStep.disabled = value !== 'details';
+    next.textContent = value === 'route' ? 'Verder met mijn rit' : 'Controleer mijn ritaanvraag';
+    for (const key of ['route','details','review']) {
+      const marker = $('#progress-'+key);
+      if (key === value) marker.setAttribute('aria-current','step');
+      else marker.removeAttribute('aria-current');
+    }
+  }
+  function fail(message, element) {
+    error.textContent = message;
+    error.hidden = false;
+    element.setCustomValidity(message);
+    element.reportValidity();
+    element.focus();
+    return false;
+  }
+  function validateRoute() {
+    input('date').min = dutchNow().slice(0,10);
+    for (const [name,message] of [['pickup','Vul je ophaaladres in.'],['destination','Vul je bestemming in.']]) {
+      if (!clean(name)) return fail(message,input(name));
+    }
+    for (const name of ['pickup','destination','date','time','passengers']) {
+      if (!input(name).reportValidity()) { input(name).focus(); return false; }
+    }
+    if (![...input('passengers').options].some(option => option.value === clean('passengers'))) return fail('Kies het aantal personen.',input('passengers'));
+    if (returnChoice.value === 'yes') {
+      input('return-date').min = input('date').value;
+      for (const name of ['return-date','return-time']) if (!input(name).reportValidity()) return false;
+      if (input('return-date').value+'T'+input('return-time').value <= input('date').value+'T'+input('time').value) return fail('Kies een terugrit na de heenreis.',input('return-time'));
+    }
+    if ((input('date').value+'T'+input('time').value) <= dutchNow()) return fail('Kies een datum en tijd in de toekomst (Nederlandse tijd).',input('time'));
+    return true;
+  }
+  function syncPassengers() {}
+  form.addEventListener('input', () => { clearReview(); syncPassengers(); });
+  form.addEventListener('change', () => { clearReview(); syncPassengers(); });
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    clearReview();
+    // Revalidate the route even when the visitor has spent time on the details step.
+    if (phase === 'details') {
+      // Make any newly invalid route field focusable before native validity feedback.
+      routeStep.hidden = false;
+      if (!validateRoute()) { setPhase('route'); return; }
+      routeStep.hidden = true;
+    } else if (!validateRoute()) return;
+    if (phase === 'route') {
+      $('#details-route').textContent = clean('pickup')+' — '+clean('destination');
+      setPhase('details');
+      input('name').focus();
+      return;
+    }
+    if (!clean('name')) return fail('Vul je naam in.',input('name'));
+    if (!input('name').reportValidity()) return;
+    if (!serviceNames.has(input('service').value)) return fail('Kies een soort vervoer.',input('service'));
+    const rows = [['Ophaaladres',clean('pickup')],['Bestemming',clean('destination')],['Datum en tijd',input('date').value.split('-').reverse().join('-')+' om '+input('time').value+' (Nederlandse tijd)'],['Personen',clean('passengers')],['Vervoer',serviceNames.get(input('service').value)],['Naam',clean('name')]];
+    if (returnChoice.value === 'yes') rows.push(['Terugrit',input('return-date').value.split('-').reverse().join('-')+' om '+input('return-time').value+' (Nederlandse tijd)']);
+    for (const [label,value] of rows) {
+      const term = document.createElement('dt');
+      const detail = document.createElement('dd');
+      term.textContent = label;
+      detail.textContent = value;
+      summary.append(term,detail);
+    }
+    const message = 'Ritaanvraag via '+form.dataset.domain+'\n\n'+rows.map(([label,value])=>label+': '+value).join('\n')+'\n\nGraag ontvang ik de ritprijs en een bevestiging van beschikbaarheid. Deze aanvraag is nog geen bevestigde reservering.';
+    send.href = 'https://wa.me/31687511403?text='+encodeURIComponent(message);
+    setPhase('review');
+    review.hidden = false;
+    $('#booking-review-title').focus();
+  });
+  function editRoute() { clearReview(); setPhase('route'); input('pickup').focus(); }
+  $('#booking-back').addEventListener('click',editRoute);
+  $('#booking-edit').addEventListener('click',editRoute);
+  $('#swap-route').addEventListener('click',() => {
+    const old = input('pickup').value;
+    input('pickup').value = input('destination').value;
+    input('destination').value = old;
+    clearReview();
+    input('pickup').focus();
+  });
+  // Enable only after handlers attach. No-JS/script failure cannot submit addresses via native GET.
+  form.noValidate = true;
+  input('date').min = dutchNow().slice(0,10);
+  setPhase('route');
+  syncPassengers();
+  fields.disabled = false;
+  syncReturn();
 })();
