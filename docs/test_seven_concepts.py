@@ -26,12 +26,12 @@ for s in sites:
  assert 'noindex,follow' in text and 'id="booking-fields" disabled' in text
  assert 'maximum-scale' not in text
  assert len(re.findall('class="service-card service-card-',text))==3
- assert 'booking-benefits' in text and 'hero-benefits' in text
+ assert 'brand-hero' in text and 'hero-benefits' in text
  assert ('value="9+"' in text)==(s['theme'] in ['groep','nacht'])
  js=(f/'app.js').read_text()
  assert not re.search(r'innerHTML|localStorage|sessionStorage|fetch\(|XMLHttpRequest|sendBeacon|eval\(',js)
  assert "encodeURIComponent(message)" in js and 'textContent = value' in js
- for name in ['index.html','app.js','style.css','finish.css','navigation.js']:assert (f/name).read_bytes()==(ROOT/'concepts'/s['slug']/name).read_bytes()
+ for name in ['index.html','app.js','style.css','finish.css','identity.css','navigation.js']:assert (f/name).read_bytes()==(ROOT/'concepts'/s['slug']/name).read_bytes()
  subprocess.run(['node','--check',str(f/'app.js')],check=True)
  cfg=json.loads((f/'vercel.json').read_text())
  assert any(h['key']=='X-Robots-Tag' and 'noindex' in h['value'] for h in cfg['headers'][0]['headers'])

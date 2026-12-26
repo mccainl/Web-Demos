@@ -1,0 +1,30 @@
+/* Venlo: graphic charcoal/apricot city poster, oversized type and angular image. */
+.identity-venlo .header{border-bottom:2px solid var(--brand-dark)}
+.identity-venlo .brand-mark{border-radius:3px;font-size:22px;letter-spacing:-.08em;background:var(--brand-accent);color:var(--brand-dark)}
+.identity-venlo .brand-hero{background:var(--brand-deep);color:#fff;padding-top:45px}
+.identity-venlo .brand-hero-top{grid-template-columns:1.1fr 1fr;gap:0;min-height:390px;margin-bottom:34px}
+.identity-venlo .brand-hero h1{text-transform:uppercase;font-size:clamp(52px,6.1vw,86px);font-weight:600;letter-spacing:-.075em;line-height:.98;position:relative;max-width:650px}
+.identity-venlo .brand-hero h1 em{color:var(--brand-accent)}
+.identity-venlo .brand-hero-copy .eyebrow,.identity-venlo .brand-hero-actions .text-link,.identity-venlo .brand-hero .hero-caption,.identity-venlo .brand-hero .motion-control{color:var(--brand-accent)}
+.identity-venlo .brand-hero-lead{color:#d6d9d4;max-width:420px;font-size:13px}
+.identity-venlo .brand-hero-visual{border-radius:0;min-height:410px;clip-path:polygon(15% 0,100% 0,100% 85%,85% 100%,0 100%,0 15%);box-shadow:none}
+.identity-venlo .brand-hero-visual .hero-image img{object-position:30% 65%;filter:saturate(.6);opacity:1}
+.identity-venlo .visual-frame{border-radius:0;inset:17px;border-color:#ffbd9155}
+.identity-venlo .visual-label{left:32px;top:36px;font-size:8px}
+.identity-venlo .visual-caption{left:32px;bottom:40px}
+.identity-venlo .visual-caption>strong{font-size:26px}
+.identity-venlo .brand-request-band{border-radius:4px;border-top-width:3px;max-width:100%;grid-template-columns:1.18fr 1fr}
+.identity-venlo .button{border-radius:4px}
+.identity-venlo .booking-card h2{font-size:24px;letter-spacing:-.055em}
+.identity-venlo .service-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.identity-venlo .service-grid .service-card{grid-column:auto;border-radius:3px;min-height:360px;box-shadow:none}
+.identity-venlo .service-grid .service-card-copy{min-height:360px;padding:28px 23px}
+.identity-venlo .service-card h3{text-transform:uppercase;font-size:28px;letter-spacing:-.055em}
+.identity-venlo .service-card:before{border-radius:0;inset:9px}
+.identity-venlo .contact-feature h2,.identity-venlo .business-section h2{font-size:46px;letter-spacing:-.065em}
+.identity-venlo .business-visual,.identity-venlo .feature-photo{border-radius:3px;transform:none}
+.identity-venlo .feature-photo:before{border-radius:0}
+.identity-venlo .region-links a{border-radius:3px}
+.identity-venlo .page-intro h1{text-transform:uppercase;letter-spacing:-.06em;font-size:54px}
+@media(max-width:760px){.identity-venlo .brand-hero-top{grid-template-columns:1fr;gap:27px}.identity-venlo .brand-hero h1{font-size:56px;max-width:500px}.identity-venlo .brand-hero-visual{min-height:275px}.identity-venlo .brand-request-band{grid-template-columns:1fr}.identity-venlo .service-grid{grid-template-columns:1fr}.identity-venlo .service-grid .service-card,.identity-venlo .service-grid .service-card-copy{min-height:300px}.identity-venlo .contact-feature h2,.identity-venlo .business-section h2{font-size:35px}.identity-venlo .page-intro h1{font-size:37px}}
+@media(max-width:370px){.identity-venlo .brand-hero h1{font-size:48px}}

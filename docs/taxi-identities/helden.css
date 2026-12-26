@@ -1,0 +1,25 @@
+/* Helden: warm local arrival, generous serif type and landscape depth. */
+@font-face{font-family:JourneySerif;src:url('assets/fraunces-400.woff') format('woff');font-weight:400;font-style:italic;font-display:swap}
+.identity-helden h1,.identity-helden h2,.identity-helden .closing h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em}
+.identity-helden h1 em,.identity-helden .closing h2 em{font-family:JourneySerif,Georgia,serif;font-style:italic}
+.identity-helden .brand-mark{border-radius:50% 50% 5px 50%;background:transparent;color:var(--brand-dark);border:1px solid var(--brand-copper);font-family:Georgia,serif}
+.identity-helden .brand-hero-top{grid-template-columns:1fr 1.12fr;gap:65px}
+.identity-helden .brand-hero h1{font-size:clamp(43px,4.7vw,68px);line-height:1.04}
+.identity-helden .brand-hero-visual{min-height:395px;border-radius:48% 48% 12px 12px;transform:perspective(1300px) rotateY(-5deg);box-shadow:18px 22px 0 #e6decb,0 30px 60px #10271f24}
+.identity-helden .visual-frame{inset:15px;border-color:#e4c69c88}
+.identity-helden .visual-label{text-align:center;top:43px}
+.identity-helden .visual-caption{text-align:center;left:25px;right:25px}
+.identity-helden .visual-caption>strong{margin-inline:auto;font-family:Georgia,serif;font-weight:400;font-size:30px}
+.identity-helden .brand-request-band{margin-top:57px;border-radius:8px;grid-template-columns:1.1fr 1fr}
+.identity-helden .booking-card h2{font-family:Inter,Arial,sans-serif;font-weight:600}
+.identity-helden .service-grid{grid-template-columns:1fr;gap:24px}
+.identity-helden .service-grid .service-card{grid-column:auto;min-height:270px;border-radius:8px;display:grid;grid-template-columns:1fr 1fr}
+.identity-helden .service-grid .service-photo{position:relative;inset:auto;height:100%;min-height:270px;grid-column:1}
+.identity-helden .service-grid .service-card-copy{grid-column:2;min-height:270px;padding:28px 32px}
+.identity-helden .service-grid .service-card:after{background:linear-gradient(90deg,transparent 30%,var(--brand-deep) 54%)}
+.identity-helden .service-card h3{font-family:Georgia,serif;font-weight:400;font-size:31px}
+.identity-helden .service-category{padding-bottom:25px}
+.identity-helden .business-visual{border-radius:50% 50% 8px 8px;transform:none}
+.identity-helden .trust-grid h3{font-family:Inter,Arial,sans-serif;font-weight:600}
+.identity-helden .closing h2{font-size:50px}
+@media(max-width:760px){.identity-helden .brand-hero-top{grid-template-columns:1fr;gap:30px}.identity-helden .brand-hero h1{font-size:43px}.identity-helden .brand-hero-visual{min-height:300px;max-width:480px;width:calc(100% - 13px);margin-inline:auto;box-shadow:9px 10px 0 #e6decb}.identity-helden .brand-request-band{margin-top:34px;grid-template-columns:1fr}.identity-helden .service-grid .service-card{display:flex;min-height:295px}.identity-helden .service-grid .service-photo{position:absolute;inset:0;min-height:0;height:100%}.identity-helden .service-grid .service-card-copy{min-height:295px;padding:26px}.identity-helden .service-grid .service-card:after{background:linear-gradient(180deg,transparent,var(--brand-deep))}.identity-helden .service-card h3{font-size:29px}.identity-helden .closing h2{font-size:37px}}

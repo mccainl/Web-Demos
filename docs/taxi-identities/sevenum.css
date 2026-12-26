@@ -1,0 +1,24 @@
+/* Sevenum: calm sage, form-first split and a soft landscape arch. */
+.identity-sevenum .brand-mark{border-radius:50%;background:var(--brand-dark);color:var(--brand-accent)}
+.identity-sevenum .brand-hero-core{grid-template-columns:440px 1fr;gap:26px 65px}
+.identity-sevenum .brand-hero-core>.brand-hero-copy{grid-column:2;grid-row:1}
+.identity-sevenum .brand-hero-core>.brand-hero-visual{grid-column:2;grid-row:2;min-height:270px;border-radius:140px 140px 18px 18px;box-shadow:none}
+.identity-sevenum .brand-form-slot{grid-column:1;grid-row:1/3}
+.identity-sevenum .brand-hero h1{font-size:clamp(40px,4.2vw,58px);letter-spacing:-.06em;line-height:1.08}
+.identity-sevenum .brand-hero h1 em{color:var(--brand-dark);font-weight:400}
+.identity-sevenum .brand-hero-lead{max-width:420px}
+.identity-sevenum .booking-card{border-radius:28px;border-top:3px solid #aeb77e}
+.identity-sevenum .visual-label{top:29px;text-align:center}
+.identity-sevenum .visual-caption>strong{font-size:24px;font-weight:400;max-width:290px}
+.identity-sevenum .service-grid{grid-template-columns:1fr 1fr 1fr;gap:22px}
+.identity-sevenum .service-grid .service-card{grid-column:auto;min-height:380px;border-radius:90px 90px 20px 20px}
+.identity-sevenum .service-grid .service-card-copy{min-height:380px;padding:42px 25px 24px}
+.identity-sevenum .service-card h3{font-size:25px;line-height:1.2;font-weight:400}
+.identity-sevenum .service-category{font-size:8px;letter-spacing:.07em;padding-top:20px}
+.identity-sevenum .feature-photo{border-radius:160px 160px 20px 20px;transform:none}
+.identity-sevenum .feature-photo:before{display:none}
+.identity-sevenum .button{border-radius:17px}
+.identity-sevenum .business-visual{border-radius:100px 100px 18px 18px;transform:none}
+.identity-sevenum .page-intro h1{font-weight:400}
+@media(max-width:980px){.identity-sevenum .brand-hero-core{grid-template-columns:410px 1fr;gap:28px}.identity-sevenum .service-grid{gap:15px}.identity-sevenum .service-grid .service-card-copy{padding-inline:22px}}
+@media(max-width:760px){.identity-sevenum .brand-hero-core{display:flex}.identity-sevenum .brand-form-slot{order:1}.identity-sevenum .brand-hero-core>.brand-hero-visual{order:2;min-height:255px}.identity-sevenum .brand-hero h1{font-size:42px}.identity-sevenum .service-grid{grid-template-columns:1fr}.identity-sevenum .service-grid .service-card{min-height:310px;max-width:550px;width:100%;margin-inline:auto;border-radius:50px 50px 18px 18px}.identity-sevenum .service-grid .service-card-copy{min-height:310px;padding:29px 25px 22px}.identity-sevenum .service-category{padding-top:0}}

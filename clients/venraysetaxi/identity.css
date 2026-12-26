@@ -1,0 +1,144 @@
+.identity-venray{--ink:#152d48;--navy:#152d48;--paper:#fdfefe;--pale:#eaf0f6;--ivory:#eaf0f6;--gold:#b8d7f0;--gold-soft:#b8d7f0;--copper:#285c91;--brand-dark:#152d48;--brand-deep:#0b1c2f;--brand-accent:#b8d7f0;--brand-pale:#eaf0f6;--brand-paper:#fdfefe;--brand-copper:#285c91;--brand-rule:color-mix(in srgb,#152d48 18%,transparent);}
+/* Shared usability; each following composition defines its own visual identity. */
+.identity{background:var(--brand-paper);color:var(--brand-dark)}
+.identity .header{background:var(--brand-paper);border-color:var(--brand-rule)}
+.identity .brand-mark{background:var(--brand-dark);color:var(--brand-accent);font-size:27px;box-shadow:none}
+.identity .brand>span:last-child{font-size:16px;max-width:185px}
+.identity .brand strong{font-size:9px;letter-spacing:.035em;margin-top:5px;font-weight:400}
+.identity .header-phone{background:var(--brand-pale);color:var(--brand-copper)}
+.identity .button{background:var(--brand-accent);color:var(--brand-deep);border-color:transparent}
+.identity .button-outline{background:transparent;color:var(--brand-accent);border-color:#ffffff40}
+.identity .text-link{color:var(--brand-copper);text-decoration-color:currentColor}
+.identity .brand-hero{position:relative;background:var(--brand-paper);color:var(--brand-dark);padding-block:52px 25px;overflow:hidden}
+.identity .brand-hero-copy{position:relative;z-index:2;min-width:0}
+.identity .brand-hero-copy .eyebrow{color:var(--brand-copper);font-size:10px;margin-bottom:19px}
+.identity .brand-hero h1{text-align:left;font-size:clamp(39px,4.6vw,65px);line-height:1.04;letter-spacing:-.055em;max-width:650px;margin:0;text-wrap:balance}
+.identity .brand-hero h1 em{color:var(--brand-copper)}
+.identity .brand-hero-lead{font-size:14px;line-height:1.9;max-width:480px;margin-top:24px}
+.identity .brand-hero-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:25px}
+.identity .brand-hero-actions .text-link{font-size:12px}
+.identity .brand-hero-top{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;margin-bottom:46px}
+.identity .brand-hero-visual{position:relative;isolation:isolate;min-width:0;min-height:360px;background:var(--brand-deep);color:#fff;border-radius:20px;box-shadow:0 25px 55px #101f2726;overflow:hidden}
+.identity .brand-hero-visual .hero-image{inset:0;z-index:-2}
+.identity .brand-hero-visual .hero-image img{width:100%;height:100%;opacity:.9;object-fit:cover;object-position:50% 60%}
+.identity .brand-hero-visual .hero-scrim{background:linear-gradient(180deg,#07182705,#07182740 45%,#071827de)}
+.identity .visual-frame{position:absolute;inset:12px;border:1px solid #ffffff30;border-radius:inherit;pointer-events:none}
+.identity .visual-label{position:absolute;top:27px;left:28px;right:28px;color:#f5eee4;font-size:8px;letter-spacing:.12em;line-height:1.7}
+.identity .visual-caption{position:absolute;bottom:30px;left:28px;right:28px}
+.identity .visual-caption>span{display:block;color:var(--brand-accent);font-size:9px;letter-spacing:.13em;margin-bottom:10px}
+.identity .visual-caption>strong{display:block;font-size:27px;line-height:1.15;letter-spacing:-.035em;font-weight:600;max-width:300px}
+.identity .brand-request-band{width:100%;max-width:100%;margin:0;border-color:var(--brand-rule);border-top-color:var(--brand-accent);grid-template-columns:1fr 1fr;box-shadow:0 15px 40px #1020220c}
+.identity .booking-card{background:#fff;color:var(--brand-dark);border-color:var(--brand-rule);box-shadow:0 15px 40px #10202212}
+.identity .booking-card h2{color:var(--brand-dark)}
+.identity .booking-card .booking-field label,.identity .passenger-field>label{color:#4b5759}
+.identity .booking-field input,.identity .booking-field select{color:var(--brand-dark)}
+.identity .route-fields,.identity .passenger-field,.identity .schedule-fields,.identity .details-route{background:var(--brand-pale);border-color:var(--brand-rule)}
+.identity .route-fields input{background:transparent}
+.identity .hero-benefits{background:var(--brand-pale);border-color:var(--brand-rule)}
+.identity .hero-benefit h2{color:var(--brand-dark)}
+.identity .benefit-check{background:var(--brand-accent);color:var(--brand-deep);box-shadow:none}
+.identity .brand-hero-core{display:grid;grid-template-columns:1fr 440px;gap:35px 65px;align-items:start}
+.identity .brand-hero-core>.brand-hero-copy{grid-column:1;grid-row:1}
+.identity .brand-hero-core>.brand-hero-visual{grid-column:1;grid-row:2;min-height:250px}
+.identity .brand-form-slot{grid-column:2;grid-row:1/3;min-width:0}
+.identity .brand-hero>.container>.brand-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 30px;background:transparent;padding:28px 0 8px;margin-top:30px;border:0;border-top:1px solid var(--brand-rule)}
+.identity .brand-benefits .hero-benefit{min-width:0}
+.identity .brand-benefits .hero-benefit p{font-size:11px}
+.identity .brand-hero .hero-caption{width:100%;margin-top:20px;color:var(--brand-copper);gap:20px;line-height:1.7}
+.identity .brand-hero .motion-control{color:var(--brand-copper);flex-shrink:0}
+.identity .contact-feature,.identity .business-section{background:var(--brand-dark);color:var(--brand-paper)}
+.identity .contact-feature h2 em,.identity .contact-feature .eyebrow,.identity .business-section>.container>.eyebrow{color:var(--brand-accent)}
+.identity .contact-feature p:not(.eyebrow),.identity .business-grid p,.identity .business-section>.container>.section-lead{color:#e0e3de}
+.identity .trust-section,.identity .tariff-section,.identity .process-section,.identity .airport-section{background:var(--brand-pale);border-color:var(--brand-rule)}
+.identity .trust-grid,.identity .trust-grid article{border-color:var(--brand-rule)}
+.identity .trust-grid .icon-box,.identity .tariff-section .info-columns article:before{color:var(--brand-copper)}
+.identity .service-card{background:var(--brand-deep);border-color:var(--brand-dark)}
+.identity .service-card:after{background:linear-gradient(180deg,transparent 5%,color-mix(in srgb,var(--brand-deep) 35%,transparent) 25%,var(--brand-deep) 97%)}
+.identity .service-card .text-link,.identity .service-category,.identity .business-grid .text-link,.identity .business-visual figcaption>a,.identity .business-visual figcaption>span{color:var(--brand-accent)}
+.identity .service-card p{color:#e0e3de}
+.identity .business-grid .icon-box{color:var(--brand-accent);border-color:#ffffff35;background:transparent}
+.identity .business-visual:after{background:linear-gradient(180deg,transparent,var(--brand-deep))}
+.identity .facts-banner,.identity .closing{background:var(--brand-dark)}
+.identity .facts-banner:after,.identity .closing:after{background:linear-gradient(90deg,var(--brand-deep),color-mix(in srgb,var(--brand-deep) 50%,transparent))}
+.identity .facts-banner dd,.identity .closing h2 em,.identity .closing .eyebrow{color:var(--brand-accent)}
+.identity .region-section{background:var(--brand-paper);border-color:var(--brand-rule)}
+.identity .region-links a,.identity .airport-link{background:var(--brand-pale);border-color:var(--brand-rule)}
+.identity .airport-code{background:var(--brand-dark);color:var(--brand-accent)}
+.identity .faq-section{background:var(--brand-paper)}
+.identity .faqs,.identity .faqs details{border-color:var(--brand-rule)}
+.identity .faqs summary span,.identity .faqs details[open]{background:var(--brand-pale);color:var(--brand-copper)}
+.identity .footer{background:var(--brand-deep);color:var(--brand-paper)}
+.identity .footer .brand-mark{border:1px solid #ffffff30}
+.identity .footer .brand{color:var(--brand-paper)}
+.identity .footer-grid h2,.identity .mcc-credit strong{color:var(--brand-accent)}
+.identity .page-intro{background:var(--brand-dark);border-color:var(--brand-rule)}
+.identity .page-intro:after{background:linear-gradient(90deg,var(--brand-deep),color-mix(in srgb,var(--brand-deep) 86%,transparent) 45%,color-mix(in srgb,var(--brand-deep) 30%,transparent))}
+.identity .page-intro .eyebrow,.identity .page-intro h1 em{color:var(--brand-accent)}
+.identity .service-aside{background:linear-gradient(180deg,color-mix(in srgb,var(--brand-deep) 55%,transparent),var(--brand-deep) 62%),url('taxi-hero.webp') center 61%/cover;border-color:var(--brand-dark);border-top-color:var(--brand-accent)}
+.identity .service-aside .phone-link,.identity .service-aside .icon-box{color:var(--brand-accent)}
+.identity .destination-grid,.identity .section-note{background:var(--brand-pale);border-color:var(--brand-rule)}
+.identity .destination-grid article{border-color:var(--brand-rule)}
+.identity .contact-grid{background:var(--brand-pale);border-color:var(--brand-rule)}
+.identity .contact-card:first-child{background:linear-gradient(0deg,var(--brand-deep),color-mix(in srgb,var(--brand-deep) 60%,transparent)),url('taxi-hero.webp') center/cover}
+.identity.error-page{background:var(--brand-deep);color:#fff}
+.identity .error-content .eyebrow,.identity .error-content h1 em{color:var(--brand-accent)}
+.identity .whatsapp-contact{color:var(--brand-dark);border-color:var(--brand-rule);background:var(--brand-paper)}
+@media(max-width:980px){.identity .brand-hero-core{grid-template-columns:1fr 405px;gap:28px}.identity .brand-hero-top{gap:30px}.identity .brand-hero h1{font-size:49px}.identity .brand-hero-visual{min-height:330px}.identity .brand>span:last-child{font-size:14px}}
+@media(max-width:760px){
+ .identity .brand-hero{padding-block:33px 16px}
+ .identity .brand-hero h1{font-size:40px;line-height:1.08;max-width:550px}
+ .identity .brand-hero-copy .eyebrow{font-size:9px;margin-bottom:15px}
+ .identity .brand-hero-lead{font-size:13px;line-height:1.8;margin-top:20px}
+ .identity .brand-hero-actions{gap:15px;margin-top:22px}
+ .identity .brand-hero-actions .button{font-size:12px;padding:12px 20px}
+ .identity .brand-hero-top{grid-template-columns:1fr;gap:28px;margin-bottom:28px}
+ .identity .brand-hero-visual{min-height:255px;border-radius:18px}
+ .identity .visual-label{top:22px;left:23px;right:23px;font-size:7px}
+ .identity .visual-caption{left:23px;bottom:24px}
+ .identity .visual-caption>strong{font-size:25px}
+ .identity .brand-request-band{grid-template-columns:1fr;border-radius:18px;max-width:550px;margin-inline:auto}
+ .identity .brand-hero-core{display:flex;flex-direction:column;gap:25px;max-width:550px;margin-inline:auto}
+ .identity .brand-hero-core>.brand-hero-copy{width:100%;order:0}
+ .identity .brand-hero-core>.brand-form-slot{width:100%;order:2}
+ .identity .brand-hero-core>.brand-hero-visual{width:100%;min-height:235px;order:1}
+ .identity .brand-hero>.container>.brand-benefits{grid-template-columns:1fr 1fr;gap:22px 18px;margin-top:27px;padding-top:24px}
+ .identity .brand-benefits .hero-benefit{gap:10px}
+ .identity .brand-benefits .hero-benefit h2{font-size:12px}
+ .identity .brand-benefits .hero-benefit p{font-size:10px}
+ .identity .brand-benefits .benefit-check{width:21px;height:21px}
+ .identity .brand-benefits .benefit-check svg{width:13px;height:13px}
+ .identity .brand-hero .hero-caption{font-size:7px}
+ .identity .brand>span:last-child{font-size:12px;max-width:145px}
+ .identity .brand strong{font-size:8px;letter-spacing:0}
+ .identity .brand-mark{font-size:23px}
+}
+@media(max-width:370px){.identity .brand-hero h1{font-size:35px}.identity .brand-hero>.container>.brand-benefits{grid-template-columns:1fr;gap:17px}.identity .brand-benefits .hero-benefit h2{font-size:13px}.identity .brand-benefits .hero-benefit p{font-size:11px}.identity .brand>span:last-child{font-size:11px;max-width:130px}}
+@media(prefers-reduced-motion:reduce){.identity .brand-hero-visual,.identity .visual-frame{transform:none!important}}
+/* Venray: structured blue journey planning, square geometry and a route board. */
+.identity-venray{--radius:10px;--radius-sm:8px}
+.identity-venray .brand-mark{border-radius:7px;letter-spacing:-.07em;font-size:22px}
+.identity-venray .brand-hero{background:linear-gradient(135deg,#f8fbff,#e2eaf2)}
+.identity-venray .brand-hero h1{font-size:clamp(40px,4.3vw,60px);line-height:1.03;letter-spacing:-.055em}
+.identity-venray .brand-hero h1 em{font-weight:400}
+.identity-venray .brand-hero-core{gap:25px 60px;grid-template-columns:1fr 450px}
+.identity-venray .brand-hero-visual{border-radius:8px;min-height:270px;transform:perspective(1200px) rotateY(3deg)}
+.identity-venray .visual-frame{display:none}
+.identity-venray .visual-label{top:20px;left:auto;right:20px;max-width:140px;text-align:right}
+.identity-venray .journey-board{position:relative;min-height:270px;padding:27px 30px;display:flex;flex-direction:column;align-items:flex-start;background:linear-gradient(90deg,#0b1c2ff5 10%,#0b1c2fc4 60%,#0b1c2f40)}
+.identity-venray .journey-board>span{font-size:9px;letter-spacing:.15em;color:var(--brand-accent);margin-bottom:20px}
+.identity-venray .journey-board>strong{font-size:20px;font-weight:400;line-height:1.4;padding-left:22px;position:relative}
+.identity-venray .journey-board>strong:before{content:'';position:absolute;left:0;top:9px;border:1px solid var(--brand-accent);width:7px;height:7px;border-radius:50%}
+.identity-venray .journey-board>i{height:25px;border-left:1px dashed #b8d7f088;margin:5px 0 5px 4px}
+.identity-venray .journey-board>small{font-size:10px;color:#c7d7e4;margin-top:24px}
+.identity-venray .booking-card{border-radius:8px;border-top:4px solid #285c91}
+.identity-venray .button,.identity-venray .booking-submit{border-radius:7px}
+.identity-venray .brand-hero-actions .button{background:#285c91;color:#fff}
+.identity-venray .service-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.identity-venray .service-grid .service-card{grid-column:auto;border-radius:8px;min-height:350px}
+.identity-venray .service-grid .service-card-copy{min-height:350px;padding:28px 23px}
+.identity-venray .service-card h3{font-size:24px;line-height:1.16}
+.identity-venray .trust-grid article{border-top:3px solid #92b4d2;padding-top:17px}
+.identity-venray .business-visual,.identity-venray .feature-photo,.identity-venray .airport-link,.identity-venray .airport-code{border-radius:7px;transform:none}
+.identity-venray .feature-photo:before{display:none}
+@media(max-width:980px){.identity-venray .brand-hero-core{grid-template-columns:1fr 410px;gap:25px}}
+@media(max-width:760px){.identity-venray .brand-hero-core{display:flex}.identity-venray .brand-hero h1{font-size:42px}.identity-venray .brand-form-slot{order:1}.identity-venray .brand-hero-core>.brand-hero-visual{order:2;min-height:255px}.identity-venray .journey-board{min-height:255px}.identity-venray .service-grid{grid-template-columns:1fr}.identity-venray .service-grid .service-card,.identity-venray .service-grid .service-card-copy{min-height:290px}.identity-venray .trust-grid article{border-top:0;border-bottom:1px solid var(--brand-rule)}}

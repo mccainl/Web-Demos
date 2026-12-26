@@ -1,2 +1,2 @@
 """One asset revision for all taxi generators and inspection surfaces."""
-VERSION = '2026122606'
+VERSION = '2026122607'

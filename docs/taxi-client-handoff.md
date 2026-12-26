@@ -1,6 +1,6 @@
 # Eight taxi websites — customer brief and agent handoff
 
-Updated: 26 December 2026, Europe/Amsterdam. Current source asset revision: **2026122606**. Start with [the latest quality/handover record](taxi-quality-and-handover-2026-12-26.md) and [verified target catalogue](taxi-projects.json). This document supersedes older taxi **design-direction** notes. Release evidence is separate: source preparation is never proof of deployment.
+Updated: 26 December 2026, Europe/Amsterdam. Current source asset revision: **2026122607**. Start with [the latest quality/handover record](taxi-quality-and-handover-2026-12-26.md) and [verified target catalogue](taxi-projects.json). This document supersedes older taxi **design-direction** notes. Release evidence is separate: source preparation is never proof of deployment.
 
 ## Start here
 
@@ -20,7 +20,7 @@ These are paraphrased requirements from the supplied customer conversation and M
 
 ## Required visual and content direction
 
-Closely follow the reference's composition, proportions, hierarchy and page depth:
+Use this reference architecture as the complete-content baseline, adapting visual composition to each brand profile:
 
 1. White header, compact wordmark, accessible Diensten dropdown, supporting navigation, phone shortcut, rounded gold request CTA.
 2. Compact centred heading above a central two-column booking form and pale benefits panel with a gold top rule, over a photographic navy city background.
@@ -31,11 +31,11 @@ Closely follow the reference's composition, proportions, hierarchy and page dept
 
 Owner correction, 26 December: **decorative arrows and emoji-style icons are prohibited**. Remove Unicode arrow glyphs from links, CSS pseudo-elements, the MCCAI credit and review surfaces. Keep links typographic with subtle underlines and deliberate spacing. Functional controls such as route swapping may use a consistent inline SVG; disclosure state uses a CSS plus/minus, never an emoji glyph. The visual regression rule in docs/taxi_visual_rules.py runs through the existing CI handover check. Do not silently substitute another decorative arrow.
 
-Use self-hosted Inter, navy/white/gold, careful spacing, rounded controls, readable mobile typography, dimensional image/card depth and restrained background motion. Maintain pause controls, reduced-motion handling, keyboard focus, touch targets, visible labels and progressive enhancement. No autoplay audio/video, heavy 3D dependencies, decorative loading blockers or external font trackers. Strong MCC polish includes fast and reliable interactions.
+Use each brand’s recorded palette and display typography with self-hosted Inter for controls; preserve careful spacing, rounded controls, readable mobile typography, dimensional image/card depth and restrained background motion. Maintain pause controls, reduced-motion handling, keyboard focus, touch targets, visible labels and progressive enhancement. No autoplay audio/video, heavy 3D dependencies, decorative loading blockers or external font trackers. Strong MCC polish includes fast and reliable interactions.
 
 Canonical MCC engineering/design instructions are in the authorized [MCC repository AGENTS.md](https://github.com/mariocarloschaves/MCC/blob/main/AGENTS.md) plus [frontend](https://github.com/mariocarloschaves/MCC/blob/main/agent-skills/frontend.md), [performance](https://github.com/mariocarloschaves/MCC/blob/main/agent-skills/performance.md), [design system](https://github.com/mariocarloschaves/MCC/blob/main/docs/design-system.md), [creative quality](https://github.com/mariocarloschaves/MCC/blob/main/docs/creative-quality-standard.md) and [content lifecycle](https://github.com/mariocarloschaves/MCC/blob/main/docs/content-lifecycle.md). Read applicable current instructions when changing the implementation; this handoff records the customer-specific direction.
 
-Roermond's current implementation is the shared layout baseline; previous technical readiness did not establish the owner's visual approval. The seven older ivory/forest/burgundy/editorial layouts are superseded. Their content fields remain useful but do not override the reference composition. Preserve each brand name, region and genuine service differences.
+Latest owner correction: **the seven related websites must not look like copies of Roermondse Taxi or of each other**. Brabotax remains the reference for complete content, service clarity and a usable request journey; it is not an instruction to repeat Roermond's palette and exact composition everywhere. Apply the distinct profiles in [taxi-brand-identities.json](taxi-brand-identities.json), the shared identity component and per-brand CSS under docs/taxi-identities/. Roermond keeps its existing navy/gold visual design. The seven new directions deliberately vary hero composition, palette, display typography, image framing, service layout, page order, wordmark and inner-page styling. Preserve the customer-specific content and request logic; do not restore the earlier sparse templates.
 
 Latest owner correction, 26 December 2026: remove the public footer phrase “Illustratieve AI-sfeerbeelden · Ontwerp door MCC”. Use a discreet “Website door MCCAI” credit linking to https://mccai.nl/ on every page. Keep accurate alt text and media provenance in the project notes; do not describe illustrative material as an actual fleet or location. The owner also rejected the empty white trust/business cards and oversized care icon. Use photographic service panels, tighter mobile spacing, compact assurances, and a dark split-image business section. These corrections extend the Brabotax structure and take precedence over older screenshots.
 
@@ -73,6 +73,8 @@ The business contact already used and approved across the eight sites is +31 6 8
 
 | Area | Edit here | Output |
 | --- | --- | --- |
+| Distinct brand profiles | docs/taxi-brand-identities.json | Palette, hero mode, wordmark, typography direction and homepage sequence per brand |
+| Distinct brand layout/style | docs/taxi_brand_design.py and docs/taxi-identities/ | Seven individual hero compositions and identity.css on all inner pages/404s |
 | Shared asset revision | docs/taxi_site_settings.py | All generators and inspection links; change once and rebuild |
 | Shared inner-page heading | docs/taxi_reference_components.py / intro | Photographic inner headers on all eight sites |
 | Branded recovery pages | docs/taxi_error_page.py | All client and preview 404 pages, each with MCCAI credit |
@@ -140,3 +142,5 @@ The latest design pass extends the shared photographic language to service, book
 No credentials or secrets belong in these public handover documents. Known pending client input is listed above and does not mean the handover documentation is unfinished. Physical-device checks, field performance and owner/client visual acceptance must remain explicitly unverified until actually observed.
 
 Latest focused correction: [arrow-free UI release](taxi-arrow-free-release-2026-12-26.md). Earlier visual records are historical where this explicit prohibition applies.
+
+Latest identity diversification: [seven distinct brand directions](taxi-distinct-identities-2026-12-26.md). This owner correction overrides the earlier instruction to visually match Roermond across all sites. The arrow/emoji prohibition, no empty card stacks and MCCAI footer credit remain in force.

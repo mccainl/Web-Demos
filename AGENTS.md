@@ -6,7 +6,7 @@ Before changing `clients/roermondsetaxi`, the seven taxi client folders listed b
 
 Seven related slugs: `taxihelden`, `taxisevenum`, `taxiarcen24`, `venraysetaxi`, `venlosetaxi`, `groepsvervoer24`, `uitgaansbusje`.
 
-The customer explicitly chose https://www.brabotax.nl/. Closely follow its layout and hierarchy with each customer's own branding/content. Do not revert to the superseded seven unrelated editorial styles. Keep the MCC standard: polished dimensional presentation, restrained accessible animation, high performance, strong mobile usability and complete working navigation.
+The customer explicitly chose https://www.brabotax.nl/. Closely follow its layout and hierarchy with each customer's own branding/content. Latest owner correction: the seven related sites must have distinct identities instead of cloning Roermond. Use docs/taxi-brand-identities.json and docs/taxi-identities/ for their own palettes, hero layouts, type and composition; preserve the reference content depth and working request flows. Do not revive the rejected sparse templates. Keep the MCC standard: polished dimensional presentation, restrained accessible animation, high performance, strong mobile usability and complete working navigation.
 
 Use docs/taxi-projects.json to resolve the exact target and docs/taxi_site_settings.py for the shared asset revision. The all-page review utility and .github/workflows/verify-taxi.yml cover inner pages and generator reproducibility.
 
