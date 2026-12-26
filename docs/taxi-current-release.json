@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "timezone": "Europe/Amsterdam",
-  "sourceCommit": "f14eb8374bbe0b8408f962d4c4ed9a5bb7c8b6ef",
-  "assetRevision": "2026122608",
+  "sourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d",
+  "assetRevision": "2026122701",
   "handoverComplete": true,
   "qualityWorkflow": {
-    "id": 52008636154,
+    "id": 52027367117,
     "conclusion": "success"
   },
   "pagesWorkflow": {
-    "id": 52008636203,
+    "id": 52027367128,
     "conclusion": "success"
   },
   "browserChecks": {
-    "scope": "All eight homepages and new partnership pages at four widths; checks cover document/headline overflow, visible footer partnership link and unpublished tariff gate. Vehicle imagery visually inspected for all eight; actual Roermond partnership domain also inspected. The final group/evening sentence-only refinement was rechecked against served source.",
+    "scope": "24 functional calculations across all eight homepages, tariff pages and booking-page distance prefills; all 24 calculator views inspected at four widths. Actual Roermond and group domains independently returned the correct 10km results. Screenshots reviewed on phone and desktop.",
     "viewportSettings": [
       320,
       390,
@@ -26,16 +26,18 @@
       737,
       1249
     ],
-    "layoutChecks": 64,
+    "functionalChecks": 24,
+    "layoutChecks": 96,
     "reportedIssues": 0,
-    "physicalDeviceTest": false
+    "physicalDeviceTest": false,
+    "runtimeObservation": "No application errors observed in captured browser logs; extension metadata errors were present and excluded."
   },
   "liveChecks": {
     "htmlAndRecoveryPages": 120,
-    "cssJavaScriptFaviconsAndResponsiveImages": 87,
-    "totalByteComparisons": 207,
+    "cssAndJavaScriptFiles": 55,
+    "totalByteComparisons": 175,
     "errors": 0,
-    "notes": "Canonical production URLs, branded nested 404s and all newly generated responsive image files matched source; CSP/noindex policies checked."
+    "notes": "Canonical production URLs, branded nested 404s, served file bytes and existing CSP/noindex policies checked. Media unchanged from the previous verified release."
   },
   "limitations": [
     "Owner/client visual approval remains their decision",
@@ -48,98 +50,113 @@
       "slug": "roermondsetaxi",
       "domain": "roermondsetaxi.nl",
       "projectId": "prj_SENV58rEokHgi0XwG0lkb6f15YK8",
-      "deploymentId": "dpl_EezDVSDsKCJdcJGY9NdYvmUTbfLc",
-      "rollbackDeploymentId": "dpl_74WBDHP3b3kNnyT3RRGHk3cPea89",
+      "deploymentId": "dpl_6DFHrqtnyKEZ7jVnzttBoZyrjqUi",
+      "rollbackDeploymentId": "dpl_EezDVSDsKCJdcJGY9NdYvmUTbfLc",
       "state": "READY",
-      "deploymentSourceCommit": "bd51e38ab5bb81ebb034ccfd7b812008efb14bf9"
+      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
     },
     {
       "slug": "taxihelden",
       "domain": "taxihelden.nl",
       "projectId": "prj_aRiPIk0B5dAhrLXxzzxkzxCcdS1h",
-      "deploymentId": "dpl_FsBr9Cnm2FEq7DADbttGRSG48hND",
-      "rollbackDeploymentId": "dpl_HScTaUq895HHWk252BXVuKJhbdPJ",
+      "deploymentId": "dpl_Fo8cywspoEzxW6EqbKQHhb3Q3Ru9",
+      "rollbackDeploymentId": "dpl_FsBr9Cnm2FEq7DADbttGRSG48hND",
       "state": "READY",
-      "deploymentSourceCommit": "bd51e38ab5bb81ebb034ccfd7b812008efb14bf9"
+      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
     },
     {
       "slug": "taxisevenum",
       "domain": "taxisevenum.nl",
       "projectId": "prj_ZJsFXm4GiJgbeAjvb6wzSI8q75LO",
-      "deploymentId": "dpl_FDQmpsoaL9qjFtf6YHKQdrNFGan9",
-      "rollbackDeploymentId": "dpl_C2zcZczvofePZyqcHmCNffZMyc6G",
+      "deploymentId": "dpl_7evhUrFPKkiXBA9Yu8XxdmEtxKn9",
+      "rollbackDeploymentId": "dpl_FDQmpsoaL9qjFtf6YHKQdrNFGan9",
       "state": "READY",
-      "deploymentSourceCommit": "bd51e38ab5bb81ebb034ccfd7b812008efb14bf9"
+      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
     },
     {
       "slug": "taxiarcen24",
       "domain": "taxiarcen24.nl",
       "projectId": "prj_gDzQBYb2HX8ymJg8yHtftwEMkmsq",
-      "deploymentId": "dpl_DBMRChYyJZ2e3pWvKfHHWbgJZpai",
-      "rollbackDeploymentId": "dpl_4QuusEx2kiiVGFqRcjNjh19pvhKx",
+      "deploymentId": "dpl_5nBLeKUX8eoEWhqykZESaWu7yysv",
+      "rollbackDeploymentId": "dpl_DBMRChYyJZ2e3pWvKfHHWbgJZpai",
       "state": "READY",
-      "deploymentSourceCommit": "bd51e38ab5bb81ebb034ccfd7b812008efb14bf9"
+      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
     },
     {
       "slug": "venraysetaxi",
       "domain": "venraysetaxi.nl",
       "projectId": "prj_Wm2pHQJJIJaPzhPLsB7KqIYXzrBq",
-      "deploymentId": "dpl_2vNKe1cuEhW97P9mGLUAULeXAK7X",
-      "rollbackDeploymentId": "dpl_AMtzFZDeGnyuymwxw6EWZHydkFtU",
+      "deploymentId": "dpl_CR2NQAWLMSsD8r4wpLejV9cdFtpz",
+      "rollbackDeploymentId": "dpl_2vNKe1cuEhW97P9mGLUAULeXAK7X",
       "state": "READY",
-      "deploymentSourceCommit": "bd51e38ab5bb81ebb034ccfd7b812008efb14bf9"
+      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
     },
     {
       "slug": "venlosetaxi",
       "domain": "venlosetaxi.nl",
       "projectId": "prj_3R4Ik1JziWoLL4OJQX05fxmKGkek",
-      "deploymentId": "dpl_FyXdo1sQuC2cbr4vmb3YwQhsBpkA",
-      "rollbackDeploymentId": "dpl_CyqfQtyzfUg4o7JBKCqSNzDUU9qC",
+      "deploymentId": "dpl_HfLxwbkuBCRf9DjbeMALJeaown5o",
+      "rollbackDeploymentId": "dpl_FyXdo1sQuC2cbr4vmb3YwQhsBpkA",
       "state": "READY",
-      "deploymentSourceCommit": "bd51e38ab5bb81ebb034ccfd7b812008efb14bf9"
+      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
     },
     {
       "slug": "groepsvervoer24",
       "domain": "groepsvervoer24.nl",
       "projectId": "prj_tBSlf1RwABpBgCWNhT9LAKJ6a6pb",
-      "deploymentId": "dpl_H5TFWfPbdoytSatA3xYfTTHzUFF7",
-      "rollbackDeploymentId": "dpl_DEsCPwqSVCzsjMNNFvQFyBrMji2K",
+      "deploymentId": "dpl_5fuDJVvy42kn8suyzh3V1WCrCMT4",
+      "rollbackDeploymentId": "dpl_H5TFWfPbdoytSatA3xYfTTHzUFF7",
       "state": "READY",
-      "deploymentSourceCommit": "f14eb8374bbe0b8408f962d4c4ed9a5bb7c8b6ef"
+      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
     },
     {
       "slug": "uitgaansbusje",
       "domain": "uitgaansbusje.nl",
       "projectId": "prj_QoD0AJC68qlngDCA2Vwdw21QTdx9",
-      "deploymentId": "dpl_FTXKiLw2FzAejsdNw65sRKFaNhDX",
-      "rollbackDeploymentId": "dpl_4LcqA1AihT3t3rdt9MtiEqMV72ZZ",
+      "deploymentId": "dpl_BQPan3UaPRiCoYCsyE1XN2mjGxmT",
+      "rollbackDeploymentId": "dpl_FTXKiLw2FzAejsdNw65sRKFaNhDX",
       "state": "READY",
-      "deploymentSourceCommit": "f14eb8374bbe0b8408f962d4c4ed9a5bb7c8b6ef"
+      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
     }
   ],
   "identityRecord": "docs/taxi-distinct-identities-2026-12-26.md",
   "initialIdentityCommit": "69fc7a751b58f793f7d9f6b4fc3a3af809fd8678",
-  "reviewUtilityCommit": "007ca5b07c6093fe4fa43513d18abc6632cedd13",
   "customerUpdateRecord": "docs/taxi-customer-release-2026-12-26.md",
   "fareCalculator": {
-    "published": false,
-    "prepared": "Tested one-way kilometre-entry calculation: 450 cents + 175 cents/km",
-    "pending": [
-      "Customer VAT inclusion answer",
-      "Applicability across eight brands, especially group/night services",
-      "Automatic address-to-road-distance workflow is not implemented"
-    ]
+    "published": true,
+    "vatIncluded": true,
+    "distanceMode": "Visitor-entered one-way kilometres",
+    "local": {
+      "startCents": 450,
+      "perKmCents": 175,
+      "sites": [
+        "roermondsetaxi",
+        "taxihelden",
+        "taxisevenum",
+        "taxiarcen24",
+        "venraysetaxi",
+        "venlosetaxi"
+      ]
+    },
+    "group": {
+      "startCents": 870,
+      "perKmCents": 300,
+      "sites": [
+        "groepsvervoer24",
+        "uitgaansbusje"
+      ]
+    },
+    "automaticAddressRouting": false,
+    "pendingTariffConfirmation": false,
+    "limits": "Return/waiting/stops and availability personally agreed; no automatic reservation/payment/invoice."
   },
   "completionScope": {
     "uniqueImagery": true,
     "whyHeading": true,
     "partnershipPages": true,
     "handover": true,
-    "publicFareCalculator": false
+    "publicFareCalculator": true,
+    "automaticAddressRouting": false
   },
-  "initialCustomerSourceCommit": "bd51e38ab5bb81ebb034ccfd7b812008efb14bf9",
-  "reviewWorkflow": {
-    "id": 52008229270,
-    "conclusion": "success"
-  }
+  "fareReleaseRecord": "docs/taxi-fare-release-2026-12-27.md"
 }
