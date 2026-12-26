@@ -70,6 +70,6 @@ inputs.name.value='   ';form.fire('input');form.fire('submit');
 assert.match(nodes['#booking-error'].textContent,/naam/);assert.equal(nodes['#booking-send'].href,undefined);
 inputs.name.value='Test';inputs.date.value='2026-12-26';inputs.time.value='12:30';form.fire('input');form.fire('submit');
 assert.equal(nodes['#route-step'].hidden,false);assert.equal(nodes['#details-step'].disabled,true);
-console.log(site.slug+' PASS: route → details → review, safe summary, encoded fixed WhatsApp handoff, editing, swap, passenger bounds, invalid/past data, expiry while editing and no request sent.');
+console.log(site.slug+' PASS: route → details → review, safe summary, encoded fixed WhatsApp handoff, editing, swap, passenger selections, later return, group9+, invalid/past data, expiry while editing and no request sent.');
 
 }

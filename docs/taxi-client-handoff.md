@@ -31,6 +31,8 @@ Closely follow the reference's composition, proportions, hierarchy and page dept
 
 Use self-hosted Inter, navy/white/gold, careful spacing, rounded controls, readable mobile typography, dimensional image/card depth and restrained background motion. Maintain pause controls, reduced-motion handling, keyboard focus, touch targets, visible labels and progressive enhancement. No autoplay audio/video, heavy 3D dependencies, decorative loading blockers or external font trackers. Strong MCC polish includes fast and reliable interactions.
 
+Canonical MCC engineering/design instructions are in the authorized [MCC repository AGENTS.md](https://github.com/mariocarloschaves/MCC/blob/main/AGENTS.md) and its frontend, performance, design-system, creative-quality-standard and content-lifecycle documents under docs/. Read applicable current instructions when changing the implementation; this handoff records the customer-specific direction.
+
 Roermond's reviewed implementation is the layout baseline. The seven older ivory/forest/burgundy/editorial layouts are superseded. Their content fields remain useful but do not override the reference composition. Preserve each brand name, region and genuine service differences.
 
 Use original copy and approved/owned media. Do not copy Brabotax's logo, photos, exact copy, testimonials, prices, app, tracking, customer account, dispatch or business claims. The existing OpenAI-generated taxi/city WebPs are illustrative, not verified fleet or town photographs; disclose that. Replace with actual client photography if supplied and authorized.
@@ -57,6 +59,7 @@ The business contact already used and approved across the eight sites is +31 6 8
 - Route → personal details → review → explicit WhatsApp handoff. No request is sent by viewing or submitting the local form.
 - Customer checks the summary and opens WhatsApp; opening transfers the encoded details to WhatsApp, where the visitor must send the message.
 - Fixed approved recipient, safe textContent rendering, bounded inputs, Netherlands-local future pickup time, optional return strictly after departure. Group/night sites accept 9+ **as a request**, not a capacity guarantee.
+- The seven related sites have explicit return-date/time controls. Roermond currently asks visitors to discuss a return directly; do not assume those extra controls already exist on Roermond.
 - Data remains in page memory before the handoff: no local/session storage, analytics, background API submission, database or dispatch service.
 - No automatic distance/fare calculation, instant booking confirmation, Mollie/Stripe payments or automatic invoices. These were discussed as later extensions, and representative concepts were explicitly authorized. Do not present them as implemented.
 - Form stays disabled until scripts attach. Preserve CSP form-action none so a script failure cannot leak addresses through native GET.
