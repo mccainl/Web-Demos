@@ -9,7 +9,7 @@ manifest=json.loads((ROOT/'docs/taxi-projects.json').read_text())
 brief=(ROOT/'docs/taxi-client-handoff.md').read_text()
 assert 'docs/taxi-client-handoff.md' in (ROOT/'AGENTS.md').read_text()
 assert 'docs/taxi-client-handoff.md' in (ROOT/'README.md').read_text()
-for phrase in ['https://www.brabotax.nl/','Website door MCCAI','finish.css','taxi-projects.json','verify-taxi.yml','2026122605']:
+for phrase in ['https://www.brabotax.nl/','Website door MCCAI','finish.css','taxi-projects.json','verify-taxi.yml',VERSION]:
  assert phrase in brief,('missing handoff detail',phrase)
 class Page(HTMLParser):
  def __init__(self):super().__init__();self.h1=0;self.ids=[];self.refs=[];self.credit=False

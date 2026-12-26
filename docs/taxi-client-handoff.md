@@ -118,6 +118,8 @@ Visual refinement record: [26 December owner corrections and release](taxi-visua
 
 ## Current handover delivery
 
+Current verified releases and rollback IDs are in [taxi-current-release.json](taxi-current-release.json).
+
 The handover package is the combination of root AGENTS.md, this brief, taxi-projects.json, the source generators and shared revision, automated checks, and the latest dated release record. The README links this entry point. `.github/workflows/verify-taxi.yml` rebuilds all eight websites, checks their links/labels/brands/footer/indexing, runs the request fixtures and rejects uncommitted generator drift. It does not publish to Vercel.
 
 The review utility offers a site selector (all eight), a page selector (all customer pages and 404; the Roermond owner checklist is review-only), viewport widths and a link to the matching actual domain. Use it for inner pages as well as homepages. Source/preview checks do not prove an actual-domain deployment; retain the live-response comparisons and IDs in the release record.
