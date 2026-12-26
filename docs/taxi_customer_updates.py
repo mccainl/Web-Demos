@@ -21,7 +21,10 @@ def enhance(html,filename,brand):
  html=html.replace('as="image" href="'+IMAGE+'"', 'as="image" href="'+IMAGE+'" imagesrcset="assets/journey-2026122608-640.webp 640w, assets/journey-2026122608-960.webp 960w, '+IMAGE+' 1536w" imagesizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1100px) 50vw, 650px"')
  html=html.replace('src="'+IMAGE+'"', 'src="'+IMAGE+'" srcset="assets/journey-2026122608-640.webp 640w, assets/journey-2026122608-960.webp 960w, '+IMAGE+' 1536w" sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1100px) 50vw, 650px"')
  html=html.replace('</head>',f'<link rel="stylesheet" href="customer.css?v={VERSION}"></head>')
- html=html.replace('<a href="privacy.html"', '<a href="samenwerking.html">Samenwerking</a><a href="privacy.html"',1)
+ head,sep,foot=html.partition('<footer class="footer">')
+ assert sep, 'Expected site footer'
+ html=head+sep+foot.replace('<a href="privacy.html"', '<a href="samenwerking.html">Samenwerking</a><a href="privacy.html"',1)
+ html=html.replace('<em>Goedkopetaxi24.nl</em>', '<em>Goedkope<wbr>taxi24.nl</em>')
  if filename in ['index.html','over-ons.html']:html=html.replace('</main>',partner_strip(brand)+'</main>')
  if filename=='tarieven.html' and FARES['published']:
   html=html.replace('</main>','<div class="container section">'+calculator()+'</div></main>').replace('</head>',f'<script src="fare-calculator.js?v={VERSION}" defer></script></head>')

@@ -18,12 +18,13 @@ for site in projects:
  assert 'Waarom '+site['brand'] in html
  for page in folder.glob('*.html'):
   if page.name=='404.html':continue
-  text=page.read_text();assert 'href="samenwerking.html"' in text,page
+  text=page.read_text();assert 'href="samenwerking.html"' in text.split('<footer class="footer">',1)[1],page
   assert 'taxi-hero.webp' not in text and 'assets/city.webp' not in text,page
   assert 'customer.css?v=' in text,page
   if not config['published']:assert 'id="fare-form"' not in text,page
  p=(folder/'samenwerking.html').read_text()
  assert 'https://goedkopetaxi24.nl/' in p and site['brand'] in p
+ assert '<em>Goedkope<wbr>taxi24.nl</em>' in p
  for css in folder.glob('*.css'):
   assert 'taxi-hero.webp' not in css.read_text() and 'assets/city.webp' not in css.read_text(),css
  assert_clean_ui(folder/'customer.css')
