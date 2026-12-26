@@ -32,7 +32,7 @@ for path in sorted(source.glob('*.html')):
     text=text.replace('</head>',f'<link rel="canonical" href="{canonical}"><meta property="og:url" content="{canonical}"></head>')
     (target/path.name).write_text(text)
     pages.append(canonical)
-for name in ('design.css','app.js','navigation.js','taxi-hero.webp','favicon.svg'):
+for name in ('design.css','finish.css','app.js','navigation.js','taxi-hero.webp','favicon.svg'):
     shutil.copyfile(source/name,target/name)
 shutil.copytree(source/'assets',target/'assets',dirs_exist_ok=True)
 (target/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+domain+'/sitemap.xml\n')

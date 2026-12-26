@@ -24,7 +24,7 @@ Closely follow the reference's composition, proportions, hierarchy and page dept
 
 1. White header, compact wordmark, accessible Diensten dropdown, supporting navigation, phone shortcut, rounded gold request CTA.
 2. Compact centred heading above a central two-column booking form and pale benefits panel with a gold top rule, over a photographic navy city background.
-3. Dark contact feature, then pale trust cards. Trust comes from clear factual process, never invented reviews.
+3. Dark contact feature, then compact trust rows on a warm unified strip. The owner rejected the earlier tall white card stacks on 26 December; that layout is superseded. Trust comes from clear factual process, never invented reviews.
 4. Photo-led bento service cards; substantial tariff explanation; photographic factual band.
 5. Destination links suited to the site's services; local coverage or group pickup planning; practical/business information.
 6. Full-width native FAQ accordions, photographic closing CTA and a complete five-column footer.
@@ -33,9 +33,11 @@ Use self-hosted Inter, navy/white/gold, careful spacing, rounded controls, reada
 
 Canonical MCC engineering/design instructions are in the authorized [MCC repository AGENTS.md](https://github.com/mariocarloschaves/MCC/blob/main/AGENTS.md) and its frontend, performance, design-system, creative-quality-standard and content-lifecycle documents under docs/. Read applicable current instructions when changing the implementation; this handoff records the customer-specific direction.
 
-Roermond's reviewed implementation is the layout baseline. The seven older ivory/forest/burgundy/editorial layouts are superseded. Their content fields remain useful but do not override the reference composition. Preserve each brand name, region and genuine service differences.
+Roermond's current implementation is the shared layout baseline; previous technical readiness did not establish the owner's visual approval. The seven older ivory/forest/burgundy/editorial layouts are superseded. Their content fields remain useful but do not override the reference composition. Preserve each brand name, region and genuine service differences.
 
-Use original copy and approved/owned media. Do not copy Brabotax's logo, photos, exact copy, testimonials, prices, app, tracking, customer account, dispatch or business claims. The existing OpenAI-generated taxi/city WebPs are illustrative, not verified fleet or town photographs; disclose that. Replace with actual client photography if supplied and authorized.
+Latest owner correction, 26 December 2026: remove the public footer phrase “Illustratieve AI-sfeerbeelden · Ontwerp door MCC”. Use a discreet “Website door MCCAI” credit linking to https://mccai.nl/ on every page. Keep accurate alt text and media provenance in the project notes; do not describe illustrative material as an actual fleet or location. The owner also rejected the empty white trust/business cards and oversized care icon. Use photographic service panels, tighter mobile spacing, compact assurances, and a dark split-image business section. These corrections extend the Brabotax structure and take precedence over older screenshots.
+
+Use original copy and approved/owned media. Do not copy Brabotax's logo, photos, exact copy, testimonials, prices, app, tracking, customer account, dispatch or business claims. The existing OpenAI-generated taxi/city WebPs are illustrative, not verified fleet or town photographs; retain that provenance in project notes and accurate image descriptions. Replace with actual client photography if supplied and authorized.
 
 ## Sites and content boundaries
 
@@ -70,12 +72,12 @@ The business contact already used and approved across the eight sites is +31 6 8
 | Area | Edit here | Output |
 | --- | --- | --- |
 | Roermond concept markup | docs/build_roermond_concept.py | concepts/taxi-concept/*.html |
-| Roermond concept behaviour/style | concepts/taxi-concept/app.js, navigation.js, design.css | copied into production by its builder |
+| Roermond concept behaviour/style | concepts/taxi-concept/app.js, navigation.js, design.css, finish.css | copied into production by its builder |
 | Roermond production adaptation | docs/build_roermond_production.py | clients/roermondsetaxi/ (13 public pages) |
 | Seven brands and proposed service text | docs/seven-concept-content.json | consumed by seven-site builder; do not overwrite from old code |
 | Seven page/layout generation | docs/build_seven_concepts.py, docs/taxi_reference_components.py | clients/<seven slugs>/ and matching concepts/<slug>/ |
 | Seven request logic | docs/seven-booking.js | each seven-site app.js |
-| Seven style/navigation baseline | concepts/taxi-concept/design.css, navigation.js plus documented builder adaptations | each seven-site style.css/navigation.js |
+| Seven style/navigation baseline | concepts/taxi-concept/design.css, finish.css, navigation.js plus documented builder adaptations | each seven-site style.css/navigation.js |
 | Customer hub and layout utility | docs/build_concept_hub.py | concepts/taxi-collection/, concepts/taxi-review/ |
 
 Seven site folders contain 13 customer concept pages plus a branded 404. They remain marked concept/noindex while customer service copy, business details and final approval are pending. Roermond production is separate, indexable and excludes review utilities/owner checklist. Do not accidentally enable indexing on seven concepts or copy concept status into Roermond production.
@@ -106,3 +108,5 @@ Release safely: verify exact project/team/domain and existing rollback deploymen
 A complete, working, deployed concept can be sent for feedback. Final service wording, precise work areas, reachability, actual photos, legal identity/privacy retention/terms and operational pricing still require the customer's input/approval. Those dependencies must not prevent preparing a polished concept, and must not be silently presented as confirmed facts. Physical iPhone/Safari testing and real-world performance metrics require separate observation; browser width simulation is not evidence of those.
 
 Current release evidence: [Roermond production release](roermondsetaxi-production-release-2026-12-26.md) and [seven-site release](seven-taxi-concepts.md). Read them before claiming a live version is verified.
+
+Visual refinement record: [26 December owner corrections and release](taxi-visual-refinement-2026-12-26.md). The shared finish.css deliberately replaces the sparse card styling; do not remove it or reintroduce the old footer when rebuilding.

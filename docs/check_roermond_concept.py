@@ -44,7 +44,8 @@ for name,p in pages.items():
             assert unquote(u.fragment) in pages[target.name].ids, (name,ref,'missing anchor')
     text = p.path.read_text()
     assert 'goedkopetaxi24.nl' not in text
-    assert 'Illustratieve AI-sfeerbeelden' in text
+    assert 'Illustratieve AI-sfeerbeelden' not in text
+    assert 'Website door <strong>MCCAI</strong>' in text and 'https://mccai.nl/' in text
 assert len(pages) == (13 if production else 14), len(pages)
 if production:
     for name,p in pages.items():

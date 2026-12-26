@@ -36,7 +36,12 @@ for s in sites:
  assert any(h['key']=='X-Robots-Tag' and 'noindex' in h['value'] for h in cfg['headers'][0]['headers'])
  # Validate all detail pages and relative destinations, not only the homepage.
  for html in f.glob('*.html'):
-  q=Page();q.feed(html.read_text());assert q.h1==1 and len(q.ids)==len(set(q.ids)),html
+  content=html.read_text()
+  if html.name!='404.html':
+   assert 'Illustratieve AI-sfeerbeelden' not in content
+   assert 'Website door <strong>MCCAI</strong>' in content
+   assert 'finish.css?v=2026122604' in content
+  q=Page();q.feed(content);assert q.h1==1 and len(q.ids)==len(set(q.ids)),html
   for href in q.links:
    local=href.split('?')[0].split('#')[0]
    if local and not local.startswith(('http:','https:','tel:','mailto:')): assert (f/local).exists(),(html,href)
