@@ -20,7 +20,7 @@ const nodes=Object.fromEntries(ids.map(id=>['#'+id,new Element()]));
 const form=nodes['#booking-form'];form.elements={namedItem:name=>inputs[name]};
 const document={querySelector:s=>nodes[s],createElement:()=>new Element()};
 class FixedDate extends Date {constructor(...args){super(...(args.length?args:['2026-12-26T12:00:00Z']));}}
-vm.runInNewContext(fs.readFileSync(__dirname+'/../concepts/taxi-concept/app.js','utf8'),{document,Date:FixedDate,Intl,Map,Number,String,encodeURIComponent});
+vm.runInNewContext(fs.readFileSync(process.argv[2] || __dirname+'/../concepts/taxi-concept/app.js','utf8'),{document,Date:FixedDate,Intl,Map,Number,String,encodeURIComponent});
 assert.equal(nodes['#booking-fields'].disabled,false);
 assert.equal(nodes['#route-step'].hidden,false);
 assert.equal(nodes['#details-step'].disabled,true);

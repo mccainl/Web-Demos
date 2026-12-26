@@ -1,202 +1,127 @@
-/* Ride requests stay in this page until the visitor chooses to open WhatsApp. */
+/* Dependency-free two-stage request. No data leaves this page until the visitor opens WhatsApp. */
 (() => {
   'use strict';
-  const form = document.querySelector('#booking-form');
+  const $ = selector => document.querySelector(selector);
+  const form = $('#booking-form');
   if (!form) return;
-  const fields = document.querySelector('#booking-fields');
-  const review = document.querySelector('#booking-review');
-  const summary = document.querySelector('#booking-summary');
-  const send = document.querySelector('#booking-send');
-  const error = document.querySelector('#booking-error');
-  const date = form.elements.namedItem('date');
-  const time = form.elements.namedItem('time');
-  const service = form.elements.namedItem('service');
-  const serviceNames = new Map([
-    ['region', 'Regulier taxivervoer'], ['airport', 'Luchthavenvervoer'],
-    ['business', 'Zakelijk vervoer'], ['care', 'Zorgvervoer']
-  ]);
+  const fields = $('#booking-fields');
+  const routeStep = $('#route-step');
+  const detailsStep = $('#details-step');
+  const review = $('#booking-review');
+  const summary = $('#booking-summary');
+  const send = $('#booking-send');
+  const error = $('#booking-error');
+  const next = $('#booking-next');
+  const input = name => form.elements.namedItem(name);
+  const serviceNames = new Map([['region','Regulier taxivervoer'],['airport','Luchthavenvervoer'],['business','Zakelijk vervoer'],['care','Zorgvervoer']]);
+  let phase = 'route';
   function dutchNow() {
-    const parts = new Intl.DateTimeFormat('en-GB', {
-      timeZone: 'Europe/Amsterdam', year: 'numeric', month: '2-digit', day: '2-digit',
-      hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
-    }).formatToParts(new Date());
+    const parts = new Intl.DateTimeFormat('en-GB', {timeZone:'Europe/Amsterdam',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
     const part = name => parts.find(item => item.type === name).value;
-    return part('year') + '-' + part('month') + '-' + part('day') + 'T' + part('hour') + ':' + part('minute');
+    return part('year')+'-'+part('month')+'-'+part('day')+'T'+part('hour')+':'+part('minute');
   }
-  function invalidateReview() {
-    review.hidden = true;
+  const clean = name => input(name).value.trim().replace(/\s+/gu,' ');
+  function clearReview() {
     send.removeAttribute('href');
     summary.replaceChildren();
+    review.hidden = true;
     error.hidden = true;
-    date.setCustomValidity('');
-    time.setCustomValidity('');
+    for (const name of ['pickup','destination','date','time','passengers','name','service']) input(name).setCustomValidity('');
   }
-  function fail(message, input) {
+  function setPhase(value) {
+    phase = value;
+    form.hidden = value === 'review';
+    routeStep.hidden = value !== 'route';
+    detailsStep.hidden = value !== 'details';
+    detailsStep.disabled = value !== 'details';
+    next.textContent = value === 'route' ? 'Verder met mijn rit' : 'Controleer mijn ritaanvraag';
+    for (const key of ['route','details','review']) {
+      const marker = $('#progress-'+key);
+      if (key === value) marker.setAttribute('aria-current','step');
+      else marker.removeAttribute('aria-current');
+    }
+  }
+  function fail(message, element) {
     error.textContent = message;
     error.hidden = false;
-    input.focus();
+    element.setCustomValidity(message);
+    element.reportValidity();
+    element.focus();
+    return false;
   }
-  form.addEventListener('input', invalidateReview);
-  form.addEventListener('change', invalidateReview);
+  function validateRoute() {
+    input('date').min = dutchNow().slice(0,10);
+    for (const [name,message] of [['pickup','Vul je ophaaladres in.'],['destination','Vul je bestemming in.']]) {
+      if (!clean(name)) return fail(message,input(name));
+    }
+    for (const name of ['pickup','destination','date','time','passengers']) {
+      if (!input(name).reportValidity()) { input(name).focus(); return false; }
+    }
+    if (!/^[1-8]$/.test(clean('passengers'))) return fail('Kies het aantal personen (1 tot en met 8).',input('passengers'));
+    if ((input('date').value+'T'+input('time').value) <= dutchNow()) return fail('Kies een datum en tijd in de toekomst (Nederlandse tijd).',input('time'));
+    return true;
+  }
+  function syncPassengers() {
+    const number = Number(input('passengers').value);
+    $('#passengers-less').disabled = number <= 1;
+    $('#passengers-more').disabled = number >= 8;
+  }
+  form.addEventListener('input', () => { clearReview(); syncPassengers(); });
+  form.addEventListener('change', () => { clearReview(); syncPassengers(); });
   form.addEventListener('submit', event => {
     event.preventDefault();
-    invalidateReview();
-    const now = dutchNow();
-    date.min = now.slice(0, 10);
-    if (!form.reportValidity()) return;
-    const clean = name => form.elements.namedItem(name).value.trim().replace(/\s+/gu, ' ');
-    const pickup = clean('pickup');
-    const destination = clean('destination');
-    const name = clean('name');
-    if (!pickup) return fail('Vul je ophaaladres in.', form.elements.namedItem('pickup'));
-    if (!destination) return fail('Vul je bestemming in.', form.elements.namedItem('destination'));
-    if (!name) return fail('Vul je naam in.', form.elements.namedItem('name'));
-    if ((date.value + 'T' + time.value) <= now) {
-      time.setCustomValidity('Kies een datum en tijd in de toekomst (Nederlandse tijd).');
-      time.reportValidity();
+    clearReview();
+    // Revalidate the route even when the visitor has spent time on the details step.
+    if (phase === 'details') {
+      // Make any newly invalid route field focusable before native validity feedback.
+      routeStep.hidden = false;
+      if (!validateRoute()) { setPhase('route'); return; }
+      routeStep.hidden = true;
+    } else if (!validateRoute()) return;
+    if (phase === 'route') {
+      $('#details-route').textContent = clean('pickup')+' — '+clean('destination');
+      setPhase('details');
+      input('name').focus();
       return;
     }
-    if (!serviceNames.has(service.value)) return fail('Kies een soort vervoer.', service);
-    const passengers = clean('passengers');
-    if (!/^[1-8]$/.test(passengers)) return fail('Kies het aantal personen (1 tot en met 8).', form.elements.namedItem('passengers'));
-    const readableDate = date.value.split('-').reverse().join('-');
-    const rows = [
-      ['Ophaaladres', pickup], ['Bestemming', destination],
-      ['Datum en tijd', readableDate + ' om ' + time.value + ' (Nederlandse tijd)'],
-      ['Personen', passengers], ['Vervoer', serviceNames.get(service.value)], ['Naam', name]
-    ];
-    rows.forEach(([label, value]) => {
+    if (!clean('name')) return fail('Vul je naam in.',input('name'));
+    if (!input('name').reportValidity()) return;
+    if (!serviceNames.has(input('service').value)) return fail('Kies een soort vervoer.',input('service'));
+    const rows = [['Ophaaladres',clean('pickup')],['Bestemming',clean('destination')],['Datum en tijd',input('date').value.split('-').reverse().join('-')+' om '+input('time').value+' (Nederlandse tijd)'],['Personen',clean('passengers')],['Vervoer',serviceNames.get(input('service').value)],['Naam',clean('name')]];
+    for (const [label,value] of rows) {
       const term = document.createElement('dt');
       const detail = document.createElement('dd');
       term.textContent = label;
       detail.textContent = value;
-      summary.append(term, detail);
-    });
-    const message = 'Ritaanvraag via Roermondsetaxi.nl\n\n' + rows.map(([label, value]) => label + ': ' + value).join('\n') + '\n\nGraag ontvang ik de ritprijs en een bevestiging van beschikbaarheid. Deze aanvraag is nog geen bevestigde reservering.';
-    send.href = 'https://wa.me/31687511403?text=' + encodeURIComponent(message);
+      summary.append(term,detail);
+    }
+    const message = 'Ritaanvraag via Roermondsetaxi.nl\n\n'+rows.map(([label,value])=>label+': '+value).join('\n')+'\n\nGraag ontvang ik de ritprijs en een bevestiging van beschikbaarheid. Deze aanvraag is nog geen bevestigde reservering.';
+    send.href = 'https://wa.me/31687511403?text='+encodeURIComponent(message);
+    setPhase('review');
     review.hidden = false;
-    document.querySelector('#booking-review-title').focus();
+    $('#booking-review-title').focus();
   });
-  document.querySelector('#booking-edit').addEventListener('click', () => {
-    invalidateReview();
-    form.elements.namedItem('pickup').focus();
+  function editRoute() { clearReview(); setPhase('route'); input('pickup').focus(); }
+  $('#booking-back').addEventListener('click',editRoute);
+  $('#booking-edit').addEventListener('click',editRoute);
+  $('#swap-route').addEventListener('click',() => {
+    const old = input('pickup').value;
+    input('pickup').value = input('destination').value;
+    input('destination').value = old;
+    clearReview();
+    input('pickup').focus();
   });
-  document.querySelectorAll('[data-service]').forEach(button => button.addEventListener('click', () => {
-    if (serviceNames.has(button.dataset.service)) {
-      service.value = button.dataset.service;
-      invalidateReview();
-    }
-  }));
-  service.addEventListener('change', () => {
-    const button = document.querySelector('[data-service="' + service.value + '"]');
-    if (button) button.click();
-  });
-  // Enable only after handlers are attached; a script failure must never submit a GET with trip details.
-  date.min = dutchNow().slice(0, 10);
+  for (const [id,delta] of [['passengers-less',-1],['passengers-more',1]]) {
+    $('#'+id).addEventListener('click',()=>{
+      const current = Number(input('passengers').value);
+      input('passengers').value = String(Math.max(1,Math.min(8,(Number.isFinite(current)?current:1)+delta)));
+      clearReview(); syncPassengers();
+    });
+  }
+  // Enable only after handlers attach. No-JS/script failure cannot submit addresses via native GET.
+  form.noValidate = true;
+  input('date').min = dutchNow().slice(0,10);
+  setPhase('route');
+  syncPassengers();
   fields.disabled = false;
-})();
-
-(() => {
-  'use strict';
-  const $ = (s) => document.querySelector(s);
-  const reduced = typeof window.matchMedia === 'function' ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: true };
-  const menuButton = $('.menu-toggle');
-  const menu = $('#mobile-menu');
-  if (!menuButton || !menu) return;
-  function closeMenu() { menu.hidden = true; menuButton.setAttribute('aria-expanded', 'false'); menuButton.setAttribute('aria-label', 'Menu openen'); }
-  menuButton.addEventListener('click', () => { const open = menu.hidden; menu.hidden = !open; menuButton.setAttribute('aria-expanded', String(open)); menuButton.setAttribute('aria-label', open ? 'Menu sluiten' : 'Menu openen'); });
-  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { closeMenu(); menuButton.focus(); } });
-  const scene = $('.scene');
-  const hero = $('.hero');
-  const pause = $('.motion-control');
-  if (!scene || !hero || !pause) return;
-  let paused = false, inView = true, frame = 0, last = 0, pointerX = 0, pointerY = 0, travel = 0;
-  function resetMotion() { scene.style.setProperty('--scene-x', '0px'); scene.style.setProperty('--scene-y', '0px'); scene.style.setProperty('--travel', '0px'); }
-  function canMove() { return !paused && !reduced.matches && inView && !document.hidden; }
-  function tick(now) {
-    frame = 0;
-    if (!canMove()) return;
-    if (now - last > 32) {
-      const touch = window.matchMedia('(pointer: coarse)').matches;
-      const drift = Math.sin(now / 4500) * (touch ? 1 : 3);
-      scene.style.setProperty('--scene-x', `${(pointerX + drift).toFixed(2)}px`);
-      scene.style.setProperty('--scene-y', `${(pointerY + Math.cos(now / 5500) * 1.3).toFixed(2)}px`);
-      scene.style.setProperty('--travel', `${travel.toFixed(1)}px`);
-      last = now;
-    }
-    frame = requestAnimationFrame(tick);
-  }
-  function syncMotion() { if (frame) { cancelAnimationFrame(frame); frame = 0; } if (canMove()) frame = requestAnimationFrame(tick); }
-  hero.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse' || !canMove()) return; const b = hero.getBoundingClientRect(); pointerX = (e.clientX / b.width - .5) * 12; pointerY = ((e.clientY - b.top) / b.height - .5) * 6; });
-  hero.addEventListener('pointerleave', () => { pointerX = 0; pointerY = 0; });
-  pause.addEventListener('click', () => { paused = !paused; pause.setAttribute('aria-pressed', String(paused)); pause.textContent = paused ? 'Beweging hervatten' : 'Beweging pauzeren'; if (paused) resetMotion(); syncMotion(); });
-  function updateTravel() { travel = Math.min(300, Math.max(0, -hero.getBoundingClientRect().top)); }
-  document.addEventListener('scroll', () => { if (inView) updateTravel(); }, { passive: true });
-  document.addEventListener('visibilitychange', syncMotion);
-  function onReducedChange() { resetMotion(); syncMotion(); }
-  if (typeof reduced.addEventListener === 'function') reduced.addEventListener('change', onReducedChange);
-  else if (typeof reduced.addListener === 'function') reduced.addListener(onReducedChange);
-  updateTravel();
-  if ('IntersectionObserver' in window) {
-    const sceneObserver = new IntersectionObserver(entries => { inView = entries[0].isIntersecting; syncMotion(); });
-    sceneObserver.observe(hero);
-    if (!reduced.matches) {
-      const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); } }), { threshold: .12 });
-      document.querySelectorAll('.introduction,.section-heading,.care-heading,.timeline article,.faq-section>div:first-child,.closing-content').forEach(el => { el.classList.add('reveal-ready'); revealObserver.observe(el); });
-    }
-  }
-  syncMotion();
-  const services = {
-  "region": {
-    "kicker": "DICHTBIJ. GOED GEREGELD.",
-    "title": "Regulier taxivervoer.",
-    "description": "Snel en veilig van A naar B binnen Roermond en alle omliggende dorpen en steden.",
-    "preview": "Van A naar B.",
-    "position": "50% 65%",
-    "scale": 1
-  },
-  "airport": {
-    "kicker": "EEN ONTSPANNEN BEGIN VAN JE REIS.",
-    "title": "Luchthavenvervoer (Airport Service).",
-    "description": "Begin je vakantie of zakenreis ontspannen. Wij brengen je stipt op tijd naar onder andere Eindhoven Airport, Maastricht Aachen Airport, Düsseldorf, Weeze, Schiphol en Brussel.",
-    "preview": "Ontspannen vertrekken.",
-    "previewDescription": "Naar Eindhoven, Maastricht Aachen, Düsseldorf, Weeze, Schiphol of Brussel.",
-    "position": "35% 52%",
-    "scale": 1.12
-  },
-  "business": {
-    "kicker": "RUIMTE VOOR JOUW WERKDAG.",
-    "title": "Zakelijk vervoer.",
-    "description": "Representatief en comfortabel vervoer voor jou en je zakelijke relaties, zodat je onderweg rustig kunt doorwerken.",
-    "preview": "Zakelijk op weg.",
-    "position": "72% 45%",
-    "scale": 1.16
-  },
-  "care": {
-    "kicker": "MET GEDULD EN AANDACHT.",
-    "title": "Zorgvervoer.",
-    "description": "Betrouwbaar, geduldig en veilig vervoer van en naar het ziekenhuis, de huisarts of andere zorginstellingen.",
-    "preview": "Zorgzaam onderweg.",
-    "position": "48% 58%",
-    "scale": 1.06
-  }
-};
-  document.querySelectorAll('[data-service]').forEach(button => button.addEventListener('click', () => {
-    const data = services[button.dataset.service];
-    if (!data) return;
-    document.querySelectorAll('[data-service]').forEach(other => other.setAttribute('aria-pressed', String(other.dataset.service === button.dataset.service)));
-    $('#service-kicker').textContent = data.kicker;
-    $('#service-title').textContent = data.title;
-    $('#service-description').textContent = data.description;
-    $('#choice-name').textContent = data.preview;
-    $('#choice-description').textContent = data.previewDescription || data.description;
-    $('.choice-preview img').style.objectPosition = data.position;
-    const photo = $('.service-image img');
-    photo.style.objectPosition = data.position;
-    photo.style.transform = 'scale(' + data.scale + ')';
-    const copy = $('.service-copy');
-    copy.classList.remove('changing');
-    requestAnimationFrame(() => copy.classList.add('changing'));
-  }));
 })();
