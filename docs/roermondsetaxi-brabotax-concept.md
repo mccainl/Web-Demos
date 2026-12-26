@@ -1,5 +1,17 @@
 # Roermondse Taxi — Brabotax reference revision
 
+## 26 December: closer visual alignment requested by owner
+
+The owner clarified that broad inspiration was insufficient and explicitly requested a substantially closer Brabotax layout. Re-inspected the reference's live hero, services and footer in Chrome. This revision replaces the editorial split hero with a compact centred heading above a 900 px two-column booking/benefits panel, with white form and pale benefit surface, gold top edge, photograph and navy overlay. It replaces oversized serif headings with a restrained sans-serif hierarchy. The R wordmark, business contact and navy/gold Roermondse Taxi identity remain.
+
+Header: white full-width navigation, native accessible service dropdown, business/tariffs/area/about/contact destinations, telephone shortcut and primary taxi-request button. Mobile navigation exposes the same destinations. Shared header/footer and typography apply to all fourteen pages.
+
+Home order: booking/benefits → dark contact feature → pale trust cards → photo-led service bento → tariffs explanation → photographic factual summary → six airport destinations → local coverage → business transport → full-width FAQ → photographic closing action → five-column footer. Reference-only app, reviews, discount, fleet-capacity, dispatch, tracking, invoice and payment claims have not been fabricated. The dark contact section occupies the reference app section's compositional role with real phone/WhatsApp actions. Trust cards use supported service information instead of invented testimonials.
+
+The form now collects route/time/passengers, then name/service, then presents the review. It includes a real address-swap control, bounded passenger stepper, Amsterdam-local future-time validation on both stages, safe text-only summary, fixed encoded WhatsApp destination, editable preserved values and stale-link clearing. It remains disabled until handlers attach, with a no-script contact fallback. No network request, storage, third-party script, generated media or package was added. Existing OpenAI-generated photos remain illustrative. No video model or paid generation was selected.
+
+Static checks passed for all fourteen pages; both JavaScript files pass node --check. New synthetic two-stage tests cover progression, review, edit, swap, passenger bounds, invalid/past data, expiry while editing and safe WhatsApp encoding. Existing production booking tests also pass. Production/Vercel/domain settings and the other seven sites remain outside this concept revision. Final browser/deployment verification follows below when observed.
+
 25 December 2026. Owner requested implementing the reviewed plan and showing the updated concept.
 
 ## Scope and sources

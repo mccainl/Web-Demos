@@ -26,6 +26,22 @@
     }
   }
 
+  const serviceMenu = document.querySelector('.nav-services');
+  if (serviceMenu) {
+    document.addEventListener('click', event => {
+      if (!serviceMenu.contains(event.target)) serviceMenu.open = false;
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && serviceMenu.open) {
+        serviceMenu.open = false;
+        serviceMenu.querySelector('summary').focus();
+      }
+    });
+    serviceMenu.addEventListener('focusout', event => {
+      if (!serviceMenu.contains(event.relatedTarget)) serviceMenu.open = false;
+    });
+  }
+
   const form = document.querySelector('#booking-form');
   if (form) {
     const params = new URLSearchParams(location.search);
