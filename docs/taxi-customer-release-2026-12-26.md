@@ -33,3 +33,34 @@ This release completes heading/partnership/imagery work. It does **not** complet
 Local checks cover every page, unique media across brands, responsive asset presence, partnership links, heading corrections, no decorative arrows/emoji, tariff gate, request fixtures and all generators. Each site now contains 14 public pages plus a branded 404. Deployment/source IDs, live-file comparisons and browser observations will be recorded after publication in this record and taxi-current-release.json. Existing DNS/mail/security settings must remain unchanged.
 
 The review does not certify subjective beauty, physical iPhone/Safari behaviour, field performance or the customer's final business details. External platform uptime was not established by the research tool; the domain is linked as explicitly supplied by the customer.
+
+
+## Production release
+
+Production source commit: `bd51e38ab5bb81ebb034ccfd7b812008efb14bf9`. GitHub taxi verification `52007772940` and Pages publication `52007772967` succeeded. Review-only cache refresh commit: `007ca5b07c6093fe4fa43513d18abc6632cedd13`; production files do not change in that commit.
+
+All eight Vercel deployments reached READY with actual custom-domain aliases and no alias errors. 207 live responses matched the source: 120 HTML/recovery pages plus 87 CSS/JavaScript/favicon/responsive image assets. Canonical clean URLs and branded nested 404 responses were checked. Existing content-security/indexing policies remain intact. No DNS, mail, payment, account protection or request-recipient changes were made.
+
+| Domain | Production deployment | Previous deployment for rollback |
+| --- | --- | --- |
+| https://roermondsetaxi.nl | `dpl_EezDVSDsKCJdcJGY9NdYvmUTbfLc` | `dpl_74WBDHP3b3kNnyT3RRGHk3cPea89` |
+| https://taxihelden.nl | `dpl_FsBr9Cnm2FEq7DADbttGRSG48hND` | `dpl_HScTaUq895HHWk252BXVuKJhbdPJ` |
+| https://taxisevenum.nl | `dpl_FDQmpsoaL9qjFtf6YHKQdrNFGan9` | `dpl_C2zcZczvofePZyqcHmCNffZMyc6G` |
+| https://taxiarcen24.nl | `dpl_DBMRChYyJZ2e3pWvKfHHWbgJZpai` | `dpl_4QuusEx2kiiVGFqRcjNjh19pvhKx` |
+| https://venraysetaxi.nl | `dpl_2vNKe1cuEhW97P9mGLUAULeXAK7X` | `dpl_AMtzFZDeGnyuymwxw6EWZHydkFtU` |
+| https://venlosetaxi.nl | `dpl_FyXdo1sQuC2cbr4vmb3YwQhsBpkA` | `dpl_CyqfQtyzfUg4o7JBKCqSNzDUU9qC` |
+| https://groepsvervoer24.nl | `dpl_H5TFWfPbdoytSatA3xYfTTHzUFF7` | `dpl_DEsCPwqSVCzsjMNNFvQFyBrMji2K` |
+| https://uitgaansbusje.nl | `dpl_FTXKiLw2FzAejsdNw65sRKFaNhDX` | `dpl_4LcqA1AihT3t3rdt9MtiEqMV72ZZ` |
+
+Prepared code/security review scope: original Python templates, CSS, vanilla JS arithmetic, static generated pages and WebP assets. No added executable dependencies, third-party scripts, credentials, application cryptography, certificates, address API calls or payment services. Input validation uses bounded decimal parsing; output uses textContent. Existing TLS validation and CSP are retained. The SHA identifiers record file/deployment identity, not a security guarantee. This is a scoped review, not certification of the whole repository.
+
+
+## Final observations
+
+- 64 focused browser checks: all eight homepages and partnership pages at 320, 390, 768 and 1280 settings (effective iframe widths 289, 359, 737 and 1249). No document or H1 overflow, required footer link present and pending fare UI unpublished. These are browser layout checks, not physical-device certification.
+- Screenshots reviewed across the eight distinct imagery directions, Roermond's new partnership page on its actual domain, and small-phone partnership/Helden layouts. Two initially found issues — footer placement in booking pages and long heading wrapping — were fixed before the production release. The review utility's cache key was refreshed so an older preview does not hide those corrections.
+- Group/evening partnership introductions received a final sentence-only polish in `f14eb8374bbe0b8408f962d4c4ed9a5bb7c8b6ef`; both sites were redeployed READY and their served partnership pages re-matched to source. Other six production folders are byte-identical to `bd51e38ab5bb81ebb034ccfd7b812008efb14bf9`. Per-deployment source commits are in taxi-current-release.json.
+- Taxi verification for final copy commit: `52008636154` succeeded. The refreshed review Pages workflow `52008229270` succeeded. No real request, customer message, payment, invoice or dispatch event was sent.
+- Public calculator activation is still pending. The arithmetic code is prepared and tested; VAT/group rules and automatic address routing must not be represented as complete.
+
+Final copy Pages workflow `52008636203` also completed successfully. The media manifest preserves all eight executed generation prompts, exposed parameters, conversion settings and file hashes for future handover.

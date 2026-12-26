@@ -7,7 +7,14 @@
     "dimensions": "1536x1024",
     "bytes": 128040,
     "sha256": "6241b51be44ef290d0879d63cf023c4ffea074f8293ee7a9404164b532bda8c8",
-    "illustrative": true
+    "illustrative": true,
+    "prompt": "Create one original luxury editorial automotive photograph for Roermondse Taxi website, landscape 3:2, 1536 by 1024 composition. A graphite executive fastback taxi, different from a Mercedes S-Class, discreet unbranded car with no readable logo and no license plate text, stationary at a quiet riverside plaza in a plausible small Limburg town at blue hour. Limestone paving, river reflections and contemporary glass in background, absolutely no Amsterdam canals or recognizable fake landmarks. Low three-quarter rear-side view, vehicle on right half, cinematic navy shadows and warm brass reflections, premium natural photography, realistic proportions, not a 3D render. No people, text, watermarks, labels or graphics. This is illustrative advertising art, not a claim about a real fleet. Beautiful full-bleed photograph, no borders or collage.",
+    "parameters": {
+      "transparent_background": false,
+      "modelVersion": "Not exposed by subscription tool",
+      "seed": "Not exposed"
+    },
+    "webpConversion": "ImageMagick; strip metadata; quality 80; original 1536x1024 with 640/960px derivatives"
   },
   {
     "slug": "taxihelden",
@@ -17,7 +24,14 @@
     "dimensions": "1536x1024",
     "bytes": 270988,
     "sha256": "0677e6523c9c7ee4edd759dbd5d579f64b91b99d10b5482e3e6091e0d9277ac7",
-    "illustrative": true
+    "illustrative": true,
+    "prompt": "Create one original premium editorial automotive photograph, landscape 3:2, 1536 by 1024 composition for a Dutch taxi website. A bronze/olive European station wagon taxi with slim roof lamp, front three-quarter view on left half, parked along a rural tree-lined lane near rolling fields, early golden morning, mist, warm cream and forest greens. No city buildings or canals. An elegant quiet countryside transport story. No people, logos, readable plates, text, watermarks or graphics. Perfect vehicle proportions and realistic reflections, natural high-end photography, not a 3D render. Vehicle fully visible with breathing room, atmospheric setting. Illustrative transport art, not documentary fleet photography. Full bleed, no collage or border.",
+    "parameters": {
+      "transparent_background": false,
+      "modelVersion": "Not exposed by subscription tool",
+      "seed": "Not exposed"
+    },
+    "webpConversion": "ImageMagick; strip metadata; quality 80; original 1536x1024 with 640/960px derivatives"
   },
   {
     "slug": "taxisevenum",
@@ -27,7 +41,14 @@
     "dimensions": "1536x1024",
     "bytes": 290078,
     "sha256": "9c302266893138d74d323ee22f0b88b8407fb7a3da1714b6d041c90c8431064d",
-    "illustrative": true
+    "illustrative": true,
+    "prompt": "Create one original premium editorial automotive photograph, landscape 3:2, 1536 by 1024 composition for a Dutch taxi website. A pearl-white compact modern hybrid crossover taxi with discreet roof lamp, clean side profile parked by a woodland garden path, soft spring daylight, sage greenery, glass reflections. Airy photographic feel, not countryside road, no city canal or urban buildings. No people, logos, readable plates, text, watermarks or graphics. Perfect vehicle proportions and realistic reflections, natural high-end photography, not a 3D render. Vehicle fully visible with breathing room, atmospheric setting. Illustrative transport art, not documentary fleet photography. Full bleed, no collage or border.",
+    "parameters": {
+      "transparent_background": false,
+      "modelVersion": "Not exposed by subscription tool",
+      "seed": "Not exposed"
+    },
+    "webpConversion": "ImageMagick; strip metadata; quality 80; original 1536x1024 with 640/960px derivatives"
   },
   {
     "slug": "taxiarcen24",
@@ -37,7 +58,14 @@
     "dimensions": "1536x1024",
     "bytes": 302958,
     "sha256": "df11340d82f4bdfabb16625767bab59fb308739585c4e0f8d69c3d51915a14f6",
-    "illustrative": true
+    "illustrative": true,
+    "prompt": "Create one original premium editorial automotive photograph, landscape 3:2, 1536 by 1024 composition for a Dutch taxi website. A silver refined European estate taxi with small unbranded roof lamp, viewed from slightly above at an angle on an elegant circular gravel hotel entrance with burgundy brick walls and ornamental trees, dusk warm window lights, editorial hospitality photography. No river, canal or Amsterdam architecture. No people, logos, readable plates, text, watermarks or graphics. Perfect vehicle proportions and realistic reflections, natural high-end photography, not a 3D render. Vehicle fully visible with breathing room, atmospheric setting. Illustrative transport art, not documentary fleet photography. Full bleed, no collage or border.",
+    "parameters": {
+      "transparent_background": false,
+      "modelVersion": "Not exposed by subscription tool",
+      "seed": "Not exposed"
+    },
+    "webpConversion": "ImageMagick; strip metadata; quality 80; original 1536x1024 with 640/960px derivatives"
   },
   {
     "slug": "venraysetaxi",
@@ -47,7 +75,14 @@
     "dimensions": "1536x1024",
     "bytes": 251770,
     "sha256": "b17d17cf4779553adb502a244b1c8368e33711c8d856b53d05389e832b45176f",
-    "illustrative": true
+    "illustrative": true,
+    "prompt": "Create one original premium editorial automotive photograph, landscape 3:2, 1536 by 1024 composition for a Dutch taxi website. A deep cobalt blue electric taxi hatchback with discreet roof lamp, wide composition low front-side angle at a clean modern railway forecourt, cool early morning light and structured steel-and-glass station canopy. Ice-blue palette, crisp architectural lines. No canals or hotel. No people, logos, readable plates, text, watermarks or graphics. Perfect vehicle proportions and realistic reflections, natural high-end photography, not a 3D render. Vehicle fully visible with breathing room, atmospheric setting. Illustrative transport art, not documentary fleet photography. Full bleed, no collage or border.",
+    "parameters": {
+      "transparent_background": false,
+      "modelVersion": "Not exposed by subscription tool",
+      "seed": "Not exposed"
+    },
+    "webpConversion": "ImageMagick; strip metadata; quality 80; original 1536x1024 with 640/960px derivatives"
   },
   {
     "slug": "venlosetaxi",
@@ -57,7 +92,14 @@
     "dimensions": "1536x1024",
     "bytes": 202806,
     "sha256": "d5eacc76e20338969e7019b76d3ae73c9bf3a33722cb5a65004c7bc9e40e4e85",
-    "illustrative": true
+    "illustrative": true,
+    "prompt": "Create one original high-end photographic hero image for a Dutch taxi website. Landscape 3:2, 1536 by 1024 composition. A copper-orange compact electric taxi crossover with a discreet blank roof lamp, striking low side-front angle, stationary at a contemporary brick-and-steel urban square with geometric paving, overcast soft daylight, editorial charcoal and apricot colour palette, city energy without people. No canals, no station canopy, no countryside. No logos, readable plates, text, watermarks or graphics. Perfect vehicle proportions and realistic reflections, premium natural photography, not a 3D render. Vehicle fully visible with breathing room. Illustrative transport art, not documentary fleet photography. Full bleed, no collage or border.",
+    "parameters": {
+      "transparent_background": false,
+      "modelVersion": "Not exposed by subscription tool",
+      "seed": "Not exposed"
+    },
+    "webpConversion": "ImageMagick; strip metadata; quality 80; original 1536x1024 with 640/960px derivatives"
   },
   {
     "slug": "groepsvervoer24",
@@ -67,7 +109,14 @@
     "dimensions": "1536x1024",
     "bytes": 365094,
     "sha256": "ad696b28a87e024ef37df732a454d36044e29ffada294678a1c39553bcd82c12",
-    "illustrative": true
+    "illustrative": true,
+    "prompt": "Create one original high-end photographic hero image for a Dutch taxi website. Landscape 3:2, 1536 by 1024 composition. A warm ivory medium-size modern passenger minibus with tinted side windows and subtle roof lamp, three-quarter side view near a bright leafy park entrance, golden afternoon sun, warm terracotta paths and olive foliage, ample space around entire vehicle. Not a cargo van, not a sedan. No people, no canals or nightlife. No logos, readable plates, text, watermarks or graphics. Perfect vehicle proportions and realistic reflections, premium natural photography, not a 3D render. Vehicle fully visible with breathing room. Illustrative transport art, not documentary fleet photography. Full bleed, no collage or border.",
+    "parameters": {
+      "transparent_background": false,
+      "modelVersion": "Not exposed by subscription tool",
+      "seed": "Not exposed"
+    },
+    "webpConversion": "ImageMagick; strip metadata; quality 80; original 1536x1024 with 640/960px derivatives"
   },
   {
     "slug": "uitgaansbusje",
@@ -77,6 +126,13 @@
     "dimensions": "1536x1024",
     "bytes": 132468,
     "sha256": "a43addd7b47482fc09a839d13b2a6a0f4de8ec508e18073c679991392c0a6f0a",
-    "illustrative": true
+    "illustrative": true,
+    "prompt": "Create one original high-end photographic hero image for a Dutch taxi website. Landscape 3:2, 1536 by 1024 composition. A deep burgundy contemporary passenger shuttle van with tinted side windows and subtle blank roof lamp, full vehicle in three-quarter front view outside a modern concert hall, evening stage-light reflections, dark wine palette, soft pink and amber bokeh, tasteful premium night photography. No sedan, no crowds, no readable signs. No logos, readable plates, text, watermarks or graphics. Perfect vehicle proportions and realistic reflections, premium natural photography, not a 3D render. Vehicle fully visible with breathing room. Illustrative transport art, not documentary fleet photography. Full bleed, no collage or border.",
+    "parameters": {
+      "transparent_background": false,
+      "modelVersion": "Not exposed by subscription tool",
+      "seed": "Not exposed"
+    },
+    "webpConversion": "ImageMagick; strip metadata; quality 80; original 1536x1024 with 640/960px derivatives"
   }
 ]
