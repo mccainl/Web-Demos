@@ -13,7 +13,7 @@ target=root/'clients/roermondsetaxi'
 domain='https://roermondsetaxi.nl'
 pages=[]
 for path in sorted(source.glob('*.html')):
-    if path.name in ('concept.html','review.html','404.html'): continue
+    if path.name in ('concept.html','website-informatie.html','review.html','404.html'): continue
     text=path.read_text()
     text=text.replace('noindex,nofollow','index,follow')
     text=text.replace('Ontwerpconcept: ','').replace('Ontwerpconcept voor ','')
@@ -21,6 +21,7 @@ for path in sorted(source.glob('*.html')):
     text=text.replace('ROERMONDSE TAXI · ONTWERPCONCEPT','ROERMONDSE TAXI · PERSOONLIJK VERVOER')
     text=text.replace('<a href="concept.html" class="">Over dit concept</a>','')
     text=text.replace('<a href="concept.html">Inhoud ter beoordeling</a> · ','')
+    text=text.replace('<a href="website-informatie.html" class="">Website-informatie</a>','')
     text=text.replace('https://mccainl.github.io/Web-Demos/taxi-concept/',domain+'/')
     if path.name=='privacy.html':
         text=text.replace('Privacy van dit concept','Privacy')

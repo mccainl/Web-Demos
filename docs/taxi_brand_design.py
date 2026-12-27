@@ -26,7 +26,7 @@ def hero(s, form, benefits):
     if mode in ['arrival','panorama','poster']:
         content=f'<div class="brand-hero-top">{copy}{visual}</div><div class="booking-benefits brand-request-band">{form}{aside}</div>'
     else:content='<div class="brand-hero-core">'+content+'</div>'+aside
-    return f'<section class="hero brand-hero hero-{mode}"><div class="container">{content}<div class="hero-caption"><span>{escape(s["region"])} · CONCEPT TER BEOORDELING</span><button class="motion-control" type="button" aria-pressed="false">Beweging pauzeren</button></div></div></section>'
+    return f'<section class="hero brand-hero hero-{mode}"><div class="container">{content}<div class="hero-caption"><span>{escape(s["region"])} · PERSOONLIJK VERVOER</span><button class="motion-control" type="button" aria-pressed="false">Beweging pauzeren</button></div></div></section>'
 
 def stylesheet(s):
     p=IDENTITIES[s['slug']]

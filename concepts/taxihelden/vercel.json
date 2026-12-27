@@ -40,5 +40,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/concept",
+      "destination": "/website-informatie",
+      "permanent": true
+    },
+    {
+      "source": "/concept.html",
+      "destination": "/website-informatie",
+      "permanent": true
+    }
   ]
 }

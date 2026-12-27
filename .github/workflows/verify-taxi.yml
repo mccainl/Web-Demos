@@ -44,6 +44,7 @@ jobs:
           python3 docs/check_roermond_concept.py
           python3 docs/check_roermond_concept.py --production
           python3 docs/test_seven_concepts.py
+          python3 docs/test_taxi_visual_rules.py
           python3 docs/check_taxi_handoff.py
           python3 docs/test_taxi_identities.py
           python3 docs/test_taxi_customer_updates.py

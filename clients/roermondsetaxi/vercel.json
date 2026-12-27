@@ -36,5 +36,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/concept",
+      "destination": "/over-ons",
+      "permanent": true
+    },
+    {
+      "source": "/concept.html",
+      "destination": "/over-ons",
+      "permanent": true
+    }
   ]
 }

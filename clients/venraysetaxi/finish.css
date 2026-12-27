@@ -360,3 +360,6 @@ body{background:#fcfbf8}
 .nav-services>summary:after{content:'';display:block;width:9px;height:9px;background:linear-gradient(currentColor,currentColor) center/9px 1px no-repeat,linear-gradient(currentColor,currentColor) center/1px 9px no-repeat;opacity:.65;margin-left:3px;flex-shrink:0}
 .nav-services[open]>summary:after{background-size:9px 1px,0 0}
 @media(hover:hover) and (pointer:fine){.service-card .text-link:hover,.business-grid .text-link:hover,.business-visual figcaption>a:hover{text-decoration-color:var(--gold-soft)}.mcc-credit:hover strong{color:#fff;text-decoration:underline;text-underline-offset:5px}}
+
+/* Plain, touch-sized route control; no directional ornament. */
+.swap-route{width:auto;min-width:48px;padding-inline:9px;font-size:10px;font-weight:600;letter-spacing:0;border-radius:20px}

@@ -87,7 +87,7 @@ The business contact already used and approved across the eight sites is +31 6 8
 | Seven style/navigation baseline | concepts/taxi-concept/design.css, finish.css, navigation.js plus documented builder adaptations | each seven-site style.css/navigation.js |
 | Customer hub and layout utility | docs/build_concept_hub.py | concepts/taxi-collection/, concepts/taxi-review/ |
 
-Seven site folders contain 14 customer concept pages plus a branded 404. They remain marked concept/noindex while customer service copy, business details and final approval are pending. Roermond production is separate, indexable and excludes review utilities/owner checklist. Do not accidentally enable indexing on seven concepts or copy concept status into Roermond production.
+Seven site folders contain 14 customer concept pages plus a branded 404. Public pages and link previews must not say concept. The existing noindex policy remains while customer service copy, business details and final approval are pending. Roermond production is separate, indexable and excludes review utilities/owner checklist. Do not accidentally enable indexing on the seven sites or restore public concept labels.
 
 From repo root:
 
@@ -169,6 +169,14 @@ A complete calculator appears on each homepage, tariff page and booking page. Th
 
 **Automatic address-to-driving-distance lookup remains unimplemented.** No route-service credentials were supplied and no public demo-routing dependency was added. Do not claim that typing addresses calculates kilometres. Return fares, waiting, extra stops, applicable terms and vehicle/capacity confirmations remain personally agreed. Do not invent a return-start-fare formula or a payment/invoice capability.
 
-New shared source files: docs/taxi_customer_updates.py (media remapping, partnership and optional calculator markup), docs/taxi-customer.css (brand-aware responsive styles), docs/taxi-fare-settings.json and docs/taxi-fare-calculator.js. The two main builders integrate these; regenerate, do not hand-edit output pages. There are now **14 public pages + branded 404 per production site**, with a separate concept-info page on Roermond's preview. Existing noindex/security policy boundaries stay as before.
+New shared source files: docs/taxi_customer_updates.py (media remapping, partnership and optional calculator markup), docs/taxi-customer.css (brand-aware responsive styles), docs/taxi-fare-settings.json and docs/taxi-fare-calculator.js. The two main builders integrate these; regenerate, do not hand-edit output pages. There are now **14 public pages + branded 404 per production site**, with a separate website-information page on Roermond's preview. Existing noindex/security policy boundaries stay as before.
 
 Latest tariff release record: [VAT-inclusive calculator activation](taxi-fare-release-2026-12-27.md).
+
+## Latest owner correction — 27 December, revision 2026122702
+
+**None of the eight websites may say “Concept” publicly**, including document titles, Open Graph/WhatsApp previews, hero captions, footer text, privacy explanations and website-information pages. This overrides earlier public review labels; internal filenames and historical records may retain their original names. The seven sites now use website-informatie.html; legacy /concept and /concept.html routes redirect there (Roermond redirects to /over-ons). Do not reintroduce the old files when rebuilding. Existing indexing/security settings remain unchanged.
+
+**No decorative arrows or emoji icons**, especially diagonal corner arrows. The functional route swap now uses the plain text “Wissel”. Keep dimensional photography, distinct brand layouts/colours/fonts, responsive spacing, keyboard focus, touch targets, accessible motion and fast local interactions. docs/taxi_visual_rules.py checks rendered copy/metadata and arrow/emoji Unicode, HTML entities and CSS/JS escapes; docs/test_taxi_visual_rules.py guards the rule itself. Honest price-indication, manual-distance, personal-confirmation and illustrative-photo disclosures remain.
+
+Old WhatsApp messages may retain cached link previews; editing the site cannot rewrite those cards. Resend a URL with ?v=2026122702 to request a fresh preview.
