@@ -1,19 +1,19 @@
 {
   "date": "2026-12-27",
   "timezone": "Europe/Amsterdam",
-  "sourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d",
-  "assetRevision": "2026122701",
+  "sourceCommit": "ea8ff6c06cd004579ef85632a78a3cedb1bc4277",
+  "assetRevision": "2026122703",
   "handoverComplete": true,
   "qualityWorkflow": {
-    "id": 52027367117,
+    "id": 52094398318,
     "conclusion": "success"
   },
   "pagesWorkflow": {
-    "id": 52027367128,
+    "id": 52094398299,
     "conclusion": "success"
   },
   "browserChecks": {
-    "scope": "24 functional calculations across all eight homepages, tariff pages and booking-page distance prefills; all 24 calculator views inspected at four widths. Actual Roermond and group domains independently returned the correct 10km results. Screenshots reviewed on phone and desktop.",
+    "scope": "All eight preview homepages at four widths; checked public labels, plain route control, 44px control height, page width and clipping of booking inputs/selects. Eight synthetic route swaps passed without sending requests. Actual Taxi Helden desktop sharing metadata and plain control independently inspected; narrow Sevenum card screenshot reviewed.",
     "viewportSettings": [
       320,
       390,
@@ -26,18 +26,19 @@
       737,
       1249
     ],
-    "functionalChecks": 24,
-    "layoutChecks": 96,
-    "reportedIssues": 0,
+    "layoutChecks": 32,
+    "functionalSwapChecks": 8,
+    "reportedIssuesAfterCorrection": 0,
     "physicalDeviceTest": false,
-    "runtimeObservation": "No application errors observed in captured browser logs; extension metadata errors were present and excluded."
+    "resolvedDuringQA": "Native date/time fields clipped on narrow cards; fixed minimum grid sizing and enlarged plain-text swap target."
   },
   "liveChecks": {
     "htmlAndRecoveryPages": 120,
     "cssAndJavaScriptFiles": 55,
     "totalByteComparisons": 175,
+    "legacyRedirectChecks": 16,
     "errors": 0,
-    "notes": "Canonical production URLs, branded nested 404s, served file bytes and existing CSP/noindex policies checked. Media unchanged from the previous verified release."
+    "notes": "Actual custom-domain bytes match committed source; public text and metadata contain no concept labels; decoded arrow/emoji checks passed; CSP and existing indexing policy preserved."
   },
   "limitations": [
     "Owner/client visual approval remains their decision",
@@ -50,73 +51,73 @@
       "slug": "roermondsetaxi",
       "domain": "roermondsetaxi.nl",
       "projectId": "prj_SENV58rEokHgi0XwG0lkb6f15YK8",
-      "deploymentId": "dpl_6DFHrqtnyKEZ7jVnzttBoZyrjqUi",
-      "rollbackDeploymentId": "dpl_EezDVSDsKCJdcJGY9NdYvmUTbfLc",
+      "deploymentId": "dpl_D5rx53sPaHCE2mtBCmoa9BMYdiRc",
+      "rollbackDeploymentId": "dpl_6DFHrqtnyKEZ7jVnzttBoZyrjqUi",
       "state": "READY",
-      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
+      "deploymentSourceCommit": "ea8ff6c06cd004579ef85632a78a3cedb1bc4277"
     },
     {
       "slug": "taxihelden",
       "domain": "taxihelden.nl",
       "projectId": "prj_aRiPIk0B5dAhrLXxzzxkzxCcdS1h",
-      "deploymentId": "dpl_Fo8cywspoEzxW6EqbKQHhb3Q3Ru9",
-      "rollbackDeploymentId": "dpl_FsBr9Cnm2FEq7DADbttGRSG48hND",
+      "deploymentId": "dpl_EK6ERUB6kdrgcjYey6A82uiTCuqu",
+      "rollbackDeploymentId": "dpl_Fo8cywspoEzxW6EqbKQHhb3Q3Ru9",
       "state": "READY",
-      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
+      "deploymentSourceCommit": "ea8ff6c06cd004579ef85632a78a3cedb1bc4277"
     },
     {
       "slug": "taxisevenum",
       "domain": "taxisevenum.nl",
       "projectId": "prj_ZJsFXm4GiJgbeAjvb6wzSI8q75LO",
-      "deploymentId": "dpl_7evhUrFPKkiXBA9Yu8XxdmEtxKn9",
-      "rollbackDeploymentId": "dpl_FDQmpsoaL9qjFtf6YHKQdrNFGan9",
+      "deploymentId": "dpl_ErrQxyUvUahPzXvj4DsaBs1BWLMf",
+      "rollbackDeploymentId": "dpl_7evhUrFPKkiXBA9Yu8XxdmEtxKn9",
       "state": "READY",
-      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
+      "deploymentSourceCommit": "ea8ff6c06cd004579ef85632a78a3cedb1bc4277"
     },
     {
       "slug": "taxiarcen24",
       "domain": "taxiarcen24.nl",
       "projectId": "prj_gDzQBYb2HX8ymJg8yHtftwEMkmsq",
-      "deploymentId": "dpl_5nBLeKUX8eoEWhqykZESaWu7yysv",
-      "rollbackDeploymentId": "dpl_DBMRChYyJZ2e3pWvKfHHWbgJZpai",
+      "deploymentId": "dpl_842WBQYM5WwbbAsHza9ZKdCpD2D9",
+      "rollbackDeploymentId": "dpl_5nBLeKUX8eoEWhqykZESaWu7yysv",
       "state": "READY",
-      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
+      "deploymentSourceCommit": "ea8ff6c06cd004579ef85632a78a3cedb1bc4277"
     },
     {
       "slug": "venraysetaxi",
       "domain": "venraysetaxi.nl",
       "projectId": "prj_Wm2pHQJJIJaPzhPLsB7KqIYXzrBq",
-      "deploymentId": "dpl_CR2NQAWLMSsD8r4wpLejV9cdFtpz",
-      "rollbackDeploymentId": "dpl_2vNKe1cuEhW97P9mGLUAULeXAK7X",
+      "deploymentId": "dpl_2wv9a33TbXg18tQH3nGXiSh7F5Yx",
+      "rollbackDeploymentId": "dpl_CR2NQAWLMSsD8r4wpLejV9cdFtpz",
       "state": "READY",
-      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
+      "deploymentSourceCommit": "ea8ff6c06cd004579ef85632a78a3cedb1bc4277"
     },
     {
       "slug": "venlosetaxi",
       "domain": "venlosetaxi.nl",
       "projectId": "prj_3R4Ik1JziWoLL4OJQX05fxmKGkek",
-      "deploymentId": "dpl_HfLxwbkuBCRf9DjbeMALJeaown5o",
-      "rollbackDeploymentId": "dpl_FyXdo1sQuC2cbr4vmb3YwQhsBpkA",
+      "deploymentId": "dpl_6jSMLCGxDris7ScnRHLy8D4vyvJq",
+      "rollbackDeploymentId": "dpl_HfLxwbkuBCRf9DjbeMALJeaown5o",
       "state": "READY",
-      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
+      "deploymentSourceCommit": "ea8ff6c06cd004579ef85632a78a3cedb1bc4277"
     },
     {
       "slug": "groepsvervoer24",
       "domain": "groepsvervoer24.nl",
       "projectId": "prj_tBSlf1RwABpBgCWNhT9LAKJ6a6pb",
-      "deploymentId": "dpl_5fuDJVvy42kn8suyzh3V1WCrCMT4",
-      "rollbackDeploymentId": "dpl_H5TFWfPbdoytSatA3xYfTTHzUFF7",
+      "deploymentId": "dpl_BV2BQPjai5Xc2tb9M8Zp5UWAKvL6",
+      "rollbackDeploymentId": "dpl_5fuDJVvy42kn8suyzh3V1WCrCMT4",
       "state": "READY",
-      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
+      "deploymentSourceCommit": "ea8ff6c06cd004579ef85632a78a3cedb1bc4277"
     },
     {
       "slug": "uitgaansbusje",
       "domain": "uitgaansbusje.nl",
       "projectId": "prj_QoD0AJC68qlngDCA2Vwdw21QTdx9",
-      "deploymentId": "dpl_BQPan3UaPRiCoYCsyE1XN2mjGxmT",
-      "rollbackDeploymentId": "dpl_FTXKiLw2FzAejsdNw65sRKFaNhDX",
+      "deploymentId": "dpl_BKvppGux38UbpvEb12qWSBdHfXPQ",
+      "rollbackDeploymentId": "dpl_BQPan3UaPRiCoYCsyE1XN2mjGxmT",
       "state": "READY",
-      "deploymentSourceCommit": "0acc25cf9af1982f1f69995a31ead3425b476c9d"
+      "deploymentSourceCommit": "ea8ff6c06cd004579ef85632a78a3cedb1bc4277"
     }
   ],
   "identityRecord": "docs/taxi-distinct-identities-2026-12-26.md",
@@ -158,5 +159,13 @@
     "publicFareCalculator": true,
     "automaticAddressRouting": false
   },
-  "fareReleaseRecord": "docs/taxi-fare-release-2026-12-27.md"
+  "fareReleaseRecord": "docs/taxi-fare-release-2026-12-27.md",
+  "publicPresentation": {
+    "conceptLabels": false,
+    "decorativeArrowsAndEmoji": false,
+    "routeSwap": "Plain text Wissel, minimum target 52x44px",
+    "freshShareQuery": "?v=2026122703",
+    "whatsAppCacheLimitation": "Previously sent messages may retain old cached previews; resend a versioned URL."
+  },
+  "publicLabelsReleaseRecord": "docs/taxi-public-labels-release-2026-12-27.md"
 }

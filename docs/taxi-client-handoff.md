@@ -182,3 +182,5 @@ Latest tariff release record: [VAT-inclusive calculator activation](taxi-fare-re
 Old WhatsApp messages may retain cached link previews; editing the site cannot rewrite those cards. Resend a URL with ?v=2026122703 to request a fresh preview.
 
 Narrow-screen QA correction in this release: booking fieldsets/grid children must have min-width:0 and date/time columns must use minmax(0,...), so native date controls do not force fields outside the card. The text swap control has a 52×44px minimum target. Preserve these shared finish.css rules.
+
+Latest verified release: [public labels, arrow-free controls and mobile card correction](taxi-public-labels-release-2026-12-27.md). Current deployment/source IDs and rollback references are recorded in taxi-current-release.json.

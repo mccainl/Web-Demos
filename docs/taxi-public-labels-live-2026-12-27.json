@@ -1,0 +1,1122 @@
+{
+  "revision": "2026122703",
+  "comparisons": [
+    {
+      "url": "https://roermondsetaxi.nl/qa/missing-page-check?v=2026122703",
+      "file": "clients/roermondsetaxi/404.html",
+      "status": 404,
+      "sha256": "4df3e0584d4674d26ad7b140c611ff2e9b4c15228d5f556c0c3bc60f801b78aa"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/app.js?v=2026122703",
+      "file": "clients/roermondsetaxi/app.js",
+      "status": 200,
+      "sha256": "0deaa38b1e9eec419cdf89e54067ef62a63e0a7b1f78dca6ff1bf6547dac55d3"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/contact?v=2026122703",
+      "file": "clients/roermondsetaxi/contact.html",
+      "status": 200,
+      "sha256": "68c85c9930ecc307fddb04f1276d9b38dc224b52bdeaac8b6e934126d0b1c909"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/customer.css?v=2026122703",
+      "file": "clients/roermondsetaxi/customer.css",
+      "status": 200,
+      "sha256": "2aaf34c5cbba1a5093c3f67f05586841caec48e80d2cbeb3c2a6bfa61fde9e22"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/design.css?v=2026122703",
+      "file": "clients/roermondsetaxi/design.css",
+      "status": 200,
+      "sha256": "144cc52cb286744c4780c3a666c5aa3614df522e503d3a573e0f9c6999334d54"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/diensten?v=2026122703",
+      "file": "clients/roermondsetaxi/diensten.html",
+      "status": 200,
+      "sha256": "1b596c1fcbbd7209e2ae8699ea31a51c9d7885e7dc4faa592b06438e64dc0735"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/fare-calculator.js?v=2026122703",
+      "file": "clients/roermondsetaxi/fare-calculator.js",
+      "status": 200,
+      "sha256": "f046f058783fa769d5bbf65190161c7dc56237da4bf3a4a27f3c8db967a8d92c"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/finish.css?v=2026122703",
+      "file": "clients/roermondsetaxi/finish.css",
+      "status": 200,
+      "sha256": "8f82764727c78f80611106d382d81753bb20971ab6a820a084ab98eb288326fd"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/?v=2026122703",
+      "file": "clients/roermondsetaxi/index.html",
+      "status": 200,
+      "sha256": "687781c88442741afd25be6b1bbeb01effc14b9877152810fae4e7d4c901ad4e"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/luchthavenvervoer?v=2026122703",
+      "file": "clients/roermondsetaxi/luchthavenvervoer.html",
+      "status": 200,
+      "sha256": "678586943e31bfff88fd8dfd3a1b502a96683694990e48bcc68a66cacad58a1f"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/navigation.js?v=2026122703",
+      "file": "clients/roermondsetaxi/navigation.js",
+      "status": 200,
+      "sha256": "885e77a388db0d5695b7df58dd832dfd15ec4aad6a05719ad7c5dc776c7b1d20"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/over-ons?v=2026122703",
+      "file": "clients/roermondsetaxi/over-ons.html",
+      "status": 200,
+      "sha256": "85a29149f42989a3839669271211956a436a47e327a706efe1c31991baf73b30"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/privacy?v=2026122703",
+      "file": "clients/roermondsetaxi/privacy.html",
+      "status": 200,
+      "sha256": "56e9ab77511a1a8eeb58a3d510c5d78f1a47e77fef2a2cc27b614e1ad9e0ecfb"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/regulier-taxivervoer?v=2026122703",
+      "file": "clients/roermondsetaxi/regulier-taxivervoer.html",
+      "status": 200,
+      "sha256": "8eb7c5376d52bfb2a302f0b6dbf09df43cdeb72e629c850530af1dfe231500ea"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/samenwerking?v=2026122703",
+      "file": "clients/roermondsetaxi/samenwerking.html",
+      "status": 200,
+      "sha256": "33faaa192df6f9c43f6e5da482e33fd1bda64812986d2415012e680d8c269c77"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/tarieven?v=2026122703",
+      "file": "clients/roermondsetaxi/tarieven.html",
+      "status": 200,
+      "sha256": "8d5033a5ef6fa9d5b1fd16e493b3575b432cb68eafe6d3ce1a5bad6148f8ad5d"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/taxi-boeken?v=2026122703",
+      "file": "clients/roermondsetaxi/taxi-boeken.html",
+      "status": 200,
+      "sha256": "22c8bfb21c370d9c870a1fabb4d8495df614f7cda54cc0d948423f9b63ea4b40"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/veelgestelde-vragen?v=2026122703",
+      "file": "clients/roermondsetaxi/veelgestelde-vragen.html",
+      "status": 200,
+      "sha256": "f53095cd43f465f45d9ed498216040c5357962c75636a7f0488a80d866ea9d63"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/werkgebied?v=2026122703",
+      "file": "clients/roermondsetaxi/werkgebied.html",
+      "status": 200,
+      "sha256": "05fd603fc57c4426a42e708d8d5790dd6a9e496401eee7c4c22a5751eb4b2dbc"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/zakelijk-vervoer?v=2026122703",
+      "file": "clients/roermondsetaxi/zakelijk-vervoer.html",
+      "status": 200,
+      "sha256": "e2d347fb51b7123a188a7d1368ea0c05c9240c0d86ae7bd9f2771e43c1e3e2d5"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/zorgvervoer?v=2026122703",
+      "file": "clients/roermondsetaxi/zorgvervoer.html",
+      "status": 200,
+      "sha256": "8f28872d82894301a0e8bde0175e1264409acc3092fa3b773e5cd7676ae0af16"
+    },
+    {
+      "url": "https://taxihelden.nl/qa/missing-page-check?v=2026122703",
+      "file": "clients/taxihelden/404.html",
+      "status": 404,
+      "sha256": "666631e9a37a267aebbfb74b8e90f8b0b02979cd5b3bbb25de9d87af8e692cc9"
+    },
+    {
+      "url": "https://taxihelden.nl/airport?v=2026122703",
+      "file": "clients/taxihelden/airport.html",
+      "status": 200,
+      "sha256": "f8b3128d9a4d7c6761cc31d70d59a45c121cc60a489aed7699448e110570a4b8"
+    },
+    {
+      "url": "https://taxihelden.nl/app.js?v=2026122703",
+      "file": "clients/taxihelden/app.js",
+      "status": 200,
+      "sha256": "4d82d45fd34e3e74d0820d54f11e602b89725280bac5c430c41d57a9b85f4125"
+    },
+    {
+      "url": "https://taxihelden.nl/business?v=2026122703",
+      "file": "clients/taxihelden/business.html",
+      "status": 200,
+      "sha256": "e1279db0fc82f9f717410517232a943b19fa9203c2505edd8c4c154c7c976e1d"
+    },
+    {
+      "url": "https://taxihelden.nl/contact?v=2026122703",
+      "file": "clients/taxihelden/contact.html",
+      "status": 200,
+      "sha256": "08126f74fa536d7c553672747d8e0ab5611f35b8cb2726a87e6350f634720789"
+    },
+    {
+      "url": "https://taxihelden.nl/customer.css?v=2026122703",
+      "file": "clients/taxihelden/customer.css",
+      "status": 200,
+      "sha256": "2aaf34c5cbba1a5093c3f67f05586841caec48e80d2cbeb3c2a6bfa61fde9e22"
+    },
+    {
+      "url": "https://taxihelden.nl/diensten?v=2026122703",
+      "file": "clients/taxihelden/diensten.html",
+      "status": 200,
+      "sha256": "a5b7f16466a73ee729d1b618d56898b06b7782dabd4e5759e568431c173f5176"
+    },
+    {
+      "url": "https://taxihelden.nl/fare-calculator.js?v=2026122703",
+      "file": "clients/taxihelden/fare-calculator.js",
+      "status": 200,
+      "sha256": "f046f058783fa769d5bbf65190161c7dc56237da4bf3a4a27f3c8db967a8d92c"
+    },
+    {
+      "url": "https://taxihelden.nl/finish.css?v=2026122703",
+      "file": "clients/taxihelden/finish.css",
+      "status": 200,
+      "sha256": "8f82764727c78f80611106d382d81753bb20971ab6a820a084ab98eb288326fd"
+    },
+    {
+      "url": "https://taxihelden.nl/identity.css?v=2026122703",
+      "file": "clients/taxihelden/identity.css",
+      "status": 200,
+      "sha256": "2f9800826a7182f8e42feac326721f1d3212e5b6659d0018e9c7106ba3187433"
+    },
+    {
+      "url": "https://taxihelden.nl/?v=2026122703",
+      "file": "clients/taxihelden/index.html",
+      "status": 200,
+      "sha256": "dcb4c336fdee6f91658239f8b32180f043d5a23c4d1e7ab80c77d54776f682fb"
+    },
+    {
+      "url": "https://taxihelden.nl/navigation.js?v=2026122703",
+      "file": "clients/taxihelden/navigation.js",
+      "status": 200,
+      "sha256": "705eabe705d4cf9b199047366829f2d370dda8247a653119b8f9501cd1f4f841"
+    },
+    {
+      "url": "https://taxihelden.nl/over-ons?v=2026122703",
+      "file": "clients/taxihelden/over-ons.html",
+      "status": 200,
+      "sha256": "0c76a66e8c6322f90cad4624a3cca6711798eeeea09f69134d9972783a289758"
+    },
+    {
+      "url": "https://taxihelden.nl/privacy?v=2026122703",
+      "file": "clients/taxihelden/privacy.html",
+      "status": 200,
+      "sha256": "d6b7a6fede23ce565e1e0537256f72a147f16f7abb3e1be24292e8fe19ed1bb5"
+    },
+    {
+      "url": "https://taxihelden.nl/region?v=2026122703",
+      "file": "clients/taxihelden/region.html",
+      "status": 200,
+      "sha256": "d8d6a4ebc356d67a15d302a2935915ddf5664afce09714f05f95bd24a2f89fec"
+    },
+    {
+      "url": "https://taxihelden.nl/samenwerking?v=2026122703",
+      "file": "clients/taxihelden/samenwerking.html",
+      "status": 200,
+      "sha256": "14d2887513246bc9dace7c9d43da07c86e1d862757046d2d2b1d8c2672d15a8c"
+    },
+    {
+      "url": "https://taxihelden.nl/style.css?v=2026122703",
+      "file": "clients/taxihelden/style.css",
+      "status": 200,
+      "sha256": "b9265024d8b1a895c524c4bcfb77015bb0d3ad82ebdb3cc90e3e633134d94836"
+    },
+    {
+      "url": "https://taxihelden.nl/tarieven?v=2026122703",
+      "file": "clients/taxihelden/tarieven.html",
+      "status": 200,
+      "sha256": "77679f9e3a94b0cf3556003b6ab8c24bf472b4675b97c213f5c52ec287b397ed"
+    },
+    {
+      "url": "https://taxihelden.nl/taxi-boeken?v=2026122703",
+      "file": "clients/taxihelden/taxi-boeken.html",
+      "status": 200,
+      "sha256": "2d1174ae417bd45c8daa3e59dd5ab684bebf17083f7d3321ac43cd8c35f47816"
+    },
+    {
+      "url": "https://taxihelden.nl/veelgestelde-vragen?v=2026122703",
+      "file": "clients/taxihelden/veelgestelde-vragen.html",
+      "status": 200,
+      "sha256": "c36f835a831c5d8d962c2aa6d6b57dc41eb1c7bed87623cb5bcbdc2e8ce84d5d"
+    },
+    {
+      "url": "https://taxihelden.nl/website-informatie?v=2026122703",
+      "file": "clients/taxihelden/website-informatie.html",
+      "status": 200,
+      "sha256": "538d6a8a266b32f433af3e6a99c332f8e40739c22d70194f44323733be3a1254"
+    },
+    {
+      "url": "https://taxihelden.nl/werkgebied?v=2026122703",
+      "file": "clients/taxihelden/werkgebied.html",
+      "status": 200,
+      "sha256": "0f60166a2352f7d1f3686b8f8e51f0471f16e8792b1e8423f9d3923e2344bbad"
+    },
+    {
+      "url": "https://taxisevenum.nl/qa/missing-page-check?v=2026122703",
+      "file": "clients/taxisevenum/404.html",
+      "status": 404,
+      "sha256": "ff9f288f7563008b7ae9da8e2c56892082991e483a2e3001ee5e57b3f9de2ed6"
+    },
+    {
+      "url": "https://taxisevenum.nl/airport?v=2026122703",
+      "file": "clients/taxisevenum/airport.html",
+      "status": 200,
+      "sha256": "44d70016a19963f81a71f3ec8c1fd86c82743b921834d9e2ede85c845097387c"
+    },
+    {
+      "url": "https://taxisevenum.nl/app.js?v=2026122703",
+      "file": "clients/taxisevenum/app.js",
+      "status": 200,
+      "sha256": "4d82d45fd34e3e74d0820d54f11e602b89725280bac5c430c41d57a9b85f4125"
+    },
+    {
+      "url": "https://taxisevenum.nl/contact?v=2026122703",
+      "file": "clients/taxisevenum/contact.html",
+      "status": 200,
+      "sha256": "398121e654ee2ac8e6d4fa01018db573806e0ffc53d8bce4a7e78f9d32532b65"
+    },
+    {
+      "url": "https://taxisevenum.nl/customer.css?v=2026122703",
+      "file": "clients/taxisevenum/customer.css",
+      "status": 200,
+      "sha256": "2aaf34c5cbba1a5093c3f67f05586841caec48e80d2cbeb3c2a6bfa61fde9e22"
+    },
+    {
+      "url": "https://taxisevenum.nl/diensten?v=2026122703",
+      "file": "clients/taxisevenum/diensten.html",
+      "status": 200,
+      "sha256": "b6b07b041e43b0c51137ddeecc43502f46838429cd3f400c0337572a357ede99"
+    },
+    {
+      "url": "https://taxisevenum.nl/fare-calculator.js?v=2026122703",
+      "file": "clients/taxisevenum/fare-calculator.js",
+      "status": 200,
+      "sha256": "f046f058783fa769d5bbf65190161c7dc56237da4bf3a4a27f3c8db967a8d92c"
+    },
+    {
+      "url": "https://taxisevenum.nl/finish.css?v=2026122703",
+      "file": "clients/taxisevenum/finish.css",
+      "status": 200,
+      "sha256": "8f82764727c78f80611106d382d81753bb20971ab6a820a084ab98eb288326fd"
+    },
+    {
+      "url": "https://taxisevenum.nl/identity.css?v=2026122703",
+      "file": "clients/taxisevenum/identity.css",
+      "status": 200,
+      "sha256": "b8b352499b66179dec002cef852114d6350bc84c2056efaef7caadc82274a4d3"
+    },
+    {
+      "url": "https://taxisevenum.nl/?v=2026122703",
+      "file": "clients/taxisevenum/index.html",
+      "status": 200,
+      "sha256": "7b152ba42c928497af670658fa93847206343360baabfcbc44be1b321a1b4cf2"
+    },
+    {
+      "url": "https://taxisevenum.nl/leisure?v=2026122703",
+      "file": "clients/taxisevenum/leisure.html",
+      "status": 200,
+      "sha256": "1e6ae1d68bb2a8893e04f090f41820869d4a086c518879ecd259147e4c250159"
+    },
+    {
+      "url": "https://taxisevenum.nl/navigation.js?v=2026122703",
+      "file": "clients/taxisevenum/navigation.js",
+      "status": 200,
+      "sha256": "705eabe705d4cf9b199047366829f2d370dda8247a653119b8f9501cd1f4f841"
+    },
+    {
+      "url": "https://taxisevenum.nl/over-ons?v=2026122703",
+      "file": "clients/taxisevenum/over-ons.html",
+      "status": 200,
+      "sha256": "2b6a135894d9a0038ad8fee331248951f3a6e211c7a969be6f7f7d0dcb949eac"
+    },
+    {
+      "url": "https://taxisevenum.nl/privacy?v=2026122703",
+      "file": "clients/taxisevenum/privacy.html",
+      "status": 200,
+      "sha256": "4317fc39da86b32e1119740c1ee305ef75180cde483d01144625cf76df72349e"
+    },
+    {
+      "url": "https://taxisevenum.nl/region?v=2026122703",
+      "file": "clients/taxisevenum/region.html",
+      "status": 200,
+      "sha256": "11d965bce7ad06d74c0be63b3356470119f36bc55535572735414f0666b1ce8e"
+    },
+    {
+      "url": "https://taxisevenum.nl/samenwerking?v=2026122703",
+      "file": "clients/taxisevenum/samenwerking.html",
+      "status": 200,
+      "sha256": "76177afcb25e6c66a4dcdb38fe0558f8aa90035dc06d007f30e1215ff32a01f4"
+    },
+    {
+      "url": "https://taxisevenum.nl/style.css?v=2026122703",
+      "file": "clients/taxisevenum/style.css",
+      "status": 200,
+      "sha256": "b9265024d8b1a895c524c4bcfb77015bb0d3ad82ebdb3cc90e3e633134d94836"
+    },
+    {
+      "url": "https://taxisevenum.nl/tarieven?v=2026122703",
+      "file": "clients/taxisevenum/tarieven.html",
+      "status": 200,
+      "sha256": "09b11536bafbe8085206a8925859a7943e1adce095780817f0270635170c5a2c"
+    },
+    {
+      "url": "https://taxisevenum.nl/taxi-boeken?v=2026122703",
+      "file": "clients/taxisevenum/taxi-boeken.html",
+      "status": 200,
+      "sha256": "55a2ae5608e9bd2d38b4076fae43407ba16d627b38fec74a52bffa40b780118f"
+    },
+    {
+      "url": "https://taxisevenum.nl/veelgestelde-vragen?v=2026122703",
+      "file": "clients/taxisevenum/veelgestelde-vragen.html",
+      "status": 200,
+      "sha256": "f202f3069a88a501739c6885a830259e491b1fb79c4a95fdaf98e3959c6991bd"
+    },
+    {
+      "url": "https://taxisevenum.nl/website-informatie?v=2026122703",
+      "file": "clients/taxisevenum/website-informatie.html",
+      "status": 200,
+      "sha256": "13d3d0dc88acd1409b7318df14dd5193ccfb5b003c8a87ae730855e829236b18"
+    },
+    {
+      "url": "https://taxisevenum.nl/werkgebied?v=2026122703",
+      "file": "clients/taxisevenum/werkgebied.html",
+      "status": 200,
+      "sha256": "c54e4f4efa4d2357ef7da7d8978c0dbd716dfa6345e77240d26f44cad0908f17"
+    },
+    {
+      "url": "https://taxiarcen24.nl/qa/missing-page-check?v=2026122703",
+      "file": "clients/taxiarcen24/404.html",
+      "status": 404,
+      "sha256": "1303699a7d039ef609a43f7523cea2c17590ef76086cd32cc16cb36dd1bbdfed"
+    },
+    {
+      "url": "https://taxiarcen24.nl/airport?v=2026122703",
+      "file": "clients/taxiarcen24/airport.html",
+      "status": 200,
+      "sha256": "5f158eabf645c32f16340c9ce589cea3139f9bcf66bd0893860fb55e36afe9e7"
+    },
+    {
+      "url": "https://taxiarcen24.nl/app.js?v=2026122703",
+      "file": "clients/taxiarcen24/app.js",
+      "status": 200,
+      "sha256": "4d82d45fd34e3e74d0820d54f11e602b89725280bac5c430c41d57a9b85f4125"
+    },
+    {
+      "url": "https://taxiarcen24.nl/contact?v=2026122703",
+      "file": "clients/taxiarcen24/contact.html",
+      "status": 200,
+      "sha256": "5b1c6e524f2a7674e8cf7a52903427eac3b2a73781c0651840f3c597d4799866"
+    },
+    {
+      "url": "https://taxiarcen24.nl/customer.css?v=2026122703",
+      "file": "clients/taxiarcen24/customer.css",
+      "status": 200,
+      "sha256": "2aaf34c5cbba1a5093c3f67f05586841caec48e80d2cbeb3c2a6bfa61fde9e22"
+    },
+    {
+      "url": "https://taxiarcen24.nl/diensten?v=2026122703",
+      "file": "clients/taxiarcen24/diensten.html",
+      "status": 200,
+      "sha256": "b813044c8f786b180fd61badabebb58370158054712a9db32fea9a7adf6db23d"
+    },
+    {
+      "url": "https://taxiarcen24.nl/fare-calculator.js?v=2026122703",
+      "file": "clients/taxiarcen24/fare-calculator.js",
+      "status": 200,
+      "sha256": "f046f058783fa769d5bbf65190161c7dc56237da4bf3a4a27f3c8db967a8d92c"
+    },
+    {
+      "url": "https://taxiarcen24.nl/finish.css?v=2026122703",
+      "file": "clients/taxiarcen24/finish.css",
+      "status": 200,
+      "sha256": "8f82764727c78f80611106d382d81753bb20971ab6a820a084ab98eb288326fd"
+    },
+    {
+      "url": "https://taxiarcen24.nl/identity.css?v=2026122703",
+      "file": "clients/taxiarcen24/identity.css",
+      "status": 200,
+      "sha256": "9d87d1925d8765333b42bc114dcb63edf4fd1503e26c50009869b5726c39635e"
+    },
+    {
+      "url": "https://taxiarcen24.nl/?v=2026122703",
+      "file": "clients/taxiarcen24/index.html",
+      "status": 200,
+      "sha256": "a280938884a111467c190b8fb2b147d92ee4705c29f7861ac14d5f99e0bd74bf"
+    },
+    {
+      "url": "https://taxiarcen24.nl/leisure?v=2026122703",
+      "file": "clients/taxiarcen24/leisure.html",
+      "status": 200,
+      "sha256": "d664831592f28ef5e2b862a094f2d1f90796035e3ab705d70a028140cb87ae8f"
+    },
+    {
+      "url": "https://taxiarcen24.nl/navigation.js?v=2026122703",
+      "file": "clients/taxiarcen24/navigation.js",
+      "status": 200,
+      "sha256": "705eabe705d4cf9b199047366829f2d370dda8247a653119b8f9501cd1f4f841"
+    },
+    {
+      "url": "https://taxiarcen24.nl/over-ons?v=2026122703",
+      "file": "clients/taxiarcen24/over-ons.html",
+      "status": 200,
+      "sha256": "d745ee92bb979c2f98c4866f699eae4c70ba2f9986c8d37b3c41487ee64f3c08"
+    },
+    {
+      "url": "https://taxiarcen24.nl/privacy?v=2026122703",
+      "file": "clients/taxiarcen24/privacy.html",
+      "status": 200,
+      "sha256": "f7e7a23f4f99af4387b1cff76a3964750fcda0b661bf1e5948517b4d398bd9f7"
+    },
+    {
+      "url": "https://taxiarcen24.nl/region?v=2026122703",
+      "file": "clients/taxiarcen24/region.html",
+      "status": 200,
+      "sha256": "729350147f9aa85753c1dc1055e4187438a549d93e5c7066b9293704e153f768"
+    },
+    {
+      "url": "https://taxiarcen24.nl/samenwerking?v=2026122703",
+      "file": "clients/taxiarcen24/samenwerking.html",
+      "status": 200,
+      "sha256": "36466b0e5050ac89c774209f49ffe9cc7a8ce0f7edb4c33ab4de3c50afb13d15"
+    },
+    {
+      "url": "https://taxiarcen24.nl/style.css?v=2026122703",
+      "file": "clients/taxiarcen24/style.css",
+      "status": 200,
+      "sha256": "b9265024d8b1a895c524c4bcfb77015bb0d3ad82ebdb3cc90e3e633134d94836"
+    },
+    {
+      "url": "https://taxiarcen24.nl/tarieven?v=2026122703",
+      "file": "clients/taxiarcen24/tarieven.html",
+      "status": 200,
+      "sha256": "58166a760dcf9f381ac0d3838a9db0d9852b333530f19f228e71633bb48c7b1d"
+    },
+    {
+      "url": "https://taxiarcen24.nl/taxi-boeken?v=2026122703",
+      "file": "clients/taxiarcen24/taxi-boeken.html",
+      "status": 200,
+      "sha256": "41d7fb2169598ef4aceae70f39c4e58e9585437136feef907a761fe83742f6d4"
+    },
+    {
+      "url": "https://taxiarcen24.nl/veelgestelde-vragen?v=2026122703",
+      "file": "clients/taxiarcen24/veelgestelde-vragen.html",
+      "status": 200,
+      "sha256": "fafa772dc243108318e43dfdc28ba5785e0def80f1730ff9559c0d348b0af671"
+    },
+    {
+      "url": "https://taxiarcen24.nl/website-informatie?v=2026122703",
+      "file": "clients/taxiarcen24/website-informatie.html",
+      "status": 200,
+      "sha256": "cb3e0e0f61d48f414a1bba6cbd427bcf1282a8f00f2a94738828d01eb3ed4394"
+    },
+    {
+      "url": "https://taxiarcen24.nl/werkgebied?v=2026122703",
+      "file": "clients/taxiarcen24/werkgebied.html",
+      "status": 200,
+      "sha256": "9e73fb643edca39ae10f02d601bf07aeb767f5be22de60b4e35429eda864dc25"
+    },
+    {
+      "url": "https://venraysetaxi.nl/qa/missing-page-check?v=2026122703",
+      "file": "clients/venraysetaxi/404.html",
+      "status": 404,
+      "sha256": "93398b1ec69d8b9d0b2b5a47c990421ec74842d548739ef24a706a68d68e4a44"
+    },
+    {
+      "url": "https://venraysetaxi.nl/airport?v=2026122703",
+      "file": "clients/venraysetaxi/airport.html",
+      "status": 200,
+      "sha256": "a19ded9d58bbc176223d13df17c1de4dbc2c4f3b9f3c4a0c57b1c92aaf0889ad"
+    },
+    {
+      "url": "https://venraysetaxi.nl/app.js?v=2026122703",
+      "file": "clients/venraysetaxi/app.js",
+      "status": 200,
+      "sha256": "4d82d45fd34e3e74d0820d54f11e602b89725280bac5c430c41d57a9b85f4125"
+    },
+    {
+      "url": "https://venraysetaxi.nl/business?v=2026122703",
+      "file": "clients/venraysetaxi/business.html",
+      "status": 200,
+      "sha256": "401b471a1a10ba8c2978e5d061c846541d30db66c430701c29740f2310376eb6"
+    },
+    {
+      "url": "https://venraysetaxi.nl/contact?v=2026122703",
+      "file": "clients/venraysetaxi/contact.html",
+      "status": 200,
+      "sha256": "f22a3a9a7a52423ae62cfc73d7ec8023c7ca37da1c6997a62391b1400cc83fee"
+    },
+    {
+      "url": "https://venraysetaxi.nl/customer.css?v=2026122703",
+      "file": "clients/venraysetaxi/customer.css",
+      "status": 200,
+      "sha256": "2aaf34c5cbba1a5093c3f67f05586841caec48e80d2cbeb3c2a6bfa61fde9e22"
+    },
+    {
+      "url": "https://venraysetaxi.nl/diensten?v=2026122703",
+      "file": "clients/venraysetaxi/diensten.html",
+      "status": 200,
+      "sha256": "6a872716b5dc9070ffe93794a948b36e0f8a11e81048f2ad13d2867d2b70acac"
+    },
+    {
+      "url": "https://venraysetaxi.nl/fare-calculator.js?v=2026122703",
+      "file": "clients/venraysetaxi/fare-calculator.js",
+      "status": 200,
+      "sha256": "f046f058783fa769d5bbf65190161c7dc56237da4bf3a4a27f3c8db967a8d92c"
+    },
+    {
+      "url": "https://venraysetaxi.nl/finish.css?v=2026122703",
+      "file": "clients/venraysetaxi/finish.css",
+      "status": 200,
+      "sha256": "8f82764727c78f80611106d382d81753bb20971ab6a820a084ab98eb288326fd"
+    },
+    {
+      "url": "https://venraysetaxi.nl/identity.css?v=2026122703",
+      "file": "clients/venraysetaxi/identity.css",
+      "status": 200,
+      "sha256": "ba3144ba0e50f28afb828c7a6631b85dec6e42ad95f115c329155d48f784bab2"
+    },
+    {
+      "url": "https://venraysetaxi.nl/?v=2026122703",
+      "file": "clients/venraysetaxi/index.html",
+      "status": 200,
+      "sha256": "7c863b6b263fcba7fbc693a1d65230ee17b10cd41d4e6f7d4dc1d75b32b52d38"
+    },
+    {
+      "url": "https://venraysetaxi.nl/navigation.js?v=2026122703",
+      "file": "clients/venraysetaxi/navigation.js",
+      "status": 200,
+      "sha256": "705eabe705d4cf9b199047366829f2d370dda8247a653119b8f9501cd1f4f841"
+    },
+    {
+      "url": "https://venraysetaxi.nl/over-ons?v=2026122703",
+      "file": "clients/venraysetaxi/over-ons.html",
+      "status": 200,
+      "sha256": "7bb2fa30508ca0426a7049e3e1eb868c053e0773e007b19f6799460d4ba393e5"
+    },
+    {
+      "url": "https://venraysetaxi.nl/privacy?v=2026122703",
+      "file": "clients/venraysetaxi/privacy.html",
+      "status": 200,
+      "sha256": "185bd4c9de423eab0ab4cc0d1d79c32dc40c89864e79889c1b5808484b5f0c85"
+    },
+    {
+      "url": "https://venraysetaxi.nl/samenwerking?v=2026122703",
+      "file": "clients/venraysetaxi/samenwerking.html",
+      "status": 200,
+      "sha256": "c53344cd2aad22a18cd34033b2af8f194709850eaa6848c875b557d02b6091a9"
+    },
+    {
+      "url": "https://venraysetaxi.nl/station?v=2026122703",
+      "file": "clients/venraysetaxi/station.html",
+      "status": 200,
+      "sha256": "47aa7d686aac10eb06e159fc26c5e68446d27d9bf0339549736065d85eb67621"
+    },
+    {
+      "url": "https://venraysetaxi.nl/style.css?v=2026122703",
+      "file": "clients/venraysetaxi/style.css",
+      "status": 200,
+      "sha256": "b9265024d8b1a895c524c4bcfb77015bb0d3ad82ebdb3cc90e3e633134d94836"
+    },
+    {
+      "url": "https://venraysetaxi.nl/tarieven?v=2026122703",
+      "file": "clients/venraysetaxi/tarieven.html",
+      "status": 200,
+      "sha256": "1d758bc247165f22581574ad137785ee471b063698fbd57e3f219f30acc78ddc"
+    },
+    {
+      "url": "https://venraysetaxi.nl/taxi-boeken?v=2026122703",
+      "file": "clients/venraysetaxi/taxi-boeken.html",
+      "status": 200,
+      "sha256": "7393d00543b01d9d4fdc9463f93e30d40636c692e3183e084832b03265ea5092"
+    },
+    {
+      "url": "https://venraysetaxi.nl/veelgestelde-vragen?v=2026122703",
+      "file": "clients/venraysetaxi/veelgestelde-vragen.html",
+      "status": 200,
+      "sha256": "fe646992e786b208d437298f4696921fc85b0e5e52f26030f28c59d8abaff5da"
+    },
+    {
+      "url": "https://venraysetaxi.nl/website-informatie?v=2026122703",
+      "file": "clients/venraysetaxi/website-informatie.html",
+      "status": 200,
+      "sha256": "b4ce2e83ec8b826ae785e80ba16a414a42ecdb22243e2001dad0b2c7cf878260"
+    },
+    {
+      "url": "https://venraysetaxi.nl/werkgebied?v=2026122703",
+      "file": "clients/venraysetaxi/werkgebied.html",
+      "status": 200,
+      "sha256": "534bc6f5f346e70a413f77ddd29c30b04765a93595ea6b341f77bc3f904e05ed"
+    },
+    {
+      "url": "https://venlosetaxi.nl/qa/missing-page-check?v=2026122703",
+      "file": "clients/venlosetaxi/404.html",
+      "status": 404,
+      "sha256": "78fbf2a8b7d82c7b6d84e5682443973def8bbc1e0442cba9d92f6b76df56ac70"
+    },
+    {
+      "url": "https://venlosetaxi.nl/airport?v=2026122703",
+      "file": "clients/venlosetaxi/airport.html",
+      "status": 200,
+      "sha256": "58496fdff9dca3621325264589b88646a641c8c5294831fbac40a614eded0bf4"
+    },
+    {
+      "url": "https://venlosetaxi.nl/app.js?v=2026122703",
+      "file": "clients/venlosetaxi/app.js",
+      "status": 200,
+      "sha256": "4d82d45fd34e3e74d0820d54f11e602b89725280bac5c430c41d57a9b85f4125"
+    },
+    {
+      "url": "https://venlosetaxi.nl/business?v=2026122703",
+      "file": "clients/venlosetaxi/business.html",
+      "status": 200,
+      "sha256": "f511604045fd100f4fb623df2262820bed76dd28953d64e7ab874faab56615ca"
+    },
+    {
+      "url": "https://venlosetaxi.nl/contact?v=2026122703",
+      "file": "clients/venlosetaxi/contact.html",
+      "status": 200,
+      "sha256": "1fc3979bbb8294b78dae6650267327cd754d2b50b1cb98ddb225cdb46d278a5a"
+    },
+    {
+      "url": "https://venlosetaxi.nl/customer.css?v=2026122703",
+      "file": "clients/venlosetaxi/customer.css",
+      "status": 200,
+      "sha256": "2aaf34c5cbba1a5093c3f67f05586841caec48e80d2cbeb3c2a6bfa61fde9e22"
+    },
+    {
+      "url": "https://venlosetaxi.nl/diensten?v=2026122703",
+      "file": "clients/venlosetaxi/diensten.html",
+      "status": 200,
+      "sha256": "0efe05db5c5476d6c6373a099605ca22ba974a0ef10c54f708c4c14b05bbdcf6"
+    },
+    {
+      "url": "https://venlosetaxi.nl/fare-calculator.js?v=2026122703",
+      "file": "clients/venlosetaxi/fare-calculator.js",
+      "status": 200,
+      "sha256": "f046f058783fa769d5bbf65190161c7dc56237da4bf3a4a27f3c8db967a8d92c"
+    },
+    {
+      "url": "https://venlosetaxi.nl/finish.css?v=2026122703",
+      "file": "clients/venlosetaxi/finish.css",
+      "status": 200,
+      "sha256": "8f82764727c78f80611106d382d81753bb20971ab6a820a084ab98eb288326fd"
+    },
+    {
+      "url": "https://venlosetaxi.nl/identity.css?v=2026122703",
+      "file": "clients/venlosetaxi/identity.css",
+      "status": 200,
+      "sha256": "dadd2709765644e50c3637c707c7106ce932c83d5ded0cd79b92c2eef1c1ed05"
+    },
+    {
+      "url": "https://venlosetaxi.nl/?v=2026122703",
+      "file": "clients/venlosetaxi/index.html",
+      "status": 200,
+      "sha256": "ff3ac42669b32a3069ff1d98aae5804e8feee849e92f7146e43205cacc1f8280"
+    },
+    {
+      "url": "https://venlosetaxi.nl/navigation.js?v=2026122703",
+      "file": "clients/venlosetaxi/navigation.js",
+      "status": 200,
+      "sha256": "705eabe705d4cf9b199047366829f2d370dda8247a653119b8f9501cd1f4f841"
+    },
+    {
+      "url": "https://venlosetaxi.nl/over-ons?v=2026122703",
+      "file": "clients/venlosetaxi/over-ons.html",
+      "status": 200,
+      "sha256": "152201c28d69978b889e51674049bdd862161290c182f3c742767b0eeaac0dbb"
+    },
+    {
+      "url": "https://venlosetaxi.nl/privacy?v=2026122703",
+      "file": "clients/venlosetaxi/privacy.html",
+      "status": 200,
+      "sha256": "5045f9ad7e92c5abdc1279471891fa2a09af3330948ae61ef1de9a9f3c2a5c10"
+    },
+    {
+      "url": "https://venlosetaxi.nl/region?v=2026122703",
+      "file": "clients/venlosetaxi/region.html",
+      "status": 200,
+      "sha256": "c51926586f6ccc90c6fe43a352ffaab32677c0eb7a6b9ead924d56d1147d0582"
+    },
+    {
+      "url": "https://venlosetaxi.nl/samenwerking?v=2026122703",
+      "file": "clients/venlosetaxi/samenwerking.html",
+      "status": 200,
+      "sha256": "bf4229d8240d2e640c689307c323c9bda92129f824712eca0a41e50bd5d350fa"
+    },
+    {
+      "url": "https://venlosetaxi.nl/style.css?v=2026122703",
+      "file": "clients/venlosetaxi/style.css",
+      "status": 200,
+      "sha256": "b9265024d8b1a895c524c4bcfb77015bb0d3ad82ebdb3cc90e3e633134d94836"
+    },
+    {
+      "url": "https://venlosetaxi.nl/tarieven?v=2026122703",
+      "file": "clients/venlosetaxi/tarieven.html",
+      "status": 200,
+      "sha256": "76301635af4b273ea3586b925177fd2846964a421072bd4a38e1c88d7cff82d4"
+    },
+    {
+      "url": "https://venlosetaxi.nl/taxi-boeken?v=2026122703",
+      "file": "clients/venlosetaxi/taxi-boeken.html",
+      "status": 200,
+      "sha256": "4b5eb2c399dff508963c89454674e9faba32d3f1643d2c528c8955ededd1d3da"
+    },
+    {
+      "url": "https://venlosetaxi.nl/veelgestelde-vragen?v=2026122703",
+      "file": "clients/venlosetaxi/veelgestelde-vragen.html",
+      "status": 200,
+      "sha256": "ba632c7bfe357d5180846dd72febc0bddd30e14d9862801adea6c78ac8ee02f2"
+    },
+    {
+      "url": "https://venlosetaxi.nl/website-informatie?v=2026122703",
+      "file": "clients/venlosetaxi/website-informatie.html",
+      "status": 200,
+      "sha256": "cc5c67d3995904982704e9bd2a009f8ddbdd58e53447a5278774a0929b364eb4"
+    },
+    {
+      "url": "https://venlosetaxi.nl/werkgebied?v=2026122703",
+      "file": "clients/venlosetaxi/werkgebied.html",
+      "status": 200,
+      "sha256": "aeb3670935a835c56f6a2eb5b69eeb093ae71acbdf9cec44b1d5b6b7046418c8"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/qa/missing-page-check?v=2026122703",
+      "file": "clients/groepsvervoer24/404.html",
+      "status": 404,
+      "sha256": "335451339d977c455af149c450e287e4d1d9525d121295f0d405260641b88017"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/airport?v=2026122703",
+      "file": "clients/groepsvervoer24/airport.html",
+      "status": 200,
+      "sha256": "f0638d084ea726bf73d5efe48ca1f3f630a39982f1ec32e7f966b5e0d68a6c54"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/app.js?v=2026122703",
+      "file": "clients/groepsvervoer24/app.js",
+      "status": 200,
+      "sha256": "4d82d45fd34e3e74d0820d54f11e602b89725280bac5c430c41d57a9b85f4125"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/contact?v=2026122703",
+      "file": "clients/groepsvervoer24/contact.html",
+      "status": 200,
+      "sha256": "65e9ad8dd5a5c1cdf3bef8c7e5d03387f05eabaaf02521712e46d62ab9843ce3"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/customer.css?v=2026122703",
+      "file": "clients/groepsvervoer24/customer.css",
+      "status": 200,
+      "sha256": "2aaf34c5cbba1a5093c3f67f05586841caec48e80d2cbeb3c2a6bfa61fde9e22"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/diensten?v=2026122703",
+      "file": "clients/groepsvervoer24/diensten.html",
+      "status": 200,
+      "sha256": "19295055ea14087cb511c6bb5f4bdbfc8323ac49b0a740b8e36f90c62aee8d5e"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/family?v=2026122703",
+      "file": "clients/groepsvervoer24/family.html",
+      "status": 200,
+      "sha256": "5b01416d8aa87cd63f09206b8bf3762ccfa7bf3130ef55c0d731ab58cf6d1560"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/fare-calculator.js?v=2026122703",
+      "file": "clients/groepsvervoer24/fare-calculator.js",
+      "status": 200,
+      "sha256": "f046f058783fa769d5bbf65190161c7dc56237da4bf3a4a27f3c8db967a8d92c"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/finish.css?v=2026122703",
+      "file": "clients/groepsvervoer24/finish.css",
+      "status": 200,
+      "sha256": "8f82764727c78f80611106d382d81753bb20971ab6a820a084ab98eb288326fd"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/identity.css?v=2026122703",
+      "file": "clients/groepsvervoer24/identity.css",
+      "status": 200,
+      "sha256": "16da25c6d279e93cf8fa2ea107444b805f2553133013a65b8be1614a90d39cfa"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/?v=2026122703",
+      "file": "clients/groepsvervoer24/index.html",
+      "status": 200,
+      "sha256": "5fdb1c9be71358c7809e3d0aa92bf387d92faec9b96f47dad40dd9a74f1d4b51"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/navigation.js?v=2026122703",
+      "file": "clients/groepsvervoer24/navigation.js",
+      "status": 200,
+      "sha256": "705eabe705d4cf9b199047366829f2d370dda8247a653119b8f9501cd1f4f841"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/over-ons?v=2026122703",
+      "file": "clients/groepsvervoer24/over-ons.html",
+      "status": 200,
+      "sha256": "23233e463738b260ac1db4715f86af527e745133224fbebee291e7ae656dee5b"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/privacy?v=2026122703",
+      "file": "clients/groepsvervoer24/privacy.html",
+      "status": 200,
+      "sha256": "b7f8759fad64503a7bc79f1a40b3b288f543f3d50f85391aab120f9e696ba122"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/samenwerking?v=2026122703",
+      "file": "clients/groepsvervoer24/samenwerking.html",
+      "status": 200,
+      "sha256": "bf04a3a65bb442acf1470fd30312b8234290b299b2e08ba711ab415a08c791ea"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/style.css?v=2026122703",
+      "file": "clients/groepsvervoer24/style.css",
+      "status": 200,
+      "sha256": "b9265024d8b1a895c524c4bcfb77015bb0d3ad82ebdb3cc90e3e633134d94836"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/tarieven?v=2026122703",
+      "file": "clients/groepsvervoer24/tarieven.html",
+      "status": 200,
+      "sha256": "bfc590893fd8d204849a92e99cf7fa5633b93ef0f1de68b2770fb6107ca2c8ac"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/taxi-boeken?v=2026122703",
+      "file": "clients/groepsvervoer24/taxi-boeken.html",
+      "status": 200,
+      "sha256": "6715c5055a9bb2d7a08ded54b47fc1e85d59b406272d2a80b950876aa497073b"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/team?v=2026122703",
+      "file": "clients/groepsvervoer24/team.html",
+      "status": 200,
+      "sha256": "dc3f29f15eaf02b71254b6afe5a38febe27bd1e161146fdcac594691b9d3cc51"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/veelgestelde-vragen?v=2026122703",
+      "file": "clients/groepsvervoer24/veelgestelde-vragen.html",
+      "status": 200,
+      "sha256": "83e45d609fd0f8990b187616dbdba8db2552c6177cc877cdb00d2bc738d82410"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/website-informatie?v=2026122703",
+      "file": "clients/groepsvervoer24/website-informatie.html",
+      "status": 200,
+      "sha256": "cc4cf110b1d3274cd0590ba453b349f966d00bf702b92bb1b35a4331a2b7dc35"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/werkgebied?v=2026122703",
+      "file": "clients/groepsvervoer24/werkgebied.html",
+      "status": 200,
+      "sha256": "e50b5ec788537e58b6f23fee2a735a867ba756b01a06d148eb272d92e54ddad1"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/qa/missing-page-check?v=2026122703",
+      "file": "clients/uitgaansbusje/404.html",
+      "status": 404,
+      "sha256": "dfee755a419d58e5e176cf53cb45070aa7f233ac34c79964c6f179feb8e50046"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/app.js?v=2026122703",
+      "file": "clients/uitgaansbusje/app.js",
+      "status": 200,
+      "sha256": "4d82d45fd34e3e74d0820d54f11e602b89725280bac5c430c41d57a9b85f4125"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/concert?v=2026122703",
+      "file": "clients/uitgaansbusje/concert.html",
+      "status": 200,
+      "sha256": "dbc7f8d2b36f384a78ddb0face37343b4477ff7e00c8be4000f257d2249f51c3"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/contact?v=2026122703",
+      "file": "clients/uitgaansbusje/contact.html",
+      "status": 200,
+      "sha256": "d6a566b97caa108e594b15a789caef6890e11d76ed46f6b344393912f2fd4ca0"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/customer.css?v=2026122703",
+      "file": "clients/uitgaansbusje/customer.css",
+      "status": 200,
+      "sha256": "2aaf34c5cbba1a5093c3f67f05586841caec48e80d2cbeb3c2a6bfa61fde9e22"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/diensten?v=2026122703",
+      "file": "clients/uitgaansbusje/diensten.html",
+      "status": 200,
+      "sha256": "a90d07df8aa31cc148d05f26ef2b56a46056d3c73715c4c090667301bd6223ca"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/fare-calculator.js?v=2026122703",
+      "file": "clients/uitgaansbusje/fare-calculator.js",
+      "status": 200,
+      "sha256": "f046f058783fa769d5bbf65190161c7dc56237da4bf3a4a27f3c8db967a8d92c"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/finish.css?v=2026122703",
+      "file": "clients/uitgaansbusje/finish.css",
+      "status": 200,
+      "sha256": "8f82764727c78f80611106d382d81753bb20971ab6a820a084ab98eb288326fd"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/identity.css?v=2026122703",
+      "file": "clients/uitgaansbusje/identity.css",
+      "status": 200,
+      "sha256": "20d17982fc1f8e58e604067d4065c16d0db9eea79e168cca35193a77a26a7cc7"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/?v=2026122703",
+      "file": "clients/uitgaansbusje/index.html",
+      "status": 200,
+      "sha256": "fbcb10de937e7ed8533e55d295090875f3866e513d3c7ddd08ac578c02cac886"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/navigation.js?v=2026122703",
+      "file": "clients/uitgaansbusje/navigation.js",
+      "status": 200,
+      "sha256": "705eabe705d4cf9b199047366829f2d370dda8247a653119b8f9501cd1f4f841"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/night?v=2026122703",
+      "file": "clients/uitgaansbusje/night.html",
+      "status": 200,
+      "sha256": "41df1ebad895d04eb58827dc1b9c83ca86e76ec244014207be946f579da6d25f"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/over-ons?v=2026122703",
+      "file": "clients/uitgaansbusje/over-ons.html",
+      "status": 200,
+      "sha256": "a03220a1839a0a1bc4090d6c1d3081b26ed2be2323b9eea7ff7b35f396a26cd3"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/party?v=2026122703",
+      "file": "clients/uitgaansbusje/party.html",
+      "status": 200,
+      "sha256": "9ced6d623da750280768cbb34c3e948f78583a7ab2fca721e2699619557894f3"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/privacy?v=2026122703",
+      "file": "clients/uitgaansbusje/privacy.html",
+      "status": 200,
+      "sha256": "86c39c7f1c10df68973d66e70084e14609ecfb3777acdc48cbb408eeb1e4c819"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/samenwerking?v=2026122703",
+      "file": "clients/uitgaansbusje/samenwerking.html",
+      "status": 200,
+      "sha256": "2fd5711f02715b88bc018892d99c724fd46f36d4ea6bc7d5530eafc34ec5a97d"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/style.css?v=2026122703",
+      "file": "clients/uitgaansbusje/style.css",
+      "status": 200,
+      "sha256": "b9265024d8b1a895c524c4bcfb77015bb0d3ad82ebdb3cc90e3e633134d94836"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/tarieven?v=2026122703",
+      "file": "clients/uitgaansbusje/tarieven.html",
+      "status": 200,
+      "sha256": "f20f768a138125ec33063dff99161d54bde3d52cf82bcccf45d7415f4292520d"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/taxi-boeken?v=2026122703",
+      "file": "clients/uitgaansbusje/taxi-boeken.html",
+      "status": 200,
+      "sha256": "6f5f19e83075749f59d49accc85b1bd214e1ee2fe71d7364562b1a8b156a7907"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/veelgestelde-vragen?v=2026122703",
+      "file": "clients/uitgaansbusje/veelgestelde-vragen.html",
+      "status": 200,
+      "sha256": "e5e693ca7ecb5ba3bbde41b30b1da8d2a51508a11a20c7df30974cf8c3b1d3e6"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/website-informatie?v=2026122703",
+      "file": "clients/uitgaansbusje/website-informatie.html",
+      "status": 200,
+      "sha256": "a9a06964ea4c329aae718ebf9566b9d99e90b0aca08f0d4072654163a1517d45"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/werkgebied?v=2026122703",
+      "file": "clients/uitgaansbusje/werkgebied.html",
+      "status": 200,
+      "sha256": "8148ab5b6235652d8d56eeee37dcadad0184e2c47fda89dba9d8216a3bf9b8cb"
+    }
+  ],
+  "redirects": [
+    {
+      "url": "https://roermondsetaxi.nl/concept",
+      "result": "200 https://roermondsetaxi.nl/over-ons"
+    },
+    {
+      "url": "https://roermondsetaxi.nl/concept.html",
+      "result": "200 https://roermondsetaxi.nl/over-ons"
+    },
+    {
+      "url": "https://taxihelden.nl/concept",
+      "result": "200 https://taxihelden.nl/website-informatie"
+    },
+    {
+      "url": "https://taxihelden.nl/concept.html",
+      "result": "200 https://taxihelden.nl/website-informatie"
+    },
+    {
+      "url": "https://taxisevenum.nl/concept",
+      "result": "200 https://taxisevenum.nl/website-informatie"
+    },
+    {
+      "url": "https://taxisevenum.nl/concept.html",
+      "result": "200 https://taxisevenum.nl/website-informatie"
+    },
+    {
+      "url": "https://taxiarcen24.nl/concept",
+      "result": "200 https://taxiarcen24.nl/website-informatie"
+    },
+    {
+      "url": "https://taxiarcen24.nl/concept.html",
+      "result": "200 https://taxiarcen24.nl/website-informatie"
+    },
+    {
+      "url": "https://venraysetaxi.nl/concept",
+      "result": "200 https://venraysetaxi.nl/website-informatie"
+    },
+    {
+      "url": "https://venraysetaxi.nl/concept.html",
+      "result": "200 https://venraysetaxi.nl/website-informatie"
+    },
+    {
+      "url": "https://venlosetaxi.nl/concept",
+      "result": "200 https://venlosetaxi.nl/website-informatie"
+    },
+    {
+      "url": "https://venlosetaxi.nl/concept.html",
+      "result": "200 https://venlosetaxi.nl/website-informatie"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/concept",
+      "result": "200 https://groepsvervoer24.nl/website-informatie"
+    },
+    {
+      "url": "https://groepsvervoer24.nl/concept.html",
+      "result": "200 https://groepsvervoer24.nl/website-informatie"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/concept",
+      "result": "200 https://uitgaansbusje.nl/website-informatie"
+    },
+    {
+      "url": "https://uitgaansbusje.nl/concept.html",
+      "result": "200 https://uitgaansbusje.nl/website-informatie"
+    }
+  ],
+  "errors": 0
+}
