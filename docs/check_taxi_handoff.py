@@ -32,6 +32,9 @@ for site in manifest['sites']:
   text=p.read_text();q=Page();q.feed(text)
   assert q.h1==1 and len(q.ids)==len(set(q.ids)) and q.credit,(p,'structure/credit')
   assert 'Illustratieve AI-sfeerbeelden' not in text
+  if 'id="swap-route"' in text:
+   swap=re.search(r'<button[^>]+id="swap-route"[^>]*>(.*?)</button>',text).group(1)
+   assert '<svg' not in swap and 'Wissel' in swap,(p,'plain route-swap control')
   assert 'finish.css?v='+VERSION in text and 'data-page="'+p.stem+'"' in text,(p,'revision/page identity')
   assert site['brand'] in text,(p,'brand')
   assert ('noindex,follow' if p.stem=='404' else site['indexing']) in text,(p,'indexing')
@@ -49,6 +52,9 @@ for site in manifest['sites']:
  config=json.loads((folder/'vercel.json').read_text())
  headers={h['key'].lower():h['value'] for row in config['headers'] if row['source']=='/(.*)' for h in row['headers']}
  assert "form-action 'none'" in headers['content-security-policy']
+ destination='/over-ons' if site['slug']=='roermondsetaxi' else '/website-informatie'
+ assert all(any(row['source']==old and row['destination']==destination and row['permanent'] for row in config['redirects']) for old in ['/concept','/concept.html'])
+ assert not (folder/'concept.html').exists()
  assert ('noindex' in headers.get('x-robots-tag',''))==(site['slug']!='roermondsetaxi')
  print(site['domain']+': 14 pages + 404, brand, links, credit, revision, source consistency and indexing/CSP passed')
 # Every newly documented local source path must exist, not merely look plausible.
