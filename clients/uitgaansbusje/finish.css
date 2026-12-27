@@ -362,4 +362,9 @@ body{background:#fcfbf8}
 @media(hover:hover) and (pointer:fine){.service-card .text-link:hover,.business-grid .text-link:hover,.business-visual figcaption>a:hover{text-decoration-color:var(--gold-soft)}.mcc-credit:hover strong{color:#fff;text-decoration:underline;text-underline-offset:5px}}
 
 /* Plain, touch-sized route control; no directional ornament. */
-.swap-route{width:auto;min-width:48px;padding-inline:9px;font-size:10px;font-weight:600;letter-spacing:0;border-radius:20px}
+.swap-route{width:auto;min-width:52px;min-height:44px;padding-inline:9px;font-size:11px;font-weight:600;letter-spacing:0;border-radius:22px;top:calc(50% - 22px)}
+
+/* Keep date controls inside narrow booking cards, including their native UI. */
+.booking-card fieldset,.booking-card .trip-options,.booking-card .trip-options>*,.booking-card .schedule-fields>*,.booking-card .booking-field{min-width:0}
+.booking-card .schedule-fields{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+.booking-card input,.booking-card select{min-width:0;max-width:100%}
