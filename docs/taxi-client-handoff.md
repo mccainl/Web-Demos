@@ -173,12 +173,12 @@ New shared source files: docs/taxi_customer_updates.py (media remapping, partner
 
 Latest tariff release record: [VAT-inclusive calculator activation](taxi-fare-release-2026-12-27.md).
 
-## Latest owner correction — 27 December, revision 2026122702
+## Latest owner correction — 27 December, revision 2026122703
 
 **None of the eight websites may say “Concept” publicly**, including document titles, Open Graph/WhatsApp previews, hero captions, footer text, privacy explanations and website-information pages. This overrides earlier public review labels; internal filenames and historical records may retain their original names. The seven sites now use website-informatie.html; legacy /concept and /concept.html routes redirect there (Roermond redirects to /over-ons). Do not reintroduce the old files when rebuilding. Existing indexing/security settings remain unchanged.
 
 **No decorative arrows or emoji icons**, especially diagonal corner arrows. The functional route swap now uses the plain text “Wissel”. Keep dimensional photography, distinct brand layouts/colours/fonts, responsive spacing, keyboard focus, touch targets, accessible motion and fast local interactions. docs/taxi_visual_rules.py checks rendered copy/metadata and arrow/emoji Unicode, HTML entities and CSS/JS escapes; docs/test_taxi_visual_rules.py guards the rule itself. Honest price-indication, manual-distance, personal-confirmation and illustrative-photo disclosures remain.
 
-Old WhatsApp messages may retain cached link previews; editing the site cannot rewrite those cards. Resend a URL with ?v=2026122702 to request a fresh preview.
+Old WhatsApp messages may retain cached link previews; editing the site cannot rewrite those cards. Resend a URL with ?v=2026122703 to request a fresh preview.
 
 Narrow-screen QA correction in this release: booking fieldsets/grid children must have min-width:0 and date/time columns must use minmax(0,...), so native date controls do not force fields outside the card. The text swap control has a 52×44px minimum target. Preserve these shared finish.css rules.
